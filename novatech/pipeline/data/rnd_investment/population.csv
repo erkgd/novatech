@@ -1,0 +1,939 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,14923.3
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,15184.2
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,15393.5
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,15579.4
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,15788.3
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,16018.4
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,16263.9
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,16532.2
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,16814.4
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,17065.1
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,17284.0
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,17478.6
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,17634.8
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,17805.5
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,18004.882
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,18224.767
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,18423.037
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,18607.584
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,18812.264
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,19028.802
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,19274.701
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,19495.21
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,19720.737
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,19932.722
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,20176.844
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,20450.966
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,20827.622
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,21249.199
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,21691.653
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,22031.75
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,22340.024
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,22733.465
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,23128.129
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,23475.686
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,23815.995
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,24190.907
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,24592.588
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,24963.258
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,25334.826
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,25649.248
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,25685.412
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,26014.399
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,26652.777
+AUS,Australia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,27194.4
+AUT,Austria,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,7568.71
+AUT,Austria,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,7574.14
+AUT,Austria,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,7561.91
+AUT,Austria,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,7561.434
+AUT,Austria,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,7564.984
+AUT,Austria,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,7569.794
+AUT,Austria,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,7574.586
+AUT,Austria,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,7585.317
+AUT,Austria,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,7619.566
+AUT,Austria,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,7677.85
+AUT,Austria,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,7754.891
+AUT,Austria,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,7840.709
+AUT,Austria,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,7905.632
+AUT,Austria,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,7936.118
+BEL,Belgium,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,9840.822967
+BEL,Belgium,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,9848.81227
+BEL,Belgium,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,9853.805584
+BEL,Belgium,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,9854.805564
+BEL,Belgium,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,9856.805524
+BEL,Belgium,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,9858.805485
+BEL,Belgium,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,9869.805268
+BEL,Belgium,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,9903.804597
+BEL,Belgium,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,9939.803887
+BEL,Belgium,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,9967.803334
+BEL,Belgium,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,10005.80258
+BEL,Belgium,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,10046.80178
+BEL,Belgium,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,10085.80101
+BEL,Belgium,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,10115.80041
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,24819.915
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,25116.942
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,25366.451
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,25607.053
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,25842.116
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,26100.278
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,26446.601
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,26791.747
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,27276.781
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,27691.138
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,28037.42
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,28371.264
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,28684.764
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,29000.663
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,29302.311
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,29610.218
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,29905.948
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,30155.173
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,30401.286
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,30685.73
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,31020.855
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,31359.199
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,31642.461
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,31938.807
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,32242.732
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,32571.193
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,32888.886
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,33247.298
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,33630.069
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,34005.902
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,34339.221
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,34713.395
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,35080.992
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,35434.066
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,35704.498
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,36110.803
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,36545.075
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,37072.62
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,37618.495
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,38028.638
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,38239.864
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,38935.934
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,40083.484
+CAN,Canada,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,41288.599
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,12317.494
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,12532.815
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,12748.135
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,12963.457
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,13178.782
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,13422.01
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,13665.241
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,13908.473
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,14151.708
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,14394.94
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,14595.504
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,14796.076
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,14996.647
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,15197.213
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,15397.784
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,15571.679
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,15745.583
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,15919.479
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,16090.05447
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,16283.29545
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,16426.18131
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,16598.35175
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,16763.59525
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,16927.785
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,17063.927
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,17254.159
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,17443.491
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,17611.902
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,17787.61701
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,17971.423
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,18167.147
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,18419.192
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,18751.405
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,19107.216
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,19458.31
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,19678.36301
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,19828.563
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,19960.889
+CHL,Chile,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,20086.377
+COL,Colombia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,29138.74123
+COL,Colombia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,29742.07402
+COL,Colombia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,30363.5699
+COL,Colombia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,30997.51603
+COL,Colombia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,31640.60519
+COL,Colombia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,32286.82371
+COL,Colombia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,32949.53848
+COL,Colombia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,33602.62492
+COL,Colombia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,34251.73629
+COL,Colombia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,34863.60289
+COL,Colombia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,35448.49162
+COL,Colombia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,36012.17776
+COL,Colombia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,36549.1632
+COL,Colombia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,37068.29204
+COL,Colombia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,37585.12874
+COL,Colombia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,38119.3935
+CRI,Costa Rica,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,5307.8
+CZE,Czechia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,10303.0
+CZE,Czechia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,10314.0
+CZE,Czechia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,10323.0
+CZE,Czechia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,10331.0
+CZE,Czechia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,10337.0
+CZE,Czechia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,10341.0
+CZE,Czechia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,10349.0
+CZE,Czechia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,10356.0
+CZE,Czechia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,10362.0
+CZE,Czechia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,10362.74
+CZE,Czechia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,10308.682
+CZE,Czechia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,10317.807
+CZE,Czechia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,10330.607
+CZE,Czechia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,10336.162
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,5121.696
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,5118.367
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,5114.217
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,5111.345
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,5113.03
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,5119.581
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,5127.472
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,5129.775
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,5131.881
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,5140.29
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,5154.09
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,5171.046
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,5189.326
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,5205.613
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,5230.345
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,5262.456
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,5284.913
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,5303.229
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,5320.516
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,5338.491
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,5357.285
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,5375.575
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,5389.521
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,5403.04
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,5418.559
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,5436.756
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,5460.399
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,5492.726
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,5522.588
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,5547.363
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,5570.213
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,5590.77
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,5613.263
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,5643.346
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,5682.449
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,5728.752
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,5765.103
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,5793.868
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,5816.94
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,5829.703
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,5854.42
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,5906.385
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,5947.987
+DNK,Denmark,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,5976.806
+EST,Estonia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,1567.745888
+EST,Estonia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,1554.874914
+EST,Estonia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,1511.3
+EST,Estonia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,1477.0
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,4800.0
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,4826.9
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,4855.8
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,4881.8
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,4902.2
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,4918.2
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,4932.1
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,4946.5
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,4964.4
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,4986.4
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,5013.7
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,5042.0
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,5066.4
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,5088.3
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,5107.8
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,5124.6
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,5139.8
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,5153.5
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,5165.5
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,5176.2
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,5188.0
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,5200.6
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,5213.0
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,5228.2
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,5246.1
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,5266.3
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,5288.7
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,5313.4
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,5338.9
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,5363.4
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,5388.3
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,5414.0
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,5439.0
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,5462.5
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,5480.5
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,5495.3
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,5508.2
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,5516.2
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,5521.6
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,5530.7
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,5541.5
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,5556.9
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,5577.4
+FIN,Finland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,5620.9
+FRA,France,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,68372.0
+FRA,France,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,68552.0
+DEU,Germany,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,79973.0
+DEU,Germany,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,82529.0
+DEU,Germany,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,83287.0
+DEU,Germany,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,83517.0
+GRC,Greece,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,9829.781236
+GRC,Greece,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,9891.459463
+GRC,Greece,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,9949.065537
+GRC,Greece,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,9998.527304
+GRC,Greece,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,10036.96446
+GRC,Greece,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,10070.23693
+GRC,Greece,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,10104.60194
+GRC,Greece,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,10140.95335
+GRC,Greece,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,10194.48728
+GRC,Greece,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,10266.29623
+GRC,Greece,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,10353.20194
+GRC,Greece,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,10428.98372
+GRC,Greece,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,10486.49048
+GRC,Greece,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,10534.06515
+HUN,Hungary,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,10700.0
+HUN,Hungary,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,10683.0
+HUN,Hungary,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,10656.0
+HUN,Hungary,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,10620.0
+HUN,Hungary,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,10579.0
+HUN,Hungary,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,10534.0
+HUN,Hungary,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,10486.0
+HUN,Hungary,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,10443.0
+HUN,Hungary,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,10398.0
+HUN,Hungary,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,10365.0
+HUN,Hungary,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,10346.0
+HUN,Hungary,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,10324.0
+HUN,Hungary,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,10294.0
+HUN,Hungary,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,10261.0
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,258.0
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,261.1
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,263.8
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,266.0
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,267.4
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,268.9
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,270.9
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,274.0
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,277.4
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,281.2
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,285.0
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,287.5
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,289.5
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,292.1
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,296.7
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,303.8
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,311.6
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,317.4
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,318.5
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,314.7
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,312.5
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,314.5
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,317.8
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,321.4
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,324.5
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,329.3
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,337.3
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,345.8
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,351.8
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,356.2
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,361.6
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,370.1
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,379.5
+ISL,Iceland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,386.6
+IRL,Ireland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,3443.0
+IRL,Ireland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,3480.0
+IRL,Ireland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,3505.0
+IRL,Ireland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,3529.0
+IRL,Ireland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,3541.0
+IRL,Ireland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,3542.0
+IRL,Ireland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,3543.0
+IRL,Ireland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,3531.0
+IRL,Ireland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,3510.0
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,3948.0
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,4018.0
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,4104.0
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,4157.0
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,4231.0
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,4296.0
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,4366.0
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,4439.0
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,4516.0
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,4658.0
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,4946.0
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,5124.0
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,5259.0
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,5395.0
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,5603.375
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,5790.175
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,5938.025
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,6096.125
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,6257.325
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,6437.325
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,6595.3
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,6724.45
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,6809.35
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,6922.1
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,7033.925
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,7173.9
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,7318.65
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,7481.875
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,7617.425
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,7761.05
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,7919.85
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,8078.925
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,8223.925
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,8374.8
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,8532.8
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,8690.775
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,8849.4
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,9010.325
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,9172.55
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,9325.075
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,9478.675
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,9654.65
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,9845.225
+ISR,Israel,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,9971.675
+ITA,Italy,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,58952.7
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,117902.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,118728.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,119536.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,120305.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,121049.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,121660.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,122239.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,122745.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,123205.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,123611.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,124101.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,124567.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,124938.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,125116.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,125436.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,125711.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,126011.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,126349.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,126587.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,126831.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,127132.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,127400.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,127634.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,127734.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,127755.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,127838.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,127980.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,128045.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,128034.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,128043.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,127831.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,127552.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,127333.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,127262.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,127110.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,126933.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,126706.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,126443.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,126166.9
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,125708.4
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,125502.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,124947.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,124352.0
+JPN,Japan,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,123802.0
+KOR,Korea,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,51604.1
+LVA,Latvia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,2641.108069
+LVA,Latvia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,2626.044331
+LVA,Latvia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,2569.087089
+LVA,Latvia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,2524.603309
+LTU,Lithuania,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,3687.852116
+LTU,Lithuania,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,3692.166602
+LTU,Lithuania,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,3679.84377
+LTU,Lithuania,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,3657.297071
+LUX,Luxembourg,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,365.4107077
+LUX,Luxembourg,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,365.6107136
+LUX,Luxembourg,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,365.7107165
+LUX,Luxembourg,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,366.0107253
+LUX,Luxembourg,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,366.6107429
+LUX,Luxembourg,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,368.3107927
+LUX,Luxembourg,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,370.710863
+LUX,Luxembourg,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,373.9109568
+LUX,Luxembourg,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,377.6110652
+LUX,Luxembourg,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,381.9111912
+LUX,Luxembourg,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,387.1113436
+LUX,Luxembourg,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,392.4114989
+LUX,Luxembourg,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,398.011663
+LUX,Luxembourg,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,403.811833
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,72064.84399
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,73741.01575
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,75427.72948
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,77103.90125
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,78769.53105
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,80414.07694
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,82058.62282
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,83724.25262
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,85389.88243
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,87065.0
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,88631.0
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,90133.0
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,91601.0
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,93055.0
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,94490.0
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,95877.0
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,97205.0
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,98485.0
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,99706.0
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,100896.0
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,102122.0
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,103418.0
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,104720.0
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,105952.0
+MEX,Mexico,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,130026.0
+NLD,Netherlands,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,14246.38267
+NLD,Netherlands,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,14311.37985
+NLD,Netherlands,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,14367.37743
+NLD,Netherlands,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,14422.37504
+NLD,Netherlands,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,14487.37223
+NLD,Netherlands,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,14566.3688
+NLD,Netherlands,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,14663.3646
+NLD,Netherlands,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,14759.36044
+NLD,Netherlands,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,14845.35672
+NLD,Netherlands,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,14946.35234
+NLD,Netherlands,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,15067.3471
+NLD,Netherlands,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,15181.34216
+NLD,Netherlands,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,15289.33748
+NLD,Netherlands,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,15380.33353
+NZL,New Zealand,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,5287.4
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,4100.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,4115.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,4128.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,4140.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,4153.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,4167.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,4187.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,4209.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,4227.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,4241.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,4262.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,4286.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,4312.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,4337.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,4359.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,4381.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,4405.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,4431.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,4462.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,4491.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,4514.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,4538.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,4565.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,4592.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,4623.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,4661.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,4709.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,4768.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,4829.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,4889.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,4953.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,5019.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,5080.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,5137.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,5190.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,5236.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,5277.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,5312.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,5348.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,5379.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,5408.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,5457.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,5520.0
+NOR,Norway,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,5572.0
+POL,Poland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,35902.46901
+POL,Poland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,36227.47325
+POL,Poland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,36571.47775
+POL,Poland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,36914.48223
+POL,Poland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,37203.486
+POL,Poland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,37456.48931
+POL,Poland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,37664.49202
+POL,Poland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,37862.49461
+POL,Poland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,37937.49559
+POL,Poland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,38031.49682
+POL,Poland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,38109.49784
+POL,Poland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,38173.49867
+POL,Poland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,38221.4993
+POL,Poland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,38252.49971
+PRT,Portugal,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,9946.516861
+PRT,Portugal,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,10008.10833
+PRT,Portugal,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,10051.52526
+PRT,Portugal,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,10085.85493
+PRT,Portugal,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,10108.06825
+PRT,Portugal,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,10108.06825
+PRT,Portugal,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,10090.90341
+PRT,Portugal,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,10064.65131
+PRT,Portugal,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,10033.35073
+PRT,Portugal,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,9994.982277
+PRT,Portugal,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,9966.710785
+SVK,Slovak Republic,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,5297.999753
+SVK,Slovak Republic,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,5282.999754
+SVK,Slovak Republic,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,5306.999753
+SVK,Slovak Republic,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,5324.999752
+SVK,Slovak Republic,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,5346.899751
+SVN,Slovenia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,1999.152854
+SVN,Slovenia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,1998.120263
+SVN,Slovenia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,1993.294175
+SVN,Slovenia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,1988.620027
+ESP,Spain,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,47781.354
+ESP,Spain,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,48382.506
+ESP,Spain,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,48831.647
+SWE,Sweden,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,8322.592047
+SWE,Sweden,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,8327.593605
+SWE,Sweden,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,8331.594851
+SWE,Sweden,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,8339.597343
+SWE,Sweden,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,8352.601393
+SWE,Sweden,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,8372.607624
+SWE,Sweden,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,8400.616348
+SWE,Sweden,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,8438.628186
+SWE,Sweden,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,8495.645944
+SWE,Sweden,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,8561.666506
+SWE,Sweden,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,8619.684576
+SWE,Sweden,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,8670.700464
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,6429.168
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,6467.237
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,6481.975
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,6505.148
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,6533.321
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,6572.943
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,6619.012
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,6671.536
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,6723.042
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,6796.279
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,6880.088
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,6943.095
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,6988.858
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,7036.852
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,7099.85921
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,7132.094406
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,7152.972156
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,7176.775813
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,7214.76625
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,7252.603844
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,7288.489531
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,7340.577344
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,7394.05275
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,7443.493906
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,7487.641344
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,7534.377719
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,7601.839063
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,7692.100906
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,7779.185844
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,7839.1045
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,7909.4155
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,7995.89
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,8089.15775
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,8188.5415
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,8289.76675
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,8379.319
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,8457.41275
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,8518.32975
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,8579.5675
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,8644.345
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,8708.2185
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,8782.33175
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,8915.2855
+CHE,Switzerland,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,9015.804
+TUR,Türkiye,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,85519.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,56358.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,56291.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,56316.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,56409.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,56554.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,56684.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,56804.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,56916.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,57077.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,57238.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,57439.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,57585.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,57714.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,57862.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,58025.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,58164.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,58314.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,58475.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,58684.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,58886.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,59113.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,59366.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,59637.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,59950.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,60413.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,60827.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,61319.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,61824.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,62261.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,62760.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,63285.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,63711.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,64139.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,64620.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,65088.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,65607.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,65966.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,66289.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,66631.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,66744.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,66984.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,67604.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,68492.0
+GBR,United Kingdom,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,69226.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,230008.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,232218.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,234333.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,236394.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,238506.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,240683.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,242843.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,245061.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,247387.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,250181.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,253530.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,256922.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,260282.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,263455.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,266588.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,269714.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,272958.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,276154.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,279328.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,282398.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,285225.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,287955.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,290626.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,293262.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,295993.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,298818.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,301696.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,304543.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,307240.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,309839.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,312295.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,314725.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,317099.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,319601.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,322113.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,324609.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,326860.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,328794.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,330513.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,331840.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,332505.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,334372.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,337141.0
+USA,United States,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,340212.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,28450.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,28930.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,29340.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,29840.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,30350.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,30740.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,31090.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,31470.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,31860.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,32530.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,32970.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,33420.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,33917.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,34353.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,34779.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,35196.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,35604.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,36005.0
+ARG,Argentina,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,36399.0
+BGR,Bulgaria,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,8647.305267
+BGR,Bulgaria,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,8573.68825
+BGR,Bulgaria,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,8463.366462
+BGR,Bulgaria,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,8438.330053
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,1000720.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,1016540.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,1030080.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,1043570.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,1058510.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,1075070.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,1093000.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,1110260.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,1127040.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,1143330.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,1158230.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,1171710.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,1185170.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,1198500.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,1211210.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,1223890.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,1236260.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,1247610.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,1257860.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,1267430.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,1276270.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,1284530.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,1292270.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,1299880.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,1307560.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,1314480.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,1321290.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,1328020.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,1334500.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,1340910.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,1349160.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,1359220.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,1367260.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,1376460.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,1383260.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,1392320.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,1400110.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,1405410.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,1410080.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,1412120.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,1412600.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,1411750.0
+CHN,China (People’s Republic of),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,1409670.0
+HRV,Croatia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,4742.287587
+HRV,Croatia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,4557.527759
+HRV,Croatia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,4517.768211
+HRV,Croatia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,4606.406598
+ROU,Romania,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,23160.16563
+ROU,Romania,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,22778.45582
+ROU,Romania,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,22746.99743
+ROU,Romania,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,22716.53367
+RUS,Russia,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,145845.5908
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,2533.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,2647.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,2681.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,2732.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,2736.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,2733.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,2775.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,2846.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,2931.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,3047.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,3135.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,3231.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,3313.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,3419.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,3525.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,3671.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,3796.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,3927.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,3959.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,4028.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,4138.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,4176.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,4115.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,4167.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,4266.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,4401.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,4589.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,4839.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,4988.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,5077.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,5184.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,5312.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,5399.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,5470.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,5535.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,5607.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,5612.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,5639.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,5704.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,5686.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,5454.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,5637.0
+SGP,Singapore,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,5918.0
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,32313.0847
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,33066.3116
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,33825.9014
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,34592.5858
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,35366.1876
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,36146.1228
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,36939.7789
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,37745.4998
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,38560.9994
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,39382.4028
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,40203.5469
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,41015.6872
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,41824.4291
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,42615.2393
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,43378.8574
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,44107.8586
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,44819.777
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,45920.83061
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,46460.58146
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,47020.71272
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,47601.90875
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,48204.88934
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,48830.41128
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,49561.65
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,50223.59
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,50896.27
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,51580.12
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,52275.31
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,52982.37
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,53701.49
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,54432.73
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,55173.51
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,55905.55
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,56622.82
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,57341.7
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,58064.78
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,58790.99
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,59517.24
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,60231.0
+ZAF,South Africa,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,60923.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,18194.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,18516.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,18791.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,19069.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,19314.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,19509.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,19725.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,19954.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,20157.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,20401.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,20606.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,20803.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,20995.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,21178.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,21357.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,21525.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,21743.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,21929.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,22092.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,22277.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,22406.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,22521.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,22605.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,22689.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,22770.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,22877.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,22958.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,23037.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,23120.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,23162.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,23225.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,23316.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,23374.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,23434.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,23492.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,23540.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,23571.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,23589.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,23603.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,23561.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,23375.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,23265.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,23420.0
+TWN,Chinese Taipei,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,23400.0
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,445053.4701
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,447494.4029
+OECD,OECD,A,Annual,TOT_POP,Population,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,1201726.153

@@ -1,0 +1,287 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+AUS,Australia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1981,1981,0.313146821
+AUS,Australia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1984,1984,0.320335622
+AUS,Australia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1986,1986,0.325422711
+AUS,Australia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1988,1988,0.311040513
+AUS,Australia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1990,1990,0.351694548
+BEL,Belgium,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2023,2023,0.318994884
+CHL,Chile,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2007,2007,0.059566724
+CHL,Chile,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2008,2008,0.066612503
+CHL,Chile,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2009,2009,0.05857474
+CHL,Chile,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2010,2010,0.056953343
+CHL,Chile,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2011,2011,0.078898439
+CHL,Chile,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2012,2012,0.088757985
+CHL,Chile,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2013,2013,0.11014919
+CHL,Chile,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2015,2015,0.126614377
+CHL,Chile,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2017,2017,0.105423542
+CZE,Czechia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.257580198
+CZE,Czechia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.273659483
+CZE,Czechia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2002,2002,0.265507978
+DNK,Denmark,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2003,2003,0.448340502
+DNK,Denmark,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2005,2005,0.446676624
+DNK,Denmark,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2010,2010,0.549086435
+DNK,Denmark,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2012,2012,0.546987948
+EST,Estonia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1998,1998,0.191091718
+EST,Estonia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.22494173
+EST,Estonia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.218918752
+EST,Estonia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.221059304
+EST,Estonia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2002,2002,0.272557898
+FRA,France,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2017,2017,0.502306713
+GRC,Greece,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2023,2023,0.524372903
+HUN,Hungary,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1995,1995,0.174107314
+HUN,Hungary,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1996,1996,0.17018976
+HUN,Hungary,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1997,1997,0.167277722
+ISL,Iceland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1981,1981,0.155459257
+IRL,Ireland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1981,1981,0.068467552
+IRL,Ireland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1982,1982,0.068052908
+IRL,Ireland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1983,1983,0.07196451
+IRL,Ireland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1984,1984,0.076689653
+IRL,Ireland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1985,1985,0.090083676
+IRL,Ireland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1986,1986,0.103200222
+IRL,Ireland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1987,1987,0.100907181
+IRL,Ireland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1988,1988,0.089036546
+IRL,Ireland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1989,1989,0.072174263
+IRL,Ireland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1990,1990,0.061776227
+IRL,Ireland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1991,1991,0.081471715
+IRL,Ireland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1992,1992,0.096891605
+IRL,Ireland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1993,1993,0.112466746
+ITA,Italy,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1981,1981,0.10450792
+ITA,Italy,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1982,1982,0.112164542
+ITA,Italy,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1983,1983,0.118368919
+ITA,Italy,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1984,1984,0.12390995
+ITA,Italy,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1985,1985,0.140156009
+ITA,Italy,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1986,1986,0.146218387
+ITA,Italy,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1990,1990,0.23516089
+JPN,Japan,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1994,1994,0.363771469
+JPN,Japan,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1995,1995,0.391350684
+KOR,Korea,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.265026756
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.131708739
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.12852602
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2002,2002,0.127570126
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2003,2003,0.120580511
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2004,2004,0.122182332
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2005,2005,0.110668681
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2006,2006,0.116136386
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2007,2007,0.138071266
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2008,2008,0.196200385
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2009,2009,0.128564949
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2010,2010,0.194323925
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2011,2011,0.217331877
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2012,2012,0.222750539
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2013,2013,0.154853804
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2014,2014,0.210175246
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2015,2015,0.221106041
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2016,2016,0.136744886
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2017,2017,0.163738288
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2018,2018,0.236205568
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2019,2019,0.223560042
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2020,2020,0.218871718
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2021,2021,0.213400559
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2022,2022,0.21811608
+LVA,Latvia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2023,2023,0.219142491
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1996,1996,0.193049742
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1997,1997,0.219355898
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1998,1998,0.252360856
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.278281205
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.243859409
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.235037902
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2002,2002,0.268545585
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2003,2003,0.235181526
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2004,2004,0.267435955
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2005,2005,0.25931603
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2006,2006,0.256558506
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2007,2007,0.247085632
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2008,2008,0.266198771
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2009,2009,0.289369657
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2010,2010,0.266550426
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2011,2011,0.346895267
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2012,2012,0.284737582
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2013,2013,0.294319322
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2014,2014,0.284610362
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2015,2015,0.316246644
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2016,2016,0.221446314
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2017,2017,0.23714267
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2018,2018,0.196635698
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2019,2019,0.211579249
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2020,2020,0.248234309
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2021,2021,0.252301929
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2022,2022,0.226073606
+LTU,Lithuania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2023,2023,0.241839876
+LUX,Luxembourg,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2015,2015,0.46802589
+LUX,Luxembourg,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2017,2017,0.453335934
+LUX,Luxembourg,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2019,2019,0.477449102
+LUX,Luxembourg,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2021,2021,0.430199692
+LUX,Luxembourg,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2023,2023,0.490827368
+MEX,Mexico,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2017,2017,0.097143529
+NLD,Netherlands,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1983,1983,0.43731876
+NZL,New Zealand,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.503527255
+NZL,New Zealand,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2003,2003,0.400276817
+NZL,New Zealand,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2005,2005,0.338163362
+NZL,New Zealand,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2007,2007,0.349807686
+NZL,New Zealand,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2009,2009,0.341426598
+NZL,New Zealand,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2011,2011,0.316498727
+NZL,New Zealand,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2013,2013,0.290225913
+NZL,New Zealand,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2015,2015,0.277028904
+NZL,New Zealand,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2017,2017,0.340577917
+NZL,New Zealand,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2019,2019,0.335274669
+NZL,New Zealand,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2021,2021,0.290748678
+NZL,New Zealand,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2023,2023,0.336888307
+NOR,Norway,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1981,1981,0.182815407
+NOR,Norway,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1983,1983,0.179003107
+NOR,Norway,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1987,1987,0.19714148
+NOR,Norway,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1989,1989,0.216881445
+NOR,Norway,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1991,1991,0.209597171
+NOR,Norway,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1993,1993,0.243020525
+NOR,Norway,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1997,1997,0.235170939
+NOR,Norway,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.240654484
+NOR,Norway,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.236598013
+NOR,Norway,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2007,2007,0.262730629
+NOR,Norway,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2009,2009,0.313688665
+NOR,Norway,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2011,2011,0.290932618
+NOR,Norway,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2013,2013,0.291573567
+POL,Poland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.204105797
+POL,Poland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.187774177
+POL,Poland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2002,2002,0.18294958
+POL,Poland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2003,2003,0.177705673
+POL,Poland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2004,2004,0.174067226
+PRT,Portugal,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.158194202
+SVK,Slovak Republic,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1998,1998,0.167358684
+SVK,Slovak Republic,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.164959559
+SVN,Slovenia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1995,1995,0.388573939
+SVN,Slovenia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1996,1996,0.318785352
+SVN,Slovenia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1997,1997,0.274048213
+SVN,Slovenia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1998,1998,0.274264465
+SVN,Slovenia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.275568199
+SVN,Slovenia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.301761674
+ESP,Spain,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1995,1995,0.160417669
+ESP,Spain,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1997,1997,0.142772439
+ESP,Spain,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.147884184
+ESP,Spain,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.142290979
+ESP,Spain,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2002,2002,0.147223586
+ESP,Spain,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2003,2003,0.199985922
+ESP,Spain,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2004,2004,0.19478466
+ESP,Spain,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2005,2005,0.193375979
+ESP,Spain,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2006,2006,0.182952648
+ESP,Spain,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2007,2007,0.202930376
+ESP,Spain,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2009,2009,0.26230552
+ESP,Spain,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2010,2010,0.263131797
+ESP,Spain,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2011,2011,0.266073838
+ESP,Spain,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2012,2012,0.267095044
+SWE,Sweden,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1981,1981,0.459993555
+SWE,Sweden,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1983,1983,0.49615151
+SWE,Sweden,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1985,1985,0.51964134
+SWE,Sweden,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1987,1987,0.519646603
+SWE,Sweden,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1989,1989,0.538111887
+SWE,Sweden,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1991,1991,0.459723393
+CHE,Switzerland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1996,1996,0.714849006
+CHE,Switzerland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.633032141
+CHE,Switzerland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2004,2004,0.748607789
+CHE,Switzerland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2008,2008,0.710440293
+CHE,Switzerland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2012,2012,0.874853972
+CHE,Switzerland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2015,2015,1.136153582
+CHE,Switzerland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2017,2017,1.235503976
+CHE,Switzerland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2019,2019,1.210664486
+CHE,Switzerland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2021,2021,0.828635693
+CHE,Switzerland,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2023,2023,0.877196248
+TUR,Türkiye,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2023,2023,0.416334623
+USA,United States,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2023,2023,0.501087472
+ARG,Argentina,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2015,2015,0.211243914
+BGR,Bulgaria,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1991,1991,0.20005064
+BGR,Bulgaria,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1992,1992,0.230986306
+BGR,Bulgaria,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1993,1993,0.172792008
+BGR,Bulgaria,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1994,1994,0.150169247
+CHN,China (People’s Republic of),A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1991,1991,0.033664237
+CHN,China (People’s Republic of),A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1992,1992,0.03267926
+CHN,China (People’s Republic of),A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1993,1993,0.033166107
+CHN,China (People’s Republic of),A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1994,1994,0.034587063
+CHN,China (People’s Republic of),A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1995,1995,0.029294879
+CHN,China (People’s Republic of),A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1996,1996,0.028029126
+CHN,China (People’s Republic of),A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1997,1997,0.034203802
+CHN,China (People’s Republic of),A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1998,1998,0.033716148
+CHN,China (People’s Republic of),A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.03709828
+HRV,Croatia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2023,2023,0.317581842
+ROU,Romania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1995,1995,0.09531443
+ROU,Romania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1996,1996,0.094487912
+ROU,Romania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1997,1997,0.074452257
+ROU,Romania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1998,1998,0.083854711
+ROU,Romania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.067527355
+ROU,Romania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.056980999
+ROU,Romania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.071252323
+ROU,Romania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2002,2002,0.067781955
+ROU,Romania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2003,2003,0.088972976
+ROU,Romania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2004,2004,0.081770767
+ROU,Romania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2005,2005,0.086650754
+ROU,Romania,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2006,2006,0.149620174
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1994,1994,0.131437497
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1995,1995,0.159058935
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1996,1996,0.155482658
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1997,1997,0.181704564
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1998,1998,0.21295014
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.247441924
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.213545176
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.308573297
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2002,2002,0.316666274
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2003,2003,0.347864628
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2004,2004,0.393477445
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2005,2005,0.44438072
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2006,2006,0.437591146
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2007,2007,0.404018957
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2008,2008,0.442240244
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2009,2009,0.432710269
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2010,2010,0.407452931
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2011,2011,0.404112043
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2012,2012,0.384442356
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2013,2013,0.402015952
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2014,2014,0.420485983
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2015,2015,0.479673704
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2016,2016,0.471431031
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2017,2017,0.443254227
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2018,2018,0.433240677
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2019,2019,0.428691126
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2020,2020,0.421220239
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2021,2021,0.40400057
+SGP,Singapore,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2022,2022,0.439097471
+ZAF,South Africa,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.178250927
+TWN,Chinese Taipei,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.198112407
+TWN,Chinese Taipei,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.218812625
+GBR,United Kingdom,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2007,2007,0.254687671
+GBR,United Kingdom,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2008,2008,0.25499498
+GBR,United Kingdom,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2009,2009,0.280797675
+GBR,United Kingdom,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2010,2010,0.291933185
+GBR,United Kingdom,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2011,2011,0.269645553
+GBR,United Kingdom,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2012,2012,0.264343838
+GBR,United Kingdom,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2013,2013,0.272600557
+AUT,Austria,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1985,1985,0.205463209
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1989,1989,0.151265802
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1990,1990,0.173175263
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1991,1991,0.11868993
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1992,1992,0.068089322
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1993,1993,0.076035509
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1994,1994,0.128493136
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1995,1995,0.119384405
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1996,1996,0.137050623
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1997,1997,0.166078284
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1998,1998,0.138884313
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.127427411
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.125985822
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.145274239
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2002,2002,0.16158902
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2003,2003,0.171268925
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2004,2004,0.144875126
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2005,2005,0.133656626
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2006,2006,0.147717654
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2007,2007,0.178069912
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2008,2008,0.173950611
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2009,2009,0.232253261
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2010,2010,0.192766438
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2011,2011,0.177868714
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2012,2012,0.158818534
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2013,2013,0.157330954
+RUS,Russia,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2014,2014,0.165276393
+ISR,Israel,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.630137945
+ISR,Israel,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2009,2009,0.509256175
+DEU,Germany,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1981,1981,0.448422898
+DEU,Germany,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1983,1983,0.434017803
+DEU,Germany,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1985,1985,0.432329147
+DEU,Germany,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1989,1989,0.463039684
+DEU,Germany,A,Annual,G_BR,Basic research expenditure,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1993,1993,0.412850141

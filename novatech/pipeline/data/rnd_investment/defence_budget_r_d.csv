@@ -1,0 +1,191 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+CHL,Chile,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,0.038033322
+CHL,Chile,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,0.01707844
+CHL,Chile,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,0.027484234
+CHL,Chile,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,0.030539257
+CHL,Chile,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,0.019297358
+CHL,Chile,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,0.037449903
+CHL,Chile,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,0.021973339
+CHL,Chile,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,0.000489239
+CHL,Chile,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,0.032757658
+CHL,Chile,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,0.034985968
+ISL,Iceland,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,0.0
+IRL,Ireland,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2024,2024,0.0
+LVA,Latvia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,1.130046695
+LVA,Latvia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,0.335600543
+LVA,Latvia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,0.068359266
+LVA,Latvia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,0.373167598
+LVA,Latvia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,0.492655179
+LVA,Latvia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,0.478512341
+LVA,Latvia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,0.436720088
+LVA,Latvia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,1.234567901
+LVA,Latvia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,1.832460733
+LVA,Latvia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,1.931330472
+LVA,Latvia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,2.661596958
+LVA,Latvia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,1.612329579
+LVA,Latvia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,1.949443016
+LVA,Latvia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,3.669491525
+LVA,Latvia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2024,2024,4.042012949
+LUX,Luxembourg,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,0.0
+MEX,Mexico,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,0.0
+NZL,New Zealand,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1989,1989,1.743883394
+PRT,Portugal,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,0.054779512
+HRV,Croatia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2024,2024,0.135644309
+AUS,Australia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2024,2024,7.106843066
+BEL,Belgium,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1989,1989,0.440241079
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,0.546225479
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,2.156692659
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,1.016587973
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,1.603600141
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,1.698850533
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,1.312904339
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,1.007361948
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,1.691937641
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,5.225499535
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,3.309682214
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,3.972314149
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,6.859238941
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,3.28721376
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,1.986617169
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,1.734313097
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,2.37087101
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,1.907596082
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,1.737004755
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,1.886031569
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,0.919831021
+COL,Colombia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,0.919831021
+CZE,Czechia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2024,2024,0.787565045
+DNK,Denmark,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,0.484858041
+EST,Estonia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,0.0
+EST,Estonia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,0.590079264
+EST,Estonia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,1.927030509
+EST,Estonia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,0.988700565
+EST,Estonia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,1.035531066
+EST,Estonia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,0.973013141
+EST,Estonia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,1.185220061
+EST,Estonia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,0.95500785
+EST,Estonia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,0.349951147
+EST,Estonia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,0.285128824
+EST,Estonia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,0.322293081
+EST,Estonia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,0.46244877
+EST,Estonia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,1.326001903
+EST,Estonia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,1.494428821
+FIN,Finland,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,1.539925845
+FRA,France,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,27.9312592
+DEU,Germany,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,3.830174276
+DEU,Germany,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,3.11678258
+GRC,Greece,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,0.767517194
+GRC,Greece,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,1.731608491
+HUN,Hungary,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,0.17306754
+ITA,Italy,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2024,2024,0.582248817
+KOR,Korea,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,12.41986005
+LTU,Lithuania,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,0.079547948
+NLD,Netherlands,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,2.214140056
+NOR,Norway,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,2.998480222
+POL,Poland,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,7.154318404
+POL,Poland,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,4.686563939
+SVK,Slovak Republic,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,9.242067699
+SVN,Slovenia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,2.372378404
+ESP,Spain,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1984,1984,6.621237455
+SWE,Sweden,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,8.373488435
+CHE,Switzerland,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1981,1981,12.65544989
+TUR,Türkiye,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2024,2024,4.860272777
+GBR,United Kingdom,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,30.55483642
+USA,United States,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,54.13059263
+USA,United States,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,53.203424
+BGR,Bulgaria,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,0.447079863
+ROU,Romania,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,3.233949155
+RUS,Russia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,30.8041255
+RUS,Russia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,38.78532761
+RUS,Russia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,35.48748915
+RUS,Russia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,40.15758087
+RUS,Russia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,29.00929443
+RUS,Russia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,39.99991646
+RUS,Russia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,38.29514829
+RUS,Russia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,43.53946635
+RUS,Russia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,44.65368493
+RUS,Russia,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,52.08149675
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,12.87197602
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,11.42147662
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,11.73723895
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,10.7309055
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,10.64360849
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,9.376395575
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,9.025725387
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,5.34905981
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,7.025816248
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,6.845631247
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,5.797921503
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,3.314139318
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,2.853883882
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,2.564558196
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,2.525199854
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,5.248325002
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,6.441069717
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,6.956458272
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,9.826450192
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,8.072299654
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,7.968760485
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,10.03166135
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,8.945684452
+TWN,Chinese Taipei,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2024,2024,6.417432214
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1991,1991,16.08630585
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1992,1992,15.11488337
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1993,1993,14.251618
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,14.05943941
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,12.72757846
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,12.59384642
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,11.43682842
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,11.02500758
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,10.36433142
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,9.784502003
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,11.92830623
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,10.98513159
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,10.87349974
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,8.374476973
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,8.099834304
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,8.616603318
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,8.59810878
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,6.989174843
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,6.694988889
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,4.990197135
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,3.322338557
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,3.40708687
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,2.924940603
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,2.999836617
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,2.823727425
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,2.94280156
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,3.316419225
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,2.836109023
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,3.389129758
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,3.434899748
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,3.825019634
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,4.005741768
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,4.314833048
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2024,2024,4.994103888
+OECD,OECD,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,26.60588177
+AUT,Austria,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2024,2024,0.256332408
+CAN,Canada,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,2.937454808
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,5.969453129
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,6.181075066
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,5.880868985
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,5.839586227
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,4.754864406
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,4.64179999
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,4.143353875
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,4.295444271
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,4.047988575
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,4.470270748
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,5.141447876
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,4.040894983
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,5.135949802
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,4.479591075
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,5.15537712
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,3.696622464
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,4.774382009
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,2.641840996
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,2.914719454
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,4.622708335
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,4.424152245
+JPN,Japan,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,4.363438842
+ARG,Argentina,A,Annual,C_DF,Defence Budget R&D,PT_GBARD,Percentage of government allocations for R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,1.424293728

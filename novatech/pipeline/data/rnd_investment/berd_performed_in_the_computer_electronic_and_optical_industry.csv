@@ -1,0 +1,654 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,2.43108935
+AUT,Austria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,13.58522158
+BEL,Belgium,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,10.60705497
+CHL,Chile,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,0.351900727
+CZE,Czechia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,4.256039337
+DNK,Denmark,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,8.740486423
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,6.081057975
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,2.637991077
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,3.447587822
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,2.473382024
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,1.206120619
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,1.059374759
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,1.683804627
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,3.378787587
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,4.775761922
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,6.456791897
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,9.750800724
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,10.07491604
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,11.83436853
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,11.29288096
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,10.0175479
+FIN,Finland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,52.7670572
+FIN,Finland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,52.39695823
+FRA,France,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,11.109731
+FRA,France,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,11.42134552
+DEU,Germany,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,14.92033707
+DEU,Germany,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,15.29289604
+GRC,Greece,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,1.962953313
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,4.086890336
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,1.991492653
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,1.595526961
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,1.012776191
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,1.181311039
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,1.397653636
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,1.636477884
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,2.180641184
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,1.987974978
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,3.552061534
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,4.210965128
+IRL,Ireland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,11.58627296
+ITA,Italy,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,14.67553706
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,28.45472011
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,27.62019199
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,26.33686653
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,24.41497871
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,25.60732438
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,24.32145007
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,22.94788313
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,21.2513727
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,21.07731073
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,19.7293857
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,19.34513176
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,19.46199926
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,18.67962889
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,20.80830265
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,17.04677629
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,15.88844992
+KOR,Korea,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,49.86388416
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,5.622433283
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,4.128490648
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,4.210417293
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,3.260905547
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,5.785627284
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,8.121827411
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,5.017301038
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,8.75331565
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,13.33333333
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,8.506666667
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,11.79265659
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,6.218323587
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,6.167873771
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,7.74354166
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,5.629961128
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,7.279798925
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,7.088419357
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,6.994629894
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,6.922990752
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,6.708260957
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,6.763168753
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,7.588532884
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,7.245111732
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,11.16775655
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,9.104062451
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,8.896184223
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,8.891585059
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,13.53227243
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,15.65994453
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,2.225459508
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,5.325091827
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,0.02771503
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,0.025422269
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,2.54608077
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,2.089404908
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,0.432035265
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,0.764763025
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,1.093995061
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,1.318457317
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,4.08882082
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,2.908749353
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,2.271493133
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,2.42900111
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,2.144819697
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,2.143759386
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,0.798156427
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,0.877463998
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,2.768246707
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,2.930312908
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,3.717626698
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,4.997731436
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,4.001516098
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,4.001516098
+NLD,Netherlands,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,6.807183568
+NLD,Netherlands,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,7.009741635
+NLD,Netherlands,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,6.967945349
+NLD,Netherlands,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,7.12430056
+NLD,Netherlands,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,7.274772663
+NLD,Netherlands,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,7.319512639
+NLD,Netherlands,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,7.31892622
+NLD,Netherlands,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,7.073249959
+NLD,Netherlands,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,7.27314531
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,9.52134591
+POL,Poland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,3.560132836
+PRT,Portugal,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,6.839431858
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,5.63855615
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,6.420863294
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,7.075944294
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,1.362177362
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,0.912070869
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,1.311137335
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,1.598723364
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,1.490999617
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,1.350058896
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,1.417931649
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,1.713307557
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,1.900718889
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,1.505159121
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,1.745974286
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,1.511895788
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,1.604043503
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,1.33506653
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,0.934562724
+SVN,Slovenia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,14.47432215
+ESP,Spain,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,4.910688877
+SWE,Sweden,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,2.460690989
+CHE,Switzerland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,13.07228248
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,14.38550479
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,13.87723238
+GBR,United Kingdom,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,3.606008352
+USA,United States,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,21.98674635
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,2.706908826
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,3.270440252
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,2.652504154
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,3.031227467
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,2.227177792
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,0.585943478
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,1.994638784
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,1.76123525
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,2.349430264
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,3.494548684
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,4.572325127
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,4.433492925
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,5.571875058
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,3.306829965
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,4.223552513
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,4.568901885
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,4.075453145
+CHN,China (People’s Republic of),A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,22.35059939
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,1.462651421
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,2.060942872
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,1.625526354
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,0.59158172
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,1.428390342
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,1.341465121
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,1.609644397
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,0.826960638
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,0.963345865
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,1.045967189
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,13.39542507
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,8.749589442
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,12.63531683
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,19.86951189
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,18.54684182
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,18.29711956
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,1.316328165
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,0.858161368
+ROU,Romania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,1.827346062
+SGP,Singapore,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,61.18285343
+SGP,Singapore,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,43.96131831
+TWN,Chinese Taipei,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,53.19051576
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,52.7378746
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,64.12389221
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,73.13076775
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,71.68291639
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,84.71730957
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,114.1466708
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,124.0130287
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,145.9023339
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,130.7339428
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,104.8906362
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,145.9810485
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,154.5762786
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,137.1398582
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,197.6903279
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,208.4448201
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,169.3532216
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,208.0239605
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,208.2131394
+AUS,Australia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,182.7087317
+AUT,Austria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,618.9037415
+AUT,Austria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,654.8449183
+AUT,Austria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,715.0485719
+AUT,Austria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,744.217053
+AUT,Austria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,805.0980036
+AUT,Austria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,846.7899437
+AUT,Austria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,970.8852034
+AUT,Austria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,1233.96369
+AUT,Austria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,529.684425
+AUT,Austria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,672.6853092
+AUT,Austria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,714.0836048
+AUT,Austria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,853.5221883
+AUT,Austria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,1015.728911
+AUT,Austria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,1175.840223
+AUT,Austria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,1581.363722
+BEL,Belgium,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,580.8704541
+BEL,Belgium,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,649.5452345
+BEL,Belgium,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,744.1699658
+BEL,Belgium,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,843.221625
+BEL,Belgium,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,571.9426735
+BEL,Belgium,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,517.6567596
+BEL,Belgium,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,547.2012527
+BEL,Belgium,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,556.1479356
+BEL,Belgium,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,486.3841969
+BEL,Belgium,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,533.5536361
+CHL,Chile,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,1.345403018
+CHL,Chile,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,2.258671697
+CHL,Chile,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,2.061424792
+CHL,Chile,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,2.060428664
+CZE,Czechia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,72.36938277
+CZE,Czechia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,41.13366694
+CZE,Czechia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,29.37389244
+CZE,Czechia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,23.71469069
+CZE,Czechia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,16.74895603
+CZE,Czechia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,24.68410954
+CZE,Czechia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,31.81702616
+CZE,Czechia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,28.21212561
+CZE,Czechia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,25.61393833
+CZE,Czechia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,46.41847958
+CZE,Czechia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,46.51645895
+CZE,Czechia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,66.05677142
+CZE,Czechia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,64.6141944
+DNK,Denmark,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,544.9823507
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,9.035369752
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,4.350016634
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,5.880479155
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,5.638584845
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,5.725178157
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,4.452439772
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,5.015083543
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,8.004890094
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,12.39181161
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,17.02855373
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,26.18039479
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,28.9555538
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,54.05810711
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,65.04959681
+EST,Estonia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,63.93447901
+FIN,Finland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,499.9133009
+FIN,Finland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,664.7294596
+FIN,Finland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,807.6656765
+FIN,Finland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,1034.229609
+FIN,Finland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,1311.907647
+FIN,Finland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,1628.877422
+FIN,Finland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,1580.203666
+FIN,Finland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,1622.92368
+FIN,Finland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,1822.37359
+FIN,Finland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,1977.296661
+FIN,Finland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,2111.44222
+FIN,Finland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,2274.768807
+FIN,Finland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,2530.33539
+FRA,France,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,3817.942754
+FRA,France,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,3556.277201
+FRA,France,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,3824.791311
+FRA,France,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,3583.073451
+FRA,France,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,3861.667366
+FRA,France,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,4071.808731
+FRA,France,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,4572.283239
+FRA,France,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,4737.97955
+FRA,France,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,4754.669048
+FRA,France,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,5027.595065
+FRA,France,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,5053.444811
+FRA,France,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,4937.814979
+FRA,France,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,5542.695068
+FRA,France,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,5706.111012
+DEU,Germany,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,5342.337935
+DEU,Germany,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,5165.503826
+DEU,Germany,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,4880.167273
+DEU,Germany,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,4801.654377
+DEU,Germany,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,4893.887403
+DEU,Germany,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,4877.562141
+DEU,Germany,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,5041.08349
+DEU,Germany,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,5130.729066
+DEU,Germany,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,5570.045531
+DEU,Germany,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,5665.137845
+DEU,Germany,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,6596.679125
+DEU,Germany,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,6514.595067
+DEU,Germany,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,6525.112599
+DEU,Germany,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,6679.990471
+DEU,Germany,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,6607.911494
+DEU,Germany,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,7424.341538
+GRC,Greece,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,25.25339023
+GRC,Greece,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,20.24082485
+GRC,Greece,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,24.50910198
+GRC,Greece,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,36.47150129
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,15.1349477
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,15.66393763
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,9.319752791
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,17.88652109
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,15.87381545
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,13.94606605
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,36.18401995
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,41.8327795
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,50.41450014
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,48.66397497
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,43.57839657
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,57.19305496
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,65.15544956
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,79.09485623
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,61.21889502
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,97.31554516
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,88.72464909
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,112.9979977
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,97.03721544
+HUN,Hungary,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,95.38046818
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,2.706122602
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,2.840895363
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,2.373590899
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,2.880812279
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,3.579766504
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,4.24912265
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,7.652098051
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,6.854986579
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,16.24992594
+ISL,Iceland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,22.2108921
+IRL,Ireland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,219.1182224
+IRL,Ireland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,251.6011708
+IRL,Ireland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,289.193833
+IRL,Ireland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,313.443211
+IRL,Ireland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,397.965245
+IRL,Ireland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,506.688268
+ITA,Italy,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,1478.568773
+ITA,Italy,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,1545.153126
+ITA,Italy,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,1505.188537
+ITA,Italy,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,1562.160711
+ITA,Italy,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,1576.575554
+ITA,Italy,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,1564.18107
+ITA,Italy,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,1575.522173
+ITA,Italy,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,1370.764332
+ITA,Italy,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,1576.579074
+ITA,Italy,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,1654.455636
+ITA,Italy,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,1613.18538
+ITA,Italy,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,1620.180866
+ITA,Italy,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,1497.805572
+ITA,Italy,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,1494.653924
+ITA,Italy,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,1518.720663
+ITA,Italy,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,1464.313637
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,32708.01144
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,32229.38741
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,27392.76451
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,26248.84508
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,29244.75379
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,28387.1031
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,28750.82091
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,28017.75677
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,27883.94673
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,24901.71923
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,25398.35129
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,26591.71717
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,25716.57642
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,28629.5749
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,24440.86783
+JPN,Japan,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,25435.64776
+KOR,Korea,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,3289.751037
+KOR,Korea,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,3831.185327
+KOR,Korea,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,4332.045051
+KOR,Korea,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,3802.900584
+KOR,Korea,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,5136.077639
+KOR,Korea,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,6089.27964
+KOR,Korea,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,7302.642262
+KOR,Korea,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,8089.6939
+KOR,Korea,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,8767.698722
+KOR,Korea,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,10679.01771
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,3.461092046
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,2.457273712
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,3.505332517
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,2.568876182
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,3.75343307
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,6.409351398
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,5.828438396
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,6.634024412
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,7.42982507
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,6.583627572
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,11.14443761
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,6.648580707
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,10.15398139
+LVA,Latvia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,15.48118877
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,6.994337961
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,8.453195171
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,10.1587033
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,11.47101334
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,12.28743459
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,12.80487472
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,17.77587389
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,18.17211391
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,18.93079504
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,35.18039852
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,36.34858163
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,43.30099707
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,54.44196636
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,94.30264187
+LTU,Lithuania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,117.6476636
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,10.59011059
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,20.90311034
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,0.129652954
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,0.126805301
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,21.03031913
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,18.70326093
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,4.333544121
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,8.388500558
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,14.97399117
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,18.82066116
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,85.41341566
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,73.00857256
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,61.09725573
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,65.83681033
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,54.63814811
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,61.19755629
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,23.93653341
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,27.58502739
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,62.79912552
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,65.45072622
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,62.81627735
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,89.09701764
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,82.1817757
+MEX,Mexico,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,72.77852051
+NLD,Netherlands,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,793.0681563
+NLD,Netherlands,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,818.4984224
+NLD,Netherlands,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,818.7602095
+NLD,Netherlands,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,896.3506633
+NLD,Netherlands,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,992.136982
+NLD,Netherlands,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,1036.374082
+NLD,Netherlands,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,1129.893455
+NLD,Netherlands,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,1164.706226
+NLD,Netherlands,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,1279.77809
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,123.1308356
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,126.0645334
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,122.9313001
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,116.5678115
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,111.6863615
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,114.6337084
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,119.808057
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,127.1095048
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,135.1058406
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,135.6131992
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,128.9118473
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,147.4759713
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,204.7520339
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,226.4799391
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,179.7465428
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,176.6413322
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,171.5493039
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,178.9272241
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,176.1194212
+NOR,Norway,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,206.1971125
+POL,Poland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,25.16627505
+POL,Poland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,28.11098964
+POL,Poland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,28.76520057
+PRT,Portugal,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,22.7018377
+PRT,Portugal,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,24.96054356
+PRT,Portugal,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,25.33914726
+PRT,Portugal,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,23.64251641
+PRT,Portugal,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,22.57775237
+PRT,Portugal,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,27.92654362
+PRT,Portugal,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,34.11109866
+PRT,Portugal,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,30.22631518
+PRT,Portugal,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,26.89957307
+PRT,Portugal,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,36.56165491
+PRT,Portugal,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,49.73529378
+PRT,Portugal,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,83.34051622
+PRT,Portugal,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,121.8072498
+PRT,Portugal,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,78.67680342
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,12.39564206
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,13.34297126
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,14.28735923
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,3.439701356
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,2.200248051
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,4.575519359
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,5.497754642
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,7.150843525
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,7.768685195
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,7.20569563
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,9.036533612
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,12.19012623
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,11.81319006
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,13.47906613
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,12.62188295
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,14.87866314
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,14.07995078
+SVK,Slovak Republic,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,11.65951363
+SVN,Slovenia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,4.721108383
+SVN,Slovenia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,11.90281397
+SVN,Slovenia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,29.47643095
+SVN,Slovenia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,33.46193515
+SVN,Slovenia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,41.83970189
+SVN,Slovenia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,43.21541874
+SVN,Slovenia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,47.33127097
+SVN,Slovenia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,56.41273347
+SVN,Slovenia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,73.04580379
+SVN,Slovenia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,66.05267219
+SVN,Slovenia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,62.37530395
+SVN,Slovenia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,63.65920897
+SVN,Slovenia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,66.72843609
+SVN,Slovenia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,67.01039729
+SVN,Slovenia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,68.77473397
+ESP,Spain,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,430.4879921
+ESP,Spain,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,314.7841666
+ESP,Spain,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,325.562847
+ESP,Spain,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,267.2512286
+ESP,Spain,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,299.2206197
+ESP,Spain,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,319.1620841
+ESP,Spain,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,364.8040085
+ESP,Spain,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,499.8855198
+SWE,Sweden,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,2170.577642
+SWE,Sweden,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,1994.899228
+SWE,Sweden,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,2059.705855
+SWE,Sweden,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,1949.412131
+SWE,Sweden,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,1200.24124
+SWE,Sweden,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,260.2942821
+SWE,Sweden,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,371.0661121
+CHE,Switzerland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,407.6613067
+CHE,Switzerland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,437.3867015
+CHE,Switzerland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,472.2269592
+CHE,Switzerland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,552.4235795
+CHE,Switzerland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,616.982301
+CHE,Switzerland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,667.8305893
+CHE,Switzerland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,812.5756407
+CHE,Switzerland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,936.0630223
+CHE,Switzerland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,1056.877681
+CHE,Switzerland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,1234.335631
+CHE,Switzerland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,1289.84428
+CHE,Switzerland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,1410.182047
+CHE,Switzerland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,1659.031647
+CHE,Switzerland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,1751.462284
+CHE,Switzerland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,1668.743771
+CHE,Switzerland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,1604.429418
+CHE,Switzerland,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,1909.259732
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,58.14338824
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,116.1269347
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,132.6318406
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,144.0044021
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,137.6458705
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,147.5784194
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,166.9632885
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,141.0863588
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,102.042597
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,124.2751642
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,187.9649424
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,196.6210912
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,232.2281955
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,140.4895331
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,169.8283387
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,279.2484367
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,301.7134228
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,424.827846
+TUR,Türkiye,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,480.7583177
+GBR,United Kingdom,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,2821.292227
+USA,United States,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,27610.74039
+USA,United States,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,26989.8351
+USA,United States,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,27089.93367
+USA,United States,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,26270.23787
+USA,United States,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,27799.26995
+USA,United States,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,28993.79373
+USA,United States,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,23346.22911
+USA,United States,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,26316.18605
+USA,United States,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,30081.79841
+USA,United States,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,37678.73274
+USA,United States,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,45599.75954
+USA,United States,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,41513.51376
+USA,United States,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,38358.2572
+USA,United States,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,51761.49158
+USA,United States,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,53840.9244
+USA,United States,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,49725.00568
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,2.644642254
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,4.239028834
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,3.957621891
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,4.730095718
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,6.977305072
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,1.911348888
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,8.645855648
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,8.252867872
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,15.52560303
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,32.13182148
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,36.89423042
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,35.01225319
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,48.83520544
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,32.93696921
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,43.22842259
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,46.6500274
+BGR,Bulgaria,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,48.11213476
+CHN,China (People’s Republic of),A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,4433.485452
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,3.406963797
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,4.211801511
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,4.365141595
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,2.079942547
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,4.197924752
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,3.730135255
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,4.79860863
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,2.568291477
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,3.629093372
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,3.695502509
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,55.76475259
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,36.20211728
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,58.14079384
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,107.2764496
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,127.7623233
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,133.844797
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,10.89433052
+HRV,Croatia,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,10.69046707
+ROU,Romania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,6.286037792
+ROU,Romania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,7.378100063
+ROU,Romania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,8.337808026
+ROU,Romania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,10.93668046
+ROU,Romania,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,11.13554017
+SGP,Singapore,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,383.274305
+SGP,Singapore,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,479.0626638
+SGP,Singapore,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,621.078354
+SGP,Singapore,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,664.4917214
+SGP,Singapore,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,766.342666
+SGP,Singapore,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,868.6874768
+SGP,Singapore,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,1064.242745
+SGP,Singapore,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,1284.996406
+SGP,Singapore,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,1182.164762
+SGP,Singapore,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,1343.965113
+SGP,Singapore,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,1386.444299
+SGP,Singapore,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,1453.326799
+SGP,Singapore,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,1694.496752
+SGP,Singapore,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,2644.457119
+SGP,Singapore,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,3748.434155
+SGP,Singapore,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,1914.756893
+TWN,Chinese Taipei,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,2492.816829
+CAN,Canada,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,14.89425619
+ISR,Israel,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,17.43942057
+CAN,Canada,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,2008.279339
+ISR,Israel,A,Annual,B_COMP,"BERD performed in the computer, electronic and optical industry",USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,1231.094908

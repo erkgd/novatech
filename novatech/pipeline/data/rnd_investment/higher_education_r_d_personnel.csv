@@ -1,0 +1,997 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1981,1981,18239.0
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1984,1984,20844.0
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1985,1985,20143.0
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1986,1986,23217.0
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1987,1987,24323.0
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1988,1988,24902.0
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1990,1990,27081.0
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1992,1992,35418.0
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1994,1994,40096.0
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1996,1996,42738.56
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,45501.5
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2000,2000,46286.93
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,49612.0
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,55203.9
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,58905.2
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,61773.2
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,69392.3
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,74669.0
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,78038.1
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,79007.5
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,81716.70475
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,81089.8
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,81705.2
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1981,1981,36630.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1982,1982,36820.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1983,1983,36750.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1984,1984,37250.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1985,1985,36230.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1986,1986,36870.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1987,1987,37770.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1988,1988,38520.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1989,1989,39040.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1990,1990,39780.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1991,1991,40590.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1992,1992,42230.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1993,1993,43670.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1994,1994,43460.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1995,1995,43020.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1996,1996,45430.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1997,1997,44920.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,44320.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,44590.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2000,2000,45150.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,46300.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,47340.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,51880.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,54730.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,56950.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,57270.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2007,2007,60140.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,62480.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2009,2009,60180.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,67590.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,70010.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,71320.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,74730.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,72450.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2015,2015,72470.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,73230.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,74050.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,75050.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,77670.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,79950.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,82770.0
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,84150.0
+CZE,Czechia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1994,1994,3397.0
+DNK,Denmark,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1996,1996,7676.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1995,1995,2217.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1996,1996,2209.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1997,1997,3043.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,3077.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,2907.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2000,2000,2305.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,2319.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,2565.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,2454.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,2752.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,2176.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,2290.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2007,2007,2406.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,2389.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2009,2009,2688.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,2465.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,2735.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,3000.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,2850.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,3102.6
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2015,2015,3062.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,2969.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,3015.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,3232.6
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,2956.9
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,2855.6
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,2869.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,3000.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,3319.0
+FIN,Finland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,15846.6
+FRA,France,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,108794.0
+FRA,France,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,109883.0427
+DEU,Germany,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,156543.0
+DEU,Germany,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,157813.0
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,12994.0
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,14111.0
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,14703.0
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,14303.0
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,15390.0
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,13958.0
+ISL,Iceland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,675.989
+ISL,Iceland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,764.569
+IRL,Ireland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1993,1993,2150.0
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1995,1995,31511.0
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1996,1996,28274.0
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1997,1997,28546.0
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,34753.0
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,36534.0
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2000,2000,36209.0
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,32442.0
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,35493.0
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,40719.0
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,41078.4603
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,42156.9906
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,44150.2936
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1996,1996,6192.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1997,1997,6020.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,6659.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,6827.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2000,2000,6248.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,6615.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,5712.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,5827.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,6535.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,6699.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,7237.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2007,2007,7350.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,7609.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2009,2009,7470.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,7692.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,6859.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,6514.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,6452.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,6260.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2015,2015,5737.0
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,5895.3
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,5386.6
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,5318.9
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,5876.3
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,6605.8
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,6912.9
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,6969.3
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,6335.5
+LUX,Luxembourg,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,34.0
+LUX,Luxembourg,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2007,2007,209.4
+MEX,Mexico,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,14277.0
+MEX,Mexico,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,14143.0
+MEX,Mexico,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,24444.0
+MEX,Mexico,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,25218.0
+MEX,Mexico,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,25136.23747
+NLD,Netherlands,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,32331.0
+NZL,New Zealand,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,15000.0
+NOR,Norway,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1982,1982,4960.0
+NOR,Norway,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1984,1984,5080.0
+NOR,Norway,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1987,1987,5334.0
+NOR,Norway,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1989,1989,5784.0
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,65325.0
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,70171.9
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,73196.0
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,72159.0
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,73941.0
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,74075.9
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,74069.9
+SVN,Slovenia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,2395.209
+SVN,Slovenia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,2658.847
+SVN,Slovenia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,2887.712
+SVN,Slovenia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,2910.7
+SVN,Slovenia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,3108.7
+SVN,Slovenia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,3103.0
+SVN,Slovenia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,3394.0
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,77238.1
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,74922.6
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,73427.7
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2015,2015,73327.0
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,75191.1
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,79285.5
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,80318.2
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,83048.2
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,84324.6
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,88227.0
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,92031.0
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,98957.0
+SWE,Sweden,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,17601.0
+SWE,Sweden,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,19471.0
+SWE,Sweden,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,21781.0
+SWE,Sweden,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,22410.0
+SWE,Sweden,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,21918.0
+SWE,Sweden,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,19453.0
+CHE,Switzerland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,33190.0
+CHE,Switzerland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,35729.0
+CHE,Switzerland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,36004.0
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,16798.0
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,17544.0
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,24226.0
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,24742.0
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,25433.94742
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,26712.71117
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2007,2007,29543.2482
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,29911.7102
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2009,2009,31037.0579
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,32912.6019
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,35644.4669
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,40800.74693
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,42574.33569
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,41268.68056
+GBR,United Kingdom,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,152634.23
+USA,United States,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,457440.0
+USA,United States,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,471904.0
+USA,United States,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,500603.0
+USA,United States,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,518383.0
+ARG,Argentina,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,29414.96
+BGR,Bulgaria,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,3923.0
+CHN,China (People’s Republic of),A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,176000.0
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,7444.0
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,3708.0
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,4697.0
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,3980.8
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,4051.8
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2007,2007,4383.9
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,4640.4
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2009,2009,4501.4
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,4608.9
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,4465.6
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,4414.0
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,4485.7
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,4180.7
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2015,2015,4669.1
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,5378.2
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,5354.4
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,5342.4
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,6051.9
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,6183.9
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,6382.2
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,5973.8
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,5933.2
+ROU,Romania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,8879.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1994,1994,133170.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1995,1995,116404.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1996,1996,106344.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1997,1997,102627.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,96507.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,102037.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2000,2000,99552.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,103194.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,98239.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,99299.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,99402.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,97672.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,100990.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2007,2007,105643.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,106816.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2009,2009,106443.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,113353.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,121151.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,119360.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,118971.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,121526.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2015,2015,121680.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,110379.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,101628.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,107756.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,116732.0
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,109662.0
+SGP,Singapore,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1995,1995,1739.3
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,9517.0
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,8557.0
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,11380.93
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,10611.18
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,11002.02
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2007,2007,11503.25
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,11168.95
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2009,2009,11870.43
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,12477.26
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,14563.39
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,15614.4
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,17777.67
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,17944.4
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2015,2015,20812.0
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,22061.3
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,23415.05
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,24456.78
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,25109.38
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,24781.31
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,24789.76
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,24406.11
+TWN,Chinese Taipei,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,13840.44905
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1981,1981,40.95706458
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1984,1984,40.66645856
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1985,1985,37.82083779
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1986,1986,38.64411858
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1987,1987,38.79142611
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1988,1988,37.77265419
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1990,1990,39.22054223
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1992,1992,44.54534021
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1994,1994,46.14947245
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1996,1996,47.12520499
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1998,1998,49.68313035
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2000,2000,48.40686003
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2002,2002,46.27596564
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2004,2004,47.51003062
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2006,2006,46.49121007
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2008,2008,44.92965604
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2014,2014,30.64591176
+CZE,Czechia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2005,2005,25.29793507
+DNK,Denmark,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2022,2022,37.04274762
+DNK,Denmark,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2023,2023,35.49430273
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1998,1998,66.89130435
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1999,1999,63.96039604
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2000,2000,62.12938005
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2001,2001,62.77747699
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2002,2002,62.12157907
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2003,2003,59.21814672
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2004,2004,58.12038015
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2005,2005,49.88537368
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2006,2006,48.30204598
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2007,2007,48.1007597
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2008,2008,46.97208022
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2009,2009,49.50276243
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2010,2010,46.71214705
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2011,2011,47.78127184
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2012,2012,51.2382579
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2013,2013,48.65141687
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2014,2014,53.58641773
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2015,2015,54.32931157
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2016,2016,51.43797644
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2017,2017,49.85119048
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2018,2018,52.28121816
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2019,2019,46.24274745
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2020,2020,44.27836011
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2021,2021,42.29691877
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2022,2022,37.19776813
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2023,2023,37.83629731
+FIN,Finland,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1997,1997,28.73521427
+FIN,Finland,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2011,2011,29.0625381
+FRA,France,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2013,2013,26.3706213
+DEU,Germany,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2021,2021,20.76332334
+DEU,Germany,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2023,2023,19.14286338
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1981,1981,14.60048144
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1982,1982,16.13859777
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1983,1983,15.88633566
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1984,1984,15.96029173
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1985,1985,16.37090984
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1986,1986,16.04134451
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1987,1987,16.98604612
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1988,1988,19.31704719
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1989,1989,20.50572429
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1990,1990,24.3046394
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1991,1991,28.77164336
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1992,1992,32.72569444
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1993,1993,34.39338317
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1994,1994,34.58287895
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1995,1995,32.21853459
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1996,1996,33.16140777
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1997,1997,34.73359669
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1998,1998,37.21880384
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1999,1999,34.93834685
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2000,2000,37.64340954
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2001,2001,36.60099381
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2002,2002,35.97856811
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2003,2003,35.48539316
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2018,2018,23.77502104
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2019,2019,24.78092127
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2020,2020,24.65787885
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2021,2021,23.39040704
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2022,2022,24.55015314
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2023,2023,23.36497096
+ISL,Iceland,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1998,1998,29.74092854
+ISL,Iceland,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2002,2002,27.33472742
+IRL,Ireland,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2018,2018,35.25669858
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1995,1995,20.69728796
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1996,1996,20.8352063
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1997,1997,20.90378518
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1998,1998,27.00961382
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1999,1999,26.49810697
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2000,2000,26.22377369
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2001,2001,19.57698458
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2002,2002,20.603123
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2003,2003,21.86665951
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2004,2004,21.16851798
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2005,2005,19.57647457
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2006,2006,18.58181439
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1996,1996,49.26406238
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1997,1997,49.46183551
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1998,1998,51.83311279
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1999,1999,53.36095045
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2000,2000,52.98956831
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2001,2001,55.3602812
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2002,2002,59.93075228
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2003,2003,60.39593698
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2004,2004,61.90205551
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2005,2005,60.88892929
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2006,2006,63.58843687
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2007,2007,58.89423077
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2008,2008,60.85252719
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2009,2009,62.58378016
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2010,2010,62.46041413
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2011,2011,61.38906292
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2012,2012,62.53840246
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2013,2013,58.23104693
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2014,2014,53.09134085
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2015,2015,54.08692373
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2016,2016,53.96748384
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2017,2017,46.5280597
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2018,2018,44.48803091
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2019,2019,45.20995861
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2020,2020,46.37146026
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2021,2021,46.34093694
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2022,2022,44.46209497
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2023,2023,43.91729366
+LUX,Luxembourg,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2003,2003,0.847880299
+LUX,Luxembourg,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2007,2007,4.547725052
+MEX,Mexico,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2004,2004,32.54340185
+NLD,Netherlands,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2013,2013,23.85083545
+NLD,Netherlands,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2022,2022,22.04998556
+NZL,New Zealand,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2021,2021,39.47368421
+NOR,Norway,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1981,1981,33.27494442
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2017,2017,45.33215825
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2018,2018,43.31783267
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2019,2019,44.63007451
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2020,2020,41.61620286
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2021,2021,39.90051448
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2022,2022,37.96902647
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2023,2023,37.05963171
+SVN,Slovenia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2017,2017,16.27922103
+SVN,Slovenia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2018,2018,16.95075964
+SVN,Slovenia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2019,2019,17.00358877
+SVN,Slovenia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2020,2020,17.29121865
+SVN,Slovenia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2021,2021,17.86988468
+SVN,Slovenia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2022,2022,17.87854344
+SVN,Slovenia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2023,2023,18.98316461
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2008,2008,36.55763913
+SWE,Sweden,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2017,2017,22.71050738
+CHE,Switzerland,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2019,2019,38.49008466
+CHE,Switzerland,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2021,2021,39.29070215
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2001,2001,60.64697812
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2002,2002,60.57174423
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2003,2003,63.2400543
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2004,2004,61.9166876
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2005,2005,51.64102827
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2006,2006,49.06463341
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2007,2007,46.61541613
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2008,2008,44.48227917
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2009,2009,42.21550338
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2010,2010,40.23961522
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2011,2011,38.40953205
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2012,2012,38.81284537
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2013,2013,37.68671897
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2014,2014,35.74774611
+GBR,United Kingdom,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2005,2005,46.9764478
+ARG,Argentina,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2009,2009,35.55044308
+BGR,Bulgaria,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2023,2023,15.43880362
+CHN,China (People’s Republic of),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1999,1999,21.41900937
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2002,2002,57.4382716
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2003,2003,40.53344993
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2004,2004,42.08027235
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2005,2005,42.94097342
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2006,2006,42.57970954
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2007,2007,43.30248224
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2008,2008,43.84685161
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2009,2009,40.8653497
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2010,2010,42.44469821
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2011,2011,42.04025531
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2012,2012,42.5737131
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2013,2013,42.93234306
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2014,2014,41.69650426
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2015,2015,43.86396731
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2016,2016,46.62141662
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2017,2017,45.46180102
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2018,2018,41.00391434
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2019,2019,41.76114604
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2020,2020,39.85241993
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2021,2021,38.61400515
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2022,2022,34.74816336
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2023,2023,35.60575146
+ROU,Romania,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2011,2011,29.84638139
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1994,1994,10.53445114
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1995,1995,9.615484694
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1996,1996,9.552622785
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1997,1997,9.746033525
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1998,1998,9.974894031
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1999,1999,10.31415428
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2000,2000,9.883475617
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2001,2001,10.23657586
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2002,2002,9.954765345
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2003,2003,10.20144198
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2004,2004,10.44611584
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2005,2005,10.61980003
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2006,2006,11.01898617
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2007,2007,11.57996736
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2008,2008,12.2809196
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2009,2009,12.58277754
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2010,2010,13.49453328
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2011,2011,14.43677958
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2012,2012,14.40848092
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2013,2013,14.3904985
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2014,2014,14.65598958
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2015,2015,14.59598347
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2016,2016,13.75752975
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2017,2017,13.06012298
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2018,2018,14.20717188
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2019,2019,15.48588743
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2020,2020,14.6465773
+SGP,Singapore,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1995,1995,18.31516875
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2001,2001,44.89998113
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2003,2003,33.97164993
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2004,2004,38.32417175
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2005,2005,36.84679307
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2006,2006,35.50826723
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2007,2007,36.69016194
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2008,2008,36.26099985
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2009,2009,38.42647629
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2010,2010,42.31527598
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2011,2011,47.01138825
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2012,2012,44.5485488
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2013,2013,46.83698278
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2014,2014,46.65124139
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2015,2015,50.69359023
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2016,2016,51.86866668
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2017,2017,52.90424837
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2018,2018,55.8701923
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2019,2019,59.98963117
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2020,2020,57.81365809
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2021,2021,55.88892088
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2022,2022,54.94370693
+TWN,Chinese Taipei,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1998,1998,11.82009926
+TWN,Chinese Taipei,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1999,1999,12.01894102
+TWN,Chinese Taipei,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2000,2000,12.3105573
+TWN,Chinese Taipei,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2001,2001,12.8441719
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1984,1984,4.550636321
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1985,1985,-3.363078104
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1986,1986,15.26088467
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1987,1987,4.7637507
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1988,1988,2.380462936
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1990,1990,4.283412478
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1992,1992,14.36145396
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1994,1994,6.399235593
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1996,1996,3.242715289
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1998,1998,3.181755909
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2000,2000,0.859388692
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2002,2002,3.529514888
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,5.485195652
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,3.298005748
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,2.405488184
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2010,2010,5.987730185
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,3.732423962
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,2.231133467
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,0.619189889
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,1.700072544
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,-0.384322726
+AUS,Australia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,0.378738648
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1982,1982,0.518700519
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1983,1983,-0.190114068
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1984,1984,1.360544218
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1985,1985,-2.738255034
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1986,1986,1.766491858
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1987,1987,2.44100895
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1988,1988,1.985702939
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1989,1989,1.349948079
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1990,1990,1.895491803
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1991,1991,2.036199095
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1992,1992,4.04040404
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1993,1993,3.409898177
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1994,1994,-0.480879322
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1995,1995,-1.012425219
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1996,1996,5.60204556
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1997,1997,-1.122606207
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1998,1998,-1.335707925
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1999,1999,0.609205776
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2000,2000,1.25588697
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2001,2001,2.547065338
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2002,2002,2.246220302
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2003,2003,9.590198564
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,5.493446415
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,4.056276265
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,0.5618964
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,5.011349747
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,3.890921184
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,-3.681177977
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2010,2010,12.31306082
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,3.580411303
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,1.871161263
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,4.781267527
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,-3.050983541
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2015,2015,0.027605245
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,1.048709811
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,1.119759661
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,1.350438893
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,3.491005996
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,2.935496331
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,3.527204503
+CAN,Canada,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,1.66727075
+CZE,Czechia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1993,1993,53.90230208
+CZE,Czechia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1994,1994,23.93287121
+DNK,Denmark,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1996,1996,-0.360847993
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1997,1997,37.75464011
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1998,1998,1.117318436
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1999,1999,-5.524861878
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2000,2000,-20.70863433
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2001,2001,0.607375271
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2002,2002,10.6080207
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2003,2003,-4.32748538
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,12.14343928
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,-20.93023256
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,5.238970588
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,5.065502183
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,-0.706566916
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,12.51569694
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2010,2010,-8.296130952
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,10.95334686
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,9.689213894
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,-5.0
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,8.863157895
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2015,2015,-1.308579901
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,-3.037230568
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,1.549343213
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,7.217247098
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,-8.528738477
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,-3.425885218
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,0.469253397
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,4.566050889
+EST,Estonia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,10.63333333
+FIN,Finland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,
+FRA,France,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,
+DEU,Germany,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,53.92087183
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,8.596275204
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,4.195308624
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,-2.720533225
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,7.599804237
+HUN,Hungary,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,-9.30474334
+ISL,Iceland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,
+IRL,Ireland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,
+KOR,Korea,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1997,1997,-2.777777778
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1998,1998,10.61461794
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1999,1999,2.522901337
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2000,2000,-8.4810312
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2001,2001,5.873879641
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2002,2002,-13.65079365
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2003,2003,2.013305322
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,12.15033465
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,2.509563887
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,8.03104941
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,1.561420478
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,3.523809524
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,-1.826784071
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2010,2010,2.97188755
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,-10.82943318
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,-5.029887739
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,-0.951796131
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,-2.975821451
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2015,2015,-8.354632588
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,2.759281855
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,-8.628907774
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,-1.256822485
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,10.47961045
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,12.41427429
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,4.648944867
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,0.81586599
+LTU,Lithuania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,-9.094170146
+LUX,Luxembourg,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2003,2003,-0.727282379
+LUX,Luxembourg,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,8.609958506
+MEX,Mexico,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1998,1998,-13.20445012
+MEX,Mexico,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1999,1999,-0.938572529
+MEX,Mexico,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,-6.373525356
+MEX,Mexico,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,3.166421208
+MEX,Mexico,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,0.023109329
+NLD,Netherlands,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,
+NZL,New Zealand,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1992,1992,
+NZL,New Zealand,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2001,2001,
+NOR,Norway,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,26.47138543
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,7.419670876
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,4.30955981
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,-1.416744084
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,2.469546418
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,0.182442758
+POL,Poland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,-0.0080998
+SVN,Slovenia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,-4.526806452
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,-2.997872811
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,-1.995259107
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2015,2015,-0.137141705
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,2.542174097
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,5.445325311
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,1.302508025
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,3.398980555
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,1.53693879
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,4.627831024
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,4.311605291
+ESP,Spain,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,7.525725027
+SWE,Sweden,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,
+CHE,Switzerland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1989,1989,
+CHE,Switzerland,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1992,1992,
+TUR,Türkiye,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,
+GBR,United Kingdom,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,
+USA,United States,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,3.161944736
+USA,United States,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,6.081533532
+USA,United States,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,3.55171663
+ARG,Argentina,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,3.567493952
+BGR,Bulgaria,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,-2.120758483
+CHN,China (People’s Republic of),A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2003,2003,-50.18807093
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,26.67206041
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,-15.24803066
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,1.783561093
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,8.196357175
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,5.850954629
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,-2.995431428
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2010,2010,2.38814591
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,-3.109201762
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,-1.155499821
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,1.624376982
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,-6.799384711
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2015,2015,11.68225417
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,15.18708102
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,-0.44252724
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,-0.224114747
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,13.28054807
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,2.181133198
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,3.206714209
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,-6.39904735
+HRV,Croatia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,-0.679634404
+ROU,Romania,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1995,1995,-12.58992266
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1996,1996,-8.642314697
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1997,1997,-3.495260664
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1998,1998,-5.96334298
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1999,1999,5.730154289
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2000,2000,-2.435391084
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2001,2001,3.658389585
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2002,2002,-4.801635754
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2003,2003,1.079001211
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,0.103727127
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,-1.740407638
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,3.397084118
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,4.60738687
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,1.110343326
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,-0.349198622
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2010,2010,6.491737362
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,6.879394458
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,-1.478320443
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,-0.325904826
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,2.147582184
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2015,2015,0.126721854
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,-9.287475345
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,-7.928138505
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,6.029834298
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,8.329930584
+RUS,Russia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,-6.056608299
+SGP,Singapore,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1995,1995,
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2003,2003,-5.177646284
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,33.00140236
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,-6.763507024
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,3.683284988
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,4.555799753
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,-2.906135223
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,6.2806262
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2010,2010,5.112114725
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,16.71945603
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,7.216794991
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,13.85432678
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,0.937861936
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2015,2015,15.98047302
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,6.002786854
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,6.136311097
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,4.448976193
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,2.668380711
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,-1.306563523
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,0.034098278
+ZAF,South Africa,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,-1.547614822
+TWN,Chinese Taipei,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2002,2002,
+JPN,Japan,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,
+OECD,OECD,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,1.819966219
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,2.045859215
+AUT,Austria,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,5.50683903
+BEL,Belgium,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1991,1991,0.890123681
+CHL,Chile,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,0.098104576
+GRC,Greece,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,1.159759817
+ISR,Israel,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,2.490635644
+ITA,Italy,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,4.326039947
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1994,1994,14.34217956
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1995,1995,7.111111111
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1996,1996,-9.958506224
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1997,1997,9.728622632
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1998,1998,13.81241251
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1999,1999,1.80401804
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2000,2000,16.39146194
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2001,2001,4.844290657
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2002,2002,-4.02640264
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2003,2003,2.338376891
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,7.795698925
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,-10.97256858
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,21.91876751
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,11.40149339
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,-2.655323537
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,-14.03601695
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2010,2010,1.201478743
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,3.287671233
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,4.273504274
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,-8.50763143
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,-1.853568119
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2015,2015,2.014479068
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,-2.900339401
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,9.56466476
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,3.045243619
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,4.728398536
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,9.191077667
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,0.147674132
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,-5.087245023
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,-3.858104609
+PRT,Portugal,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,10.04574429
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1995,1995,6.021003501
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1996,1996,-0.484261501
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1997,1997,11.50188012
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1998,1998,9.383058917
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1999,1999,-8.179180268
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2000,2000,15.74165515
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2001,2001,-3.088737201
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2002,2002,-5.986969537
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2003,2003,9.702191422
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,24.3879119
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,-1.909298048
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,13.87151393
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,4.36860991
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,1.361104897
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,8.730702661
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2010,2010,12.54981144
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,1.678215472
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,-5.488339962
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,-1.534981578
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,-6.73421277
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2015,2015,-5.185432173
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,-2.17508026
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,5.012724442
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,6.231184357
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,3.908074749
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,2.378035458
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,-3.50918903
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,-0.591891434
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,1.454681133
+JPN,Japan,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,210100.0
+OECD,OECD,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,2394295.469
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,891513.0527
+JPN,Japan,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2018,2018,23.42510489
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1991,1991,25.07146606
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1993,1993,26.58404919
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1995,1995,27.15437534
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1996,1996,27.76952086
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1997,1997,28.1674205
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1998,1998,28.57865677
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1999,1999,28.67653537
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2000,2000,28.92038645
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2001,2001,29.42499452
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2002,2002,29.81705773
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2003,2003,29.94355279
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2004,2004,29.9508653
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2005,2005,29.7806873
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2006,2006,29.27977898
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2007,2007,29.415905
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2008,2008,29.39418848
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2009,2009,30.15541515
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2010,2010,30.03652338
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2011,2011,29.62406324
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2012,2012,29.38408826
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2013,2013,29.46159222
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2014,2014,29.43069844
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2015,2015,28.83019086
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2016,2016,28.69360047
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2017,2017,28.08451001
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2018,2018,27.40849901
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2019,2019,27.31615893
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2020,2020,27.69644186
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2021,2021,27.50846473
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2022,2022,27.38506519
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2023,2023,27.15128779
+OECD,OECD,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2014,2014,27.78556282
+OECD,OECD,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2016,2016,27.38896394
+OECD,OECD,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2022,2022,24.71294654
+AUT,Austria,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,17483.8
+BEL,Belgium,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,26024.43
+CHL,Chile,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,8999.120304
+GRC,Greece,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,20639.7
+ISR,Israel,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,11350.29691
+ISR,Israel,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,11632.99145
+ITA,Italy,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,66975.7
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1993,1993,1771.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1994,1994,2025.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1995,1995,2169.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1996,1996,1953.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1997,1997,2143.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,2439.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,2483.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2000,2000,2890.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,3030.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,2908.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,2976.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,3208.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,2856.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,3482.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2007,2007,3879.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,3776.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2009,2009,3246.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,3285.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,3393.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,3538.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,3237.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,3177.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2015,2015,3241.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,3147.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,3448.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,3553.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,3721.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,4063.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,4069.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,3862.0
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,3713.0
+PRT,Portugal,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,27752.72964
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1994,1994,4285.0
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1995,1995,4543.0
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1996,1996,4521.0
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1997,1997,5041.0
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,5514.0
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,5063.0
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2000,2000,5860.0
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,5679.0
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,5339.0
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,5857.0
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,7285.4
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,7146.3
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,8137.6
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2007,2007,8493.1
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,8608.7
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2009,2009,9360.3
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,10535.0
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,10711.8
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,10123.9
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,9968.5
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,9297.2
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2015,2015,8815.1
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,8623.3645
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,9055.63
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,9619.903
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,9995.856
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,10233.561
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,9874.446
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,9816.0
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,9958.7915
+AUT,Austria,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2016,2016,23.26059105
+BEL,Belgium,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1989,1989,36.29102708
+CHL,Chile,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2010,2010,53.37220433
+GRC,Greece,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2011,2011,55.91394762
+ISR,Israel,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2012,2012,14.38620793
+ITA,Italy,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2016,2016,27.66032271
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1993,1993,27.02991453
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1994,1994,38.65241458
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1995,1995,41.40893471
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1996,1996,41.16779089
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1997,1997,48.29839982
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1998,1998,54.96957404
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1999,1999,57.73076029
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2000,2000,53.03725454
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2001,2001,55.33235939
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2002,2002,54.93010956
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2003,2003,61.25977769
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2004,2004,62.86498138
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2005,2005,52.08827284
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2006,2006,54.26211625
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2007,2007,62.63523333
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2008,2008,57.79886729
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2009,2009,59.17958067
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2010,2010,59.05087183
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2011,2011,62.46318115
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2012,2012,63.25764348
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2013,2013,59.98888065
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2014,2014,55.35807632
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2015,2015,58.18671454
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2016,2016,61.46484375
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2017,2017,64.11305318
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2018,2018,61.19531519
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2019,2019,62.81228899
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2020,2020,61.94541851
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2021,2021,57.58562129
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2022,2022,55.93858633
+LVA,Latvia,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2023,2023,57.2728675
+PRT,Portugal,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2013,2013,59.41346785
+SVK,Slovak Republic,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,1997,1997,30.80354415
+USA,United States,A,Annual,H_TT,Higher Education R&D personnel,PT_PRSNL_RD,Percentage of R&D personnel,_Z,Not applicable,_Z,Not applicable,2022,2022,18.35971625

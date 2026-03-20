@@ -1,0 +1,612 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,65.00786247
+AUT,Austria,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,30.30208238
+BEL,Belgium,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,29.85397079
+CHL,Chile,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,52.33031761
+CZE,Czechia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,34.30892477
+CZE,Czechia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,35.33450664
+DNK,Denmark,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,46.06131906
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,54.14278525
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,67.42246745
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,63.69538773
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,73.44095951
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,75.87414094
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,60.29639475
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,30.97864602
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,47.26774921
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,60.79627249
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,65.44210951
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,66.80530656
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,66.51943108
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,63.35419858
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,65.42237148
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,62.28571429
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,59.59616972
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,63.55609644
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,18.95023628
+FRA,France,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,36.83923706
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,9.890701026
+GRC,Greece,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,62.53272654
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,46.64065394
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,69.90848157
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,74.41049682
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,74.38599128
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,73.73266761
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,71.96927986
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,69.31399066
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,76.83415536
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,78.03307893
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,73.08201804
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,70.13311709
+IRL,Ireland,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,60.79753877
+ITA,Italy,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,26.51821945
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,10.69086115
+KOR,Korea,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,6.933093015
+LVA,Latvia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,52.25464191
+LVA,Latvia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,43.28
+LTU,Lithuania,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,66.34165503
+LUX,Luxembourg,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,36.80402642
+LUX,Luxembourg,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,35.35664336
+LUX,Luxembourg,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,39.15422886
+LUX,Luxembourg,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,35.47904192
+LUX,Luxembourg,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,33.54055336
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,42.56605868
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,32.50689499
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,34.01571356
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,33.60147884
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,6.983167866
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,9.591615412
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,46.3282333
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,43.64354924
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,18.84951205
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,19.75398001
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,18.51144165
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,18.22806459
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,31.4774804
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,29.45938872
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,18.76612466
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,21.31675922
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,42.211004
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,39.80846408
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,53.88998381
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,44.28839044
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,38.85468982
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,36.54087548
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,35.82721782
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,35.82721782
+NLD,Netherlands,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,45.91891601
+NLD,Netherlands,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,45.72215163
+NLD,Netherlands,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,46.26379401
+NLD,Netherlands,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,45.98321343
+NLD,Netherlands,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,45.15796381
+NLD,Netherlands,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,44.95362793
+NLD,Netherlands,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,45.62721594
+NLD,Netherlands,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,45.49293487
+NLD,Netherlands,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,45.74647456
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,57.74475623
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,51.19802422
+POL,Poland,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,55.51570455
+POL,Poland,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,60.86346638
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,54.77531765
+SVK,Slovak Republic,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,53.25636952
+SVK,Slovak Republic,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,50.98451791
+SVK,Slovak Republic,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,49.57383314
+SVK,Slovak Republic,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,36.33283521
+SVK,Slovak Republic,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,29.81189741
+SVK,Slovak Republic,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,37.78312581
+SVK,Slovak Republic,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,35.34755051
+SVN,Slovenia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,11.51592845
+ESP,Spain,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,44.50446315
+ESP,Spain,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,46.64772013
+SWE,Sweden,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,47.74350663
+CHE,Switzerland,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,32.92519267
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,31.14638246
+GBR,United Kingdom,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,72.3594423
+ARG,Argentina,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,27.67706157
+ARG,Argentina,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,28.85427346
+ARG,Argentina,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,33.91235361
+ARG,Argentina,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,37.29802064
+ARG,Argentina,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,41.4058447
+ARG,Argentina,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,42.69750466
+ARG,Argentina,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,41.915771
+ARG,Argentina,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,43.45563956
+BGR,Bulgaria,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,58.64486906
+BGR,Bulgaria,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,74.97272912
+BGR,Bulgaria,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,83.80911521
+BGR,Bulgaria,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,87.55088744
+BGR,Bulgaria,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,83.92867252
+BGR,Bulgaria,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,81.40251787
+BGR,Bulgaria,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,63.31124513
+CHN,China (People’s Republic of),A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,6.306855693
+HRV,Croatia,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,69.9438008
+ROU,Romania,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,25.88705833
+SGP,Singapore,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,38.1137914
+ZAF,South Africa,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,25.27035697
+ZAF,South Africa,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,26.661872
+ZAF,South Africa,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,30.24166796
+ZAF,South Africa,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,35.63766403
+ZAF,South Africa,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,36.41003831
+ZAF,South Africa,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,31.15952558
+ZAF,South Africa,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,36.34099303
+ZAF,South Africa,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,35.00428803
+ZAF,South Africa,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,44.56543519
+TWN,Chinese Taipei,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,7.275500422
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,429.5555175
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,547.4514507
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,591.3654224
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,576.8906623
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,600.2916785
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,702.5295042
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,775.0490998
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,887.8513667
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,1094.121209
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,1055.581222
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,1110.839328
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,1199.561154
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,1351.073752
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,1665.133299
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,2219.684823
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,2194.253015
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,2309.486716
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,2684.240671
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,3085.075473
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,5816.322694
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,6750.005578
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,7188.122464
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,7752.670103
+AUS,Australia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,8540.944313
+AUT,Austria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,518.4328229
+AUT,Austria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,607.9952078
+AUT,Austria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,720.0044926
+AUT,Austria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,800.8739811
+AUT,Austria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,917.0344995
+AUT,Austria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,1003.298509
+AUT,Austria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,1107.784748
+AUT,Austria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,1306.31901
+AUT,Austria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,1860.993111
+AUT,Austria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,2182.906225
+AUT,Austria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,2907.058044
+AUT,Austria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,3421.720824
+AUT,Austria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,3490.189663
+AUT,Austria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,3571.938528
+AUT,Austria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,3527.260377
+BEL,Belgium,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,780.6325203
+BEL,Belgium,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,858.4021091
+BEL,Belgium,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,1031.005964
+BEL,Belgium,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,1066.532933
+BEL,Belgium,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,1160.408447
+BEL,Belgium,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,1175.26304
+BEL,Belgium,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,1208.006844
+BEL,Belgium,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,1253.466977
+BEL,Belgium,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,1420.318607
+BEL,Belgium,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,1501.707563
+CHL,Chile,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,211.7405782
+CHL,Chile,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,304.7534844
+CHL,Chile,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,174.1491466
+CHL,Chile,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,175.589206
+CHL,Chile,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,222.5182679
+CHL,Chile,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,289.2529539
+CHL,Chile,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,287.8545429
+CHL,Chile,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,306.4014309
+CZE,Czechia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,524.8288533
+CZE,Czechia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,360.14653
+CZE,Czechia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,284.5417801
+CZE,Czechia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,176.5166291
+CZE,Czechia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,201.9537269
+CZE,Czechia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,216.125355
+CZE,Czechia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,230.7153318
+CZE,Czechia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,286.0838928
+CZE,Czechia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,344.905268
+CZE,Czechia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,350.4909548
+CZE,Czechia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,417.0285274
+CZE,Czechia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,476.0310495
+CZE,Czechia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,536.4402207
+DNK,Denmark,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,2871.991869
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,50.44845925
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,86.86097971
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,94.6400087
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,121.1032889
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,129.416951
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,137.4580774
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,147.0485329
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,198.6613375
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,181.0770565
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,155.042861
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,173.3417174
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,175.4322772
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,170.1027411
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,188.0254872
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,284.5143622
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,343.2876716
+EST,Estonia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,405.6307946
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,110.863752
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,128.189793
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,149.4121574
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,146.9633927
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,123.9348629
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,125.9262316
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,132.2252464
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,166.8666122
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,217.2061453
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,265.594928
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,326.7335618
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,344.093399
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,420.6560277
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,544.4684122
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,620.2382273
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,697.2318924
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,671.1669532
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,725.4814217
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,737.1862933
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,813.765219
+FIN,Finland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,915.1381131
+FRA,France,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,7076.979386
+FRA,France,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,7630.525187
+FRA,France,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,8913.714037
+FRA,France,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,10133.71192
+FRA,France,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,11069.82126
+FRA,France,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,11335.77319
+FRA,France,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,11797.27361
+FRA,France,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,12067.66002
+FRA,France,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,12287.83575
+FRA,France,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,13087.43345
+FRA,France,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,14309.0548
+FRA,France,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,15044.72039
+FRA,France,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,16915.27644
+FRA,France,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,18404.90474
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,464.6356223
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,504.9866611
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,548.039383
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,613.4486448
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,694.6046284
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,854.6321893
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,986.3844511
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,985.2668379
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,1019.769566
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,1317.649683
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,1690.668326
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,2228.600128
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,3009.888879
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,3140.246075
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,3663.668014
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,3645.756357
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,3793.308397
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,3868.612689
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,4682.29725
+DEU,Germany,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,4801.702848
+GRC,Greece,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,393.8538094
+GRC,Greece,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,558.4947707
+GRC,Greece,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,822.3735995
+GRC,Greece,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,1161.852603
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,19.51106181
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,17.5838478
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,29.6188626
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,36.65246134
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,34.64726652
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,56.64185861
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,100.3414664
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,119.7760366
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,143.5200137
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,132.5898008
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,128.5382898
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,162.5568772
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,232.777779
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,274.2468623
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,321.2529077
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,471.2679045
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,572.5333292
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,714.7523195
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,784.1374615
+HUN,Hungary,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,1088.506675
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,94.99453677
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,132.4906696
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,174.33458
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,179.8086764
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,184.3326635
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,179.9741081
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,269.6190895
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,269.0756748
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,334.3346869
+ISL,Iceland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,369.9197331
+IRL,Ireland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,1236.055809
+IRL,Ireland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,1286.722334
+IRL,Ireland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,1345.894757
+IRL,Ireland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,1399.850047
+IRL,Ireland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,1515.614698
+IRL,Ireland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,1646.489105
+IRL,Ireland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,2028.038548
+IRL,Ireland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,2658.784212
+ITA,Italy,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,584.2416015
+ITA,Italy,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,661.4704667
+ITA,Italy,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,616.9429666
+ITA,Italy,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,584.6520814
+ITA,Italy,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,695.0204983
+ITA,Italy,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,776.503121
+ITA,Italy,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,924.9687977
+ITA,Italy,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,1442.739848
+ITA,Italy,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,1347.25441
+ITA,Italy,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,1637.371888
+ITA,Italy,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,1805.402498
+ITA,Italy,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,2194.427466
+ITA,Italy,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,2149.044278
+ITA,Italy,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,2361.951813
+ITA,Italy,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,2584.720484
+ITA,Italy,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,2645.967246
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,877.4555412
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,1068.833374
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,1254.890186
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,1366.802384
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,1107.433589
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,1076.264649
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,1121.962458
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,1264.502406
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,1620.428979
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,2507.288094
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,2839.679682
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,4051.33085
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,4715.126428
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,4706.784412
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,8756.705894
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,8745.915196
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,10701.86868
+JPN,Japan,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,9439.742783
+KOR,Korea,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,750.3754547
+KOR,Korea,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,821.3004311
+KOR,Korea,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,1109.79507
+KOR,Korea,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,1249.186837
+KOR,Korea,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,1519.997599
+KOR,Korea,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,1461.574332
+KOR,Korea,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,2058.951087
+KOR,Korea,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,1562.183549
+KOR,Korea,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,1675.711754
+KOR,Korea,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,1484.814597
+LVA,Latvia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,39.60311543
+LVA,Latvia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,33.49601112
+LTU,Lithuania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,67.40496452
+LTU,Lithuania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,53.0625467
+LTU,Lithuania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,110.3553969
+LTU,Lithuania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,173.3445004
+LUX,Luxembourg,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,130.6891976
+LUX,Luxembourg,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,143.4692844
+LUX,Luxembourg,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,185.5453128
+LUX,Luxembourg,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,171.4433007
+LUX,Luxembourg,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,153.3897523
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,202.5555923
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,127.6025343
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,159.1280157
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,167.6028849
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,57.68012174
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,85.85912913
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,464.696888
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,478.7155306
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,258.0015551
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,281.9833145
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,386.6947293
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,457.5179279
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,846.6623305
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,798.481392
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,478.0571067
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,608.5261159
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,1265.898606
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,1251.467381
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,1222.52249
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,989.2142608
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,656.5228761
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,651.4321686
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,735.8072055
+MEX,Mexico,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,651.6159981
+NLD,Netherlands,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,5349.764656
+NLD,Netherlands,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,5338.785782
+NLD,Netherlands,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,5436.172612
+NLD,Netherlands,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,5785.421813
+NLD,Netherlands,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,6158.664745
+NLD,Netherlands,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,6365.010511
+NLD,Netherlands,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,7043.91479
+NLD,Netherlands,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,7491.026727
+NLD,Netherlands,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,8049.520988
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,42.10724107
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,47.09463293
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,42.13666033
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,40.15253603
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,54.72562235
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,49.29450108
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,42.70562567
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,58.38139964
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,77.42061722
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,81.22996251
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,89.30826816
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,214.2861121
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,199.3229268
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,175.2180757
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,190.7563191
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,237.5198629
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,297.3710357
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,339.1234707
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,379.421798
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,503.5067525
+NZL,New Zealand,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,743.9315486
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,252.7207174
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,247.4413033
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,251.9795575
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,276.4173101
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,306.5597892
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,332.1097487
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,349.549242
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,441.6885976
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,516.7498254
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,568.978547
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,576.5131664
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,601.7853828
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,670.8025901
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,722.2786942
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,762.5109579
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,771.5278566
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,802.7465485
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,886.275187
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,1023.825069
+NOR,Norway,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,1108.759713
+POL,Poland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,185.9669052
+POL,Poland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,330.5000959
+POL,Poland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,416.8591716
+POL,Poland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,4371.934428
+POL,Poland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,5317.789912
+POL,Poland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,6220.0657
+POL,Poland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,7296.750187
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,19.11291436
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,30.94006412
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,36.59636881
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,34.17970626
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,31.45886759
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,32.48421468
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,36.86033274
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,42.32272815
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,49.06452471
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,55.47363438
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,86.39500668
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,117.9787904
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,177.4789062
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,233.5861088
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,245.7565166
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,259.3317163
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,283.429649
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,314.499241
+PRT,Portugal,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,630.1030536
+SVK,Slovak Republic,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,117.0772937
+SVK,Slovak Republic,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,105.9491421
+SVK,Slovak Republic,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,100.0967691
+SVK,Slovak Republic,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,91.74583726
+SVK,Slovak Republic,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,104.0355653
+SVK,Slovak Republic,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,129.930143
+SVK,Slovak Republic,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,295.0948397
+SVN,Slovenia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,42.60389147
+SVN,Slovenia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,45.02674227
+SVN,Slovenia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,50.88343505
+SVN,Slovenia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,54.95152032
+SVN,Slovenia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,50.31090227
+SVN,Slovenia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,49.14702577
+SVN,Slovenia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,45.04396467
+SVN,Slovenia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,75.68222835
+SVN,Slovenia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,70.99597377
+SVN,Slovenia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,63.93588758
+SVN,Slovenia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,54.71792787
+ESP,Spain,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,1469.208806
+ESP,Spain,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,1637.166793
+ESP,Spain,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,2043.575171
+ESP,Spain,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,2498.949901
+ESP,Spain,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,2553.727095
+ESP,Spain,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,2975.193555
+ESP,Spain,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,3965.198896
+ESP,Spain,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,4748.523152
+SWE,Sweden,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,2722.981923
+SWE,Sweden,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,2298.785375
+SWE,Sweden,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,2681.608697
+SWE,Sweden,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,2755.237436
+SWE,Sweden,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,4237.147259
+SWE,Sweden,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,5901.165115
+SWE,Sweden,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,7199.602657
+CHE,Switzerland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,809.192094
+CHE,Switzerland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,859.9829311
+CHE,Switzerland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,907.3189602
+CHE,Switzerland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,957.5286375
+CHE,Switzerland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,1002.758271
+CHE,Switzerland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,1034.581355
+CHE,Switzerland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,1267.800723
+CHE,Switzerland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,1521.214719
+CHE,Switzerland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,1792.498109
+CHE,Switzerland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,2222.79363
+CHE,Switzerland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,2372.898255
+CHE,Switzerland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,2659.72423
+CHE,Switzerland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,3366.51437
+CHE,Switzerland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,3683.310278
+CHE,Switzerland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,3634.738523
+CHE,Switzerland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,3816.254851
+CHE,Switzerland,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,4808.857568
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,2.418869191
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,14.33323388
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,22.47110794
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,25.63487885
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,9.760851685
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,10.15380067
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,13.42569718
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,115.6623086
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,77.87407718
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,91.91621823
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,121.3841021
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,120.0056782
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,88.82291722
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,85.23173266
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,100.4328869
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,343.2924365
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,439.2615874
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,806.2210624
+TUR,Türkiye,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,1079.025127
+GBR,United Kingdom,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,56613.05028
+ARG,Argentina,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,314.6654092
+ARG,Argentina,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,322.6762368
+ARG,Argentina,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,528.9452204
+ARG,Argentina,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,629.2773213
+ARG,Argentina,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,757.8820682
+ARG,Argentina,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,928.8308706
+ARG,Argentina,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,1030.39509
+ARG,Argentina,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,1260.910193
+BGR,Bulgaria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,57.20353108
+BGR,Bulgaria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,84.27164943
+BGR,Bulgaria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,87.50003925
+BGR,Bulgaria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,116.9916111
+BGR,Bulgaria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,262.5572896
+BGR,Bulgaria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,285.5911834
+BGR,Bulgaria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,363.7927795
+BGR,Bulgaria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,537.9275124
+BGR,Bulgaria,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,499.9826055
+CHN,China (People’s Republic of),A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,1302.12605
+CHN,China (People’s Republic of),A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,6718.820546
+HRV,Croatia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,449.1965485
+HRV,Croatia,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,871.3185272
+ROU,Romania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,12.6231968
+ROU,Romania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,17.24186851
+ROU,Romania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,68.37444298
+ROU,Romania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,38.81633065
+ROU,Romania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,20.98519079
+ROU,Romania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,20.05487982
+ROU,Romania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,13.96335347
+ROU,Romania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,8.799312234
+ROU,Romania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,11.83255076
+ROU,Romania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,16.45417369
+ROU,Romania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,47.08919524
+ROU,Romania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,41.54104235
+ROU,Romania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,47.07283833
+ROU,Romania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,111.0971567
+ROU,Romania,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,157.7513882
+SGP,Singapore,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,152.5587363
+SGP,Singapore,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,122.2856348
+SGP,Singapore,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,157.0143624
+SGP,Singapore,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,222.3021323
+SGP,Singapore,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,231.384904
+SGP,Singapore,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,387.3175232
+SGP,Singapore,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,375.7914281
+SGP,Singapore,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,554.0345918
+SGP,Singapore,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,533.5910542
+SGP,Singapore,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,612.3462048
+SGP,Singapore,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,1081.686297
+SGP,Singapore,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,1243.304852
+SGP,Singapore,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,1284.983563
+SGP,Singapore,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,1442.849072
+SGP,Singapore,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,1634.584813
+SGP,Singapore,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,1660.064975
+ZAF,South Africa,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,349.6165241
+ZAF,South Africa,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,390.2585144
+ZAF,South Africa,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,502.8671959
+ZAF,South Africa,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,694.4530494
+ZAF,South Africa,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,844.2716002
+ZAF,South Africa,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,787.3461553
+ZAF,South Africa,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,1012.260526
+ZAF,South Africa,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,1058.21817
+ZAF,South Africa,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,1126.839711
+TWN,Chinese Taipei,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,340.9722509
+USA,United States,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,28.14004734
+CAN,Canada,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,56.09410885
+ISR,Israel,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,66.28401364
+ISR,Israel,A,Annual,B_SERV,BERD performed in service industries,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,68.29543236
+USA,United States,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,58616.0
+CAN,Canada,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,8700.997954
+ISR,Israel,A,Annual,B_SERV,BERD performed in service industries,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,4821.155535

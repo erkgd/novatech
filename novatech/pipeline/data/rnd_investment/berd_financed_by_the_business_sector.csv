@@ -1,0 +1,803 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+POL,Poland,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,65.02816901
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,93.44530245
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1981,1981,88.41576395
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1984,1984,88.45645604
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1985,1985,87.92432777
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1989,1989,89.14979336
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1993,1993,85.95193876
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,64.35822459
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,64.45840855
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,67.21816718
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,69.46997264
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,71.12013737
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,71.58739752
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,71.48032063
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,73.65484877
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,74.15352268
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,75.5235253
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,75.32212012
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,73.95092359
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,73.89860926
+BEL,Belgium,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1991,1991,91.34864558
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1983,1983,70.86856264
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1984,1984,70.11912641
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1985,1985,73.56258597
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1986,1986,74.62092965
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1987,1987,71.62597881
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1988,1988,70.84775087
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1989,1989,72.71395689
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1990,1990,72.79938092
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1991,1991,71.63398693
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1992,1992,71.49076977
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1993,1993,72.66500623
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,73.14655742
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,74.30859717
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,74.29035888
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,75.03146813
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,70.90477174
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,71.07135988
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,69.27793465
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,76.61572971
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,83.94241417
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,82.67224863
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,82.76658963
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,82.47969819
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,84.65553869
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,82.01945456
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,85.15380918
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,84.69260506
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,84.54188813
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,86.00094708
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,85.8742515
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,85.34160742
+CHL,Chile,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,91.72477118
+COL,Colombia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,98.95195383
+COL,Colombia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,98.78871693
+CRI,Costa Rica,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,90.0
+CZE,Czechia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,78.82175944
+DNK,Denmark,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,89.890807
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,84.00900901
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,71.02189781
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,75.38343558
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,87.8846903
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,80.42664671
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,86.96755994
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,85.28361761
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,80.33515003
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,81.06309916
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,82.56193421
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,86.47514992
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,81.01740686
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,83.03849158
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,85.2558034
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,86.96348034
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,83.94922879
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,80.16403266
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,83.52097526
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,87.68766612
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,86.82773987
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,88.22009817
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,86.33540373
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,85.82617579
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,87.04888441
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,82.66278931
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,81.40370634
+FIN,Finland,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,90.92918041
+FRA,France,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,83.20730833
+FRA,France,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,83.6314064
+DEU,Germany,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1993,1993,87.62079204
+GRC,Greece,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,78.78663202
+ISL,Iceland,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,61.17604567
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,67.95103195
+ITA,Italy,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1989,1989,77.22953053
+ITA,Italy,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1990,1990,73.39900554
+JPN,Japan,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,98.58441827
+KOR,Korea,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,94.8392221
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,36.70451545
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,25.42386341
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,15.10499607
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,9.495109591
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,17.66804058
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,37.39655502
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,36.28071907
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,35.25851449
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,64.21700622
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,76.55575389
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,61.72969987
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,92.38580763
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,92.42590533
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,81.92777205
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,83.4863598
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,82.45626581
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,72.82595687
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,76.25609013
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,53.29949239
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,59.68858131
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,47.87234043
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,65.55555556
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,69.33333333
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,71.27429806
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,74.46393762
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,74.99838303
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,76.08492027
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,82.58079222
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,82.09273024
+LTU,Lithuania,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,79.13591968
+LUX,Luxembourg,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,30.28350515
+MEX,Mexico,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,79.17776641
+NLD,Netherlands,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,81.70229887
+NZL,New Zealand,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,79.29389313
+NOR,Norway,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,82.48902585
+PRT,Portugal,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,90.10781334
+SVK,Slovak Republic,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,84.18150975
+SVN,Slovenia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,69.63782214
+ESP,Spain,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,80.11155752
+SWE,Sweden,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,86.74862023
+CHE,Switzerland,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1983,1983,98.55156431
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1990,1990,99.01684041
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1991,1991,99.87924614
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1992,1992,98.93368124
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1993,1993,98.75991906
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,93.24514847
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,91.28967232
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,97.4802925
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,95.31786202
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,97.1914659
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,86.01234912
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,92.40667037
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,95.91298532
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,94.33797266
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,94.8584345
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,94.95009299
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,90.7965404
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,90.00021431
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,89.11849199
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,87.78708763
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,82.39903786
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,88.04103469
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,90.24223871
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,89.62950767
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,90.20504673
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,89.56705578
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,88.61015283
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,86.19649135
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,86.95792024
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,88.46106342
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,87.73373648
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,87.96585782
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,88.24330379
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,81.22287339
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,80.15900128
+GBR,United Kingdom,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,79.42087674
+USA,United States,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,90.18690268
+USA,United States,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,90.12690007
+ARG,Argentina,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,88.03842578
+ARG,Argentina,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,88.05224741
+BGR,Bulgaria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,99.31290622
+BGR,Bulgaria,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,80.1084991
+CHN,China (People’s Republic of),A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,92.85153496
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,95.56028906
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,95.7173877
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,93.68559496
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,76.38185396
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,85.22300193
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,75.17787135
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,83.5037797
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,86.52469494
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,78.70161843
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,77.26293103
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,75.30373754
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,78.53394647
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,81.29355689
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,83.26924861
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,88.47046408
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,86.06642961
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,67.65740971
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,73.18993941
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,73.52163165
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,78.08730427
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,72.17659532
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,80.36284203
+ROU,Romania,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,44.97098586
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,46.53505951
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,43.71912808
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,40.89711691
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,41.29461576
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,45.72022066
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,39.34881778
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,40.89130723
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,41.53917071
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,40.92045259
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,38.19570074
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,38.03492685
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,37.2645334
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,35.72711418
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,36.64314461
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,36.5492247
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,34.63300414
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,32.13140315
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,36.0246167
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,35.0690842
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,35.45281754
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,35.05789569
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,34.16917636
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,38.48008712
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,40.92848041
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,41.91653702
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,39.63059463
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,41.17973486
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,93.77504313
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,89.8386621
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,90.33015122
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,82.61570763
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,83.98411562
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,82.8010725
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,86.07111278
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,83.50668212
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,79.08177064
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,82.42357966
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,85.08308721
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,87.79795076
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,87.60154434
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,88.55551168
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,87.6601936
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,82.64593435
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,84.97173863
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,86.49742523
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,84.4502768
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,84.03516544
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,83.81831695
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,85.0666154
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,84.84132731
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,84.02433377
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,84.68781257
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,87.73396834
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,89.21535198
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,89.25807927
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,90.17290942
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,87.24105184
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,83.90016133
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,74.45901867
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,68.305871
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,69.39538259
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,66.43329677
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,67.62383137
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,73.10192548
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,74.8450096
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,76.99281404
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,79.48687725
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,81.07307334
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,81.3367531
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,82.40835411
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,85.14903358
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,94.35035865
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,95.42961287
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,79.79624049
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,80.6348209
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,75.23365015
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,75.30605766
+TWN,Chinese Taipei,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,98.19685508
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,8000.624714
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1981,1981,1393.090696
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1984,1984,1539.445767
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1985,1985,1606.764403
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1989,1989,2112.948329
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1993,1993,2363.207236
+BEL,Belgium,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1989,1989,3778.448174
+BEL,Belgium,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1992,1992,4134.101151
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1983,1983,3428.045782
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1984,1984,3789.932833
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1985,1985,4616.00162
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1986,1986,4981.896452
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1987,1987,4963.842884
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1988,1988,5030.55057
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1989,1989,5122.968187
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1990,1990,5337.748534
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1991,1991,5256.275062
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1992,1992,5523.3169
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1993,1993,6173.630371
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,7204.141762
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1995,1995,7631.330572
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1996,1996,7546.874159
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1997,1997,8205.268579
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1998,1998,8474.510161
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1999,1999,9001.315585
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2000,2000,10205.53587
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,12724.47731
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2002,2002,12935.6584
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,13065.69839
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2004,2004,13809.91929
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2005,2005,13942.54838
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2006,2006,14738.31421
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,14189.82223
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2008,2008,14273.79017
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2009,2009,13573.81302
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2010,2010,13186.91906
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2011,2011,14026.4668
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2012,2012,13616.95705
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2013,2013,13247.02515
+CHL,Chile,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2021,2021,774.4159831
+COL,Colombia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2000,2000,144.031327
+COL,Colombia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,147.365369
+COL,Colombia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2002,2002,148.1142166
+COL,Colombia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,159.6791038
+COL,Colombia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2004,2004,167.8938404
+COL,Colombia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2019,2019,1282.246551
+COL,Colombia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2020,2020,1160.043685
+CRI,Costa Rica,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2022,2022,113.5208943
+CRI,Costa Rica,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,124.4177647
+CZE,Czechia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2005,2005,1917.6013
+DNK,Denmark,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,5013.652782
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1998,1998,24.30680955
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1999,1999,29.77908756
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2000,2000,29.01598723
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,62.32375362
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2002,2002,56.64656471
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,78.22391085
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2004,2004,104.215293
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2005,2005,134.8819437
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2006,2006,178.6727339
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,197.6525649
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2008,2008,212.7932327
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2009,2009,196.4148815
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2010,2010,261.735176
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2011,2011,529.5604468
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2012,2012,467.463231
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2013,2013,307.9270418
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2014,2014,229.3421895
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2015,2015,263.4915246
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2016,2016,269.5865286
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2017,2017,265.4677804
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,277.3476479
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2019,2019,407.7440368
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2020,2020,440.2735625
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2021,2021,498.423493
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2022,2022,474.9550517
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,484.1110367
+FIN,Finland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1998,1998,3602.08752
+FRA,France,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,42790.40841
+DEU,Germany,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,94912.97857
+GRC,Greece,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,2051.13312
+HUN,Hungary,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,392.9494526
+ISL,Iceland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2015,2015,164.1091114
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1981,1981,164.0387099
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1982,1982,166.7709916
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1983,1983,173.573958
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1984,1984,203.9151666
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1985,1985,242.7614097
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1986,1986,273.7332211
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1987,1987,296.6827419
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1988,1988,315.2759138
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1989,1989,363.7482873
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1990,1990,431.8675955
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1991,1991,516.7929262
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1992,1992,623.8829082
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1993,1993,708.4415302
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,856.9586586
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1996,1996,1088.889117
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1998,1998,1228.955917
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2000,2000,1353.724013
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2010,2010,2127.532373
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2012,2012,2010.824116
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2014,2014,2225.630734
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2016,2016,2047.848438
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,2464.827814
+ITA,Italy,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1990,1990,12119.75502
+JPN,Japan,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1996,1996,88528.22518
+KOR,Korea,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1999,1999,14383.63606
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1995,1995,11.69659976
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1996,1996,7.33793977
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1997,1997,3.853296614
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1998,1998,2.356118474
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1999,1999,3.415164898
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2000,2000,22.12805507
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,19.03754974
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2002,2002,22.9964101
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,33.98260363
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2004,2004,63.0865446
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2005,2005,68.70050897
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2006,2006,178.2866187
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,108.3903268
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2008,2008,74.37540026
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2009,2009,70.38900719
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2010,2010,91.32872713
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2011,2011,74.60273931
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2012,2012,63.4959568
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2013,2013,52.25300155
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2014,2014,84.43420846
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2015,2015,43.88285326
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2016,2016,42.89072653
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2017,2017,61.3414403
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,75.04938718
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2019,2019,83.28064074
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2020,2020,123.4680787
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2021,2021,145.5139576
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2022,2022,164.114271
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,171.5934185
+LTU,Lithuania,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,438.7106875
+LUX,Luxembourg,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2012,2012,129.9633241
+MEX,Mexico,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1991,1991,1083.735941
+NLD,Netherlands,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,4972.982146
+NZL,New Zealand,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,441.771291
+NOR,Norway,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1995,1995,1570.014071
+POL,Poland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2016,2016,6075.49291
+PRT,Portugal,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,3976.270507
+SVK,Slovak Republic,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1992,1992,714.8594362
+SVN,Slovenia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2017,2017,830.620197
+ESP,Spain,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,14685.94371
+SWE,Sweden,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1995,1995,6899.55925
+CHE,Switzerland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1983,1983,4647.804944
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1990,1990,321.9784341
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1991,1991,552.9733087
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1992,1992,613.1073337
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1993,1993,569.8367133
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,447.8750835
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1995,1995,472.333985
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1996,1996,704.837359
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1997,1997,1003.221174
+GBR,United Kingdom,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,53415.25698
+USA,United States,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,296113.9671
+ARG,Argentina,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,1574.05958
+BGR,Bulgaria,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1999,1999,83.22131497
+CHN,China (People’s Republic of),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2009,2009,133991.0295
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,940.1082537
+ROU,Romania,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,845.6713883
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2020,2020,11176.80063
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,1052.824552
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1995,1995,1170.312464
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1996,1996,1490.755104
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1997,1997,1564.320869
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1998,1998,1883.312809
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1999,1999,2094.618524
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2000,2000,2341.244393
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,2535.333313
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2002,2002,2434.564949
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,2582.183979
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2004,2004,3208.145108
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2005,2005,3816.415113
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2006,2006,4064.93913
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,4991.344059
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2008,2008,6058.312309
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2009,2009,4008.763035
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2010,2010,4156.029428
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2011,2011,4943.491756
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2012,2012,4577.723172
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2013,2013,4658.513362
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2014,2014,5386.292341
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2015,2015,5814.103379
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2016,2016,5587.088293
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2017,2017,5407.669718
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,5417.909479
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2019,2019,6067.780448
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2020,2020,7057.994366
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2021,2021,7058.270574
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2022,2022,7029.468152
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,1559.437863
+TWN,Chinese Taipei,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,10005.94382
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1984,1984,19.68669473
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1985,1985,22.7208272
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1986,1986,34.262619
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1987,1987,7.008481077
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1988,1988,12.18129355
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1989,1989,5.859371812
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1990,1990,2.022191677
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1991,1991,8.414102208
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1992,1992,22.15813647
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1993,1993,7.586353908
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1994,1994,8.502474346
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1995,1995,20.93600117
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1996,1996,-3.976360526
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1997,1997,-0.329916062
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1998,1998,-4.741201092
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1999,1999,-2.960095894
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2000,2000,14.7361174
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2001,2001,18.16597713
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2002,2002,12.12163969
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2003,2003,10.55266781
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2004,2004,7.085579293
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2005,2005,15.61077949
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2006,2006,15.47437115
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2007,2007,16.05272292
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2008,2008,10.5898965
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2009,2009,-4.117359146
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2010,2010,1.45795519
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2011,2011,-0.433216951
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2013,2013,0.468564597
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2015,2015,-5.382107003
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2017,2017,-0.527140428
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2019,2019,-1.041252043
+AUS,Australia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2021,2021,0.97591694
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1984,1984,3.385984411
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1985,1985,4.372913749
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1989,1989,7.08636301
+AUT,Austria,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1993,1993,2.837907857
+BEL,Belgium,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1989,1989,
+BEL,Belgium,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1992,1992,
+BEL,Belgium,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2009,2009,
+CAN,Canada,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2014,2014,
+CHL,Chile,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2009,2009,
+CHL,Chile,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2021,2021,
+COL,Colombia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2001,2001,2.314803389
+COL,Colombia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2002,2002,0.508157089
+COL,Colombia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2003,2003,7.808087219
+COL,Colombia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2004,2004,5.144528245
+COL,Colombia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2019,2019,20.74621837
+COL,Colombia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2020,2020,-9.53037199
+CRI,Costa Rica,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2022,2022,
+CRI,Costa Rica,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2023,2023,
+CZE,Czechia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2005,2005,
+DNK,Denmark,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2007,2007,
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1999,1999,22.51335371
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2000,2000,-2.562537634
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2001,2001,114.7910844
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2002,2002,-9.109189635
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2003,2003,38.09118214
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2004,2004,33.22690191
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2005,2005,29.42624812
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2006,2006,32.46601366
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2007,2007,10.62267902
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2008,2008,7.660243499
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2009,2009,-7.696838383
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2010,2010,33.2562859
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2011,2011,102.3268156
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2012,2012,-11.72618087
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2013,2013,-34.12807225
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2014,2014,-25.5206077
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2015,2015,14.89012344
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2016,2016,2.3131689
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2017,2017,-1.527801936
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2018,2018,4.475069452
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2019,2019,47.01550198
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2020,2020,7.977927986
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2021,2021,13.20768165
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2022,2022,-4.70853433
+EST,Estonia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2023,2023,1.927758205
+FIN,Finland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1998,1998,
+FRA,France,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1992,1992,
+FRA,France,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1997,1997,
+FRA,France,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2001,2001,
+FRA,France,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2004,2004,
+FRA,France,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2006,2006,
+DEU,Germany,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1991,1991,
+DEU,Germany,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1998,1998,
+DEU,Germany,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2023,2023,
+GRC,Greece,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2011,2011,
+HUN,Hungary,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1993,1993,-19.22554222
+ISL,Iceland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2016,2016,7.214472871
+ISL,Iceland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2018,2018,12.58692527
+ISL,Iceland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2020,2020,-3.452369314
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1982,1982,1.665632306
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1983,1983,4.079226438
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1984,1984,17.48027697
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1985,1985,19.05019806
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1986,1986,12.75812801
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1987,1987,8.383900445
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1988,1988,6.267021729
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1989,1989,15.37458822
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1990,1990,18.72704575
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1991,1991,19.66466844
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1992,1992,20.72202939
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1993,1993,13.5536045
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1994,1994,20.9639218
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1996,1996,11.64863706
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1998,1998,3.020430258
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2000,2000,5.575207576
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2010,2010,1.133199391
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2012,2012,2.979896463
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2014,2014,3.923073353
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2016,2016,2.556434454
+IRL,Ireland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2018,2018,-0.643819286
+ITA,Italy,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1982,1982,-0.193826504
+ITA,Italy,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1983,1983,-0.448547464
+ITA,Italy,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1984,1984,5.832881412
+ITA,Italy,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1985,1985,17.15348178
+ITA,Italy,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1986,1986,-6.26825865
+ITA,Italy,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1987,1987,12.20418569
+ITA,Italy,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1988,1988,11.83272198
+ITA,Italy,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1989,1989,10.49704044
+ITA,Italy,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1990,1990,-0.541544282
+JPN,Japan,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1996,1996,
+KOR,Korea,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1998,1998,-14.41535809
+KOR,Korea,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1999,1999,7.979199766
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1996,1996,-37.26433393
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1997,1997,-47.48803159
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1998,1998,-38.85447423
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1999,1999,44.9487764
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2000,2000,547.9351869
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2001,2001,-13.96645715
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2002,2002,20.79500997
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2003,2003,47.77351545
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2004,2004,85.64364661
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2005,2005,8.898830021
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2006,2006,159.5128062
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2007,2007,-39.20445204
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2008,2008,-31.38188392
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2009,2009,-5.359827393
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2010,2010,29.74856554
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2011,2011,-18.31404897
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2012,2012,-14.88790173
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2013,2013,-17.70656875
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2014,2014,61.58728867
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2015,2015,-48.02716332
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2016,2016,-2.260852834
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2017,2017,43.01795577
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2018,2018,22.3469596
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2019,2019,10.9677825
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2020,2020,48.25543806
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2021,2021,17.85552918
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2022,2022,12.78249436
+LVA,Latvia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2023,2023,4.557280394
+LTU,Lithuania,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2023,2023,
+LUX,Luxembourg,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2012,2012,
+MEX,Mexico,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1991,1991,13.47063545
+NLD,Netherlands,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1994,1994,
+NLD,Netherlands,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1996,1996,
+NLD,Netherlands,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2011,2011,
+NLD,Netherlands,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2012,2012,
+NLD,Netherlands,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2013,2013,
+NLD,Netherlands,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2022,2022,
+NZL,New Zealand,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2001,2001,
+NOR,Norway,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1984,1984,
+NOR,Norway,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1987,1987,
+NOR,Norway,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1995,1995,
+POL,Poland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2016,2016,
+PRT,Portugal,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1995,1995,
+SVK,Slovak Republic,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1993,1993,-13.31973851
+SVN,Slovenia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2008,2008,
+SVN,Slovenia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2011,2011,
+SVN,Slovenia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2017,2017,
+ESP,Spain,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2002,2002,
+ESP,Spain,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2008,2008,
+SWE,Sweden,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1995,1995,
+SWE,Sweden,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2005,2005,
+SWE,Sweden,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2023,2023,
+CHE,Switzerland,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1986,1986,
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1991,1991,71.74234364
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1992,1992,10.87467045
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1993,1993,-7.057593032
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1994,1994,-21.4029084
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1995,1995,5.461098968
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1996,1996,49.22435847
+TUR,Türkiye,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1997,1997,42.33371158
+GBR,United Kingdom,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1983,1983,-0.034277467
+GBR,United Kingdom,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1985,1985,7.795515825
+GBR,United Kingdom,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1987,1987,6.62094696
+GBR,United Kingdom,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1988,1988,7.475211403
+GBR,United Kingdom,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1989,1989,0.207990139
+GBR,United Kingdom,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1990,1990,-1.676838745
+GBR,United Kingdom,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1991,1991,-5.881891662
+GBR,United Kingdom,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1993,1993,4.846283247
+GBR,United Kingdom,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1994,1994,0.479685154
+USA,United States,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2008,2008,
+USA,United States,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2015,2015,
+USA,United States,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2016,2016,
+USA,United States,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2021,2021,
+USA,United States,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2023,2023,
+ARG,Argentina,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2023,2023,11.6741042
+BGR,Bulgaria,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1996,1996,
+BGR,Bulgaria,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1999,1999,
+CHN,China (People’s Republic of),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2009,2009,
+HRV,Croatia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2023,2023,13.18656471
+ROU,Romania,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1994,1994,0.929837217
+RUS,Russia,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2020,2020,-0.273370922
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1995,1995,11.15930584
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1996,1996,27.3809474
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1997,1997,4.934798802
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1998,1998,20.39172051
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1999,1999,11.21989475
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2000,2000,11.77426182
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2001,2001,8.289989735
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2002,2002,-3.974560771
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2003,2003,6.063466475
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2004,2004,24.2415387
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2005,2005,18.96017746
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2006,2006,6.511975502
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2007,2007,22.79013039
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2008,2008,21.37637154
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2009,2009,-33.83036677
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2010,2010,3.673611821
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2011,2011,18.94746757
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2012,2012,-7.3989925
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2013,2013,1.764855312
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2014,2014,15.62255856
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2015,2015,7.942588541
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2016,2016,-3.904558803
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2017,2017,-3.211307329
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2018,2018,0.189356263
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2019,2019,11.99486577
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2020,2020,16.31921138
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2021,2021,0.003913408
+SGP,Singapore,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2022,2022,-0.408066284
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2003,2003,5.64784222
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2004,2004,1.278193781
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2005,2005,5.842562824
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2006,2006,7.397901651
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2007,2007,2.746319345
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2008,2008,8.388802393
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2009,2009,-10.13953707
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2010,2010,-12.88315511
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2011,2011,1.395256616
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2012,2012,-0.375541055
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2013,2013,7.41378314
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2014,2014,7.402184608
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2015,2015,-0.22094656
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2016,2016,3.366532064
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2017,2017,12.71717878
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2018,2018,-11.39540921
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2019,2019,-40.77919404
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2020,2020,-10.00451727
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2021,2021,18.05094635
+ZAF,South Africa,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2022,2022,1.999128782
+TWN,Chinese Taipei,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2003,2003,
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,81.49877321
+OECD,OECD,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,81.32348725
+HUN,Hungary,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,67.38751126
+ISR,Israel,A,Annual,B_FB,BERD financed by the business sector,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,42.95964922
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1991,1991,120511.7016
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1992,1992,120162.612
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1993,1993,115831.5162
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,115800.2176
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1995,1995,118165.5361
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1996,1996,122228.7342
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1997,1997,128709.9094
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1998,1998,136139.8685
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1999,1999,147278.204
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2000,2000,156942.3506
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,162346.3412
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2002,2002,161616.7016
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,162052.9222
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2004,2004,164214.276
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2005,2005,167552.716
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2006,2006,178186.1377
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,183847.9428
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2008,2008,192879.4691
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2009,2009,188788.167
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2010,2010,192984.2689
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2011,2011,202890.5791
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2012,2012,208434.9283
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2013,2013,208157.8204
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2014,2014,213679.3531
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2015,2015,219203.2039
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2016,2016,228943.0137
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2017,2017,243676.1138
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,254629.325
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2019,2019,263307.9756
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2020,2020,250794.0946
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2021,2021,262244.12
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,273985.1516
+OECD,OECD,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1995,1995,424701.7995
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1992,1992,-0.289672774
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1993,1993,-3.604362228
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1994,1994,-0.027020769
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1995,1995,2.042585501
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1996,1996,3.438564438
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1997,1997,5.302497254
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1998,1998,5.772639492
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1999,1999,8.181538336
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2000,2000,6.561830835
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2001,2001,3.443296548
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2002,2002,-0.449433977
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2003,2003,0.269910629
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2004,2004,1.333733286
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2005,2005,2.032977947
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2006,2006,6.346314128
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2007,2007,3.177466666
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2008,2008,4.912497893
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2009,2009,-2.121170363
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2010,2010,2.222650893
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2011,2011,5.133221595
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2012,2012,2.732679489
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2013,2013,-0.132946949
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2014,2014,2.652570356
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2015,2015,2.585112107
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2016,2016,4.443278973
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2017,2017,6.435269543
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2018,2018,4.494987631
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2019,2019,3.408346866
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2020,2020,-4.752564359
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2021,2021,4.565508405
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",2023,2023,2.214058802
+OECD,OECD,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1995,1995,
+ISR,Israel,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,GY,"Growth rate, over 1 year",1994,1994,9.076741555
+ISR,Israel,A,Annual,B_FB,BERD financed by the business sector,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2009,2009,3749.662988

@@ -1,0 +1,636 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,19.38677118
+AUT,Austria,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,7.97668117
+BEL,Belgium,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,8.860121783
+CHL,Chile,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,9.864671287
+CZE,Czechia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,9.677065728
+DNK,Denmark,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,8.344557331
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,35.64117972
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,42.60839573
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,35.93948752
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,25.24768078
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,14.51586137
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,24.03182508
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,28.60604113
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,30.2072118
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,36.20408749
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,39.85151929
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,34.62233672
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,42.68922759
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,41.56935818
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,38.67103954
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,39.19667782
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,8.380821545
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,7.729313471
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,8.531139284
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,8.904760427
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,9.953786586
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,11.85468451
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,11.59088332
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,13.55224471
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,14.83455929
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,17.05930541
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,15.61191417
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,15.75126477
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,17.97256852
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,19.13211308
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,16.61951026
+FRA,France,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,12.5604049
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,4.290560952
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,4.158834892
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,5.664053009
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,5.650450681
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,5.853100796
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,5.903130874
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,5.918657661
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,5.665435597
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,5.225423284
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,5.301785885
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,4.913261605
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,4.997413361
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,5.66382348
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,6.361921388
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,7.213861679
+GRC,Greece,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,16.35326526
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,6.937451122
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,17.96317779
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,16.78384103
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,22.38539005
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,23.61831413
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,23.96058334
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,26.66448105
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,24.80250719
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,27.1453732
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,33.83528755
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,38.38681066
+IRL,Ireland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,30.53952026
+ITA,Italy,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,6.83423791
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,4.221487168
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,3.874726869
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,3.563380843
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,4.367992673
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,4.43186677
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,4.497398134
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,4.586425863
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,4.439046134
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,3.661839331
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,5.066912698
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,4.715453927
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,4.397275897
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,4.392988484
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,4.22264766
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,3.793903279
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,2.712429125
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,3.411872052
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,4.303592201
+KOR,Korea,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,5.18541828
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,10.84350612
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,13.76142057
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,9.1228996
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,4.710055435
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,3.65408039
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,9.137055838
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,6.920415225
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,11.67108753
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,8.962962963
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,17.14666667
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,15.98272138
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,19.94152047
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,34.17744439
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,33.06713225
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,25.17327995
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,3.736974488
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,6.428532115
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,21.98246484
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,34.70059638
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,14.04015384
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,17.08910868
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,15.55666346
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,12.02641934
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,7.937325419
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,18.02615729
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,13.43569842
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,14.1355029
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,19.06954487
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,19.39705081
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,17.914735
+LUX,Luxembourg,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,4.76736775
+LUX,Luxembourg,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,4.555742432
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,1.615760195
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,1.874759046
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,0.059887323
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,0.152765146
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,3.771944359
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,3.368909612
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,18.46559168
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,14.81596022
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,0.401244859
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,0.336388147
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,2.538753896
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,3.103341656
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,2.019013801
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,2.020812022
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,1.358626131
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,2.334215934
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,13.869483
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,13.191443
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,16.39131608
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,8.152994025
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,12.20509827
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,9.293748259
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,5.309488051
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,5.309488051
+NLD,Netherlands,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,14.6682439
+NLD,Netherlands,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,14.31596781
+NLD,Netherlands,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,14.80819758
+NLD,Netherlands,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,14.70823341
+NLD,Netherlands,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,14.05268585
+NLD,Netherlands,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,14.06619385
+NLD,Netherlands,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,14.26641904
+NLD,Netherlands,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,13.87851226
+NLD,Netherlands,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,13.68025751
+NZL,New Zealand,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,30.63953729
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,19.84579846
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,19.66020743
+POL,Poland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,27.00272552
+PRT,Portugal,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,18.99188819
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,0.660516578
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,1.44035582
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,2.012752802
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,1.542710443
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,1.52874784
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,3.064684373
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,3.413932741
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,12.76538504
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,11.25756087
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,12.86012402
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,15.36453878
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,13.0481532
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,13.47581497
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,13.44252445
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,16.53644824
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,30.9957105
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,26.55035597
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,26.00354119
+SVN,Slovenia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,2.426874186
+ESP,Spain,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,11.93030284
+SWE,Sweden,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,25.05709613
+CHE,Switzerland,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,5.305960803
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,18.32694035
+USA,United States,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,16.41896223
+USA,United States,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,17.17059112
+BGR,Bulgaria,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,32.79912584
+CHN,China (People’s Republic of),A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,3.689485697
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,14.20375975
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,17.9663731
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,20.41527516
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,15.59639628
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,26.87588816
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,23.49102659
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,18.54054418
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,19.90465786
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,19.83026763
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,18.89060074
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,3.569845475
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,6.053100585
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,6.93994346
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,7.766065505
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,10.60297951
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,10.93776028
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,31.97131787
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,24.9387302
+ROU,Romania,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,8.976978041
+SGP,Singapore,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,3.458769985
+TWN,Chinese Taipei,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,5.424093129
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,249.6024313
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,261.6775627
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,331.6744837
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,378.2902461
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,391.9091446
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,420.0160382
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,522.8578996
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,564.4202519
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,739.1656633
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,859.2047333
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,793.554702
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,739.1373382
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,772.1965383
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,910.7442128
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,1366.523568
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,1636.820832
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,1878.237511
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,2391.276806
+AUS,Australia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,2547.097024
+AUT,Austria,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,163.5519254
+AUT,Austria,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,185.7737654
+AUT,Austria,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,205.1468556
+AUT,Austria,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,237.6729895
+AUT,Austria,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,328.5355529
+AUT,Austria,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,327.308074
+AUT,Austria,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,511.6169697
+AUT,Austria,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,578.5905931
+AUT,Austria,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,637.5205756
+AUT,Austria,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,772.5624361
+AUT,Austria,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,928.5114823
+BEL,Belgium,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,223.158361
+BEL,Belgium,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,260.4705316
+BEL,Belgium,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,257.1927707
+BEL,Belgium,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,245.7022252
+BEL,Belgium,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,340.5467204
+BEL,Belgium,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,322.4602698
+BEL,Belgium,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,318.997517
+BEL,Belgium,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,319.602465
+BEL,Belgium,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,453.7916887
+BEL,Belgium,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,445.6798052
+CHL,Chile,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,37.95995233
+CHL,Chile,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,47.62076118
+CHL,Chile,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,57.75904935
+CZE,Czechia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,3.755487264
+CZE,Czechia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,14.43724907
+CZE,Czechia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,13.83520073
+CZE,Czechia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,22.6016064
+CZE,Czechia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,34.48354682
+CZE,Czechia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,34.10441317
+CZE,Czechia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,49.00774286
+CZE,Czechia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,131.8171663
+CZE,Czechia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,146.91495
+DNK,Denmark,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,520.2955819
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,52.95644911
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,70.26074948
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,61.30123962
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,57.5572996
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,68.90346712
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,101.0032124
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,85.20090977
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,71.56573304
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,93.9398234
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,105.1007603
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,92.95918045
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,122.6898786
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,189.8843028
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,222.7540996
+EST,Estonia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,250.1629342
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,468.7827111
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,417.8925799
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,459.8338694
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,500.4733634
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,514.3999175
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,602.6350638
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,563.3758291
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,604.4049955
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,657.0592406
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,795.6865158
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,772.94639
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,840.2233453
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,1040.627595
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,1247.034744
+FIN,Finland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,1148.756752
+FRA,France,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,2107.769879
+FRA,France,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,2357.671365
+FRA,France,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,2659.28768
+FRA,France,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,3106.17471
+FRA,France,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,3231.519602
+FRA,France,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,3512.37569
+FRA,France,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,3927.605188
+FRA,France,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,4067.128112
+FRA,France,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,4067.869958
+FRA,France,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,4366.709259
+FRA,France,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,5130.184095
+FRA,France,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,5622.699187
+FRA,France,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,6185.021985
+FRA,France,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,6275.185758
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,2205.676308
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,2335.565582
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,3161.514828
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,3293.302779
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,3790.353172
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,4033.429938
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,4091.978772
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,4199.435511
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,4094.286958
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,4425.810254
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,4537.833665
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,4899.329034
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,5983.879335
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,6393.279084
+DEU,Germany,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,7733.59208
+GRC,Greece,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,99.70030367
+GRC,Greece,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,115.0359975
+GRC,Greece,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,174.5931862
+GRC,Greece,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,303.8422418
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,1.763187007
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,2.469943958
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,9.506347159
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,8.068108012
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,4.293693239
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,5.927632285
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,8.811262114
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,11.31490536
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,7.820043195
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,5.675176292
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,6.055985109
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,6.314072568
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,13.77491168
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,12.38676347
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,27.92274078
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,55.21986935
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,39.40912062
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,51.11444773
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,122.0284427
+HUN,Hungary,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,161.9072893
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,24.4091091
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,29.884256
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,52.46347471
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,57.596964
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,61.36949202
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,69.23445253
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,87.03459256
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,93.6033758
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,154.7892433
+ISL,Iceland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,202.4726598
+IRL,Ireland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,744.9595394
+IRL,Ireland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,792.9939858
+IRL,Ireland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,829.5474645
+IRL,Ireland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,1048.32033
+IRL,Ireland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,1335.547391
+ITA,Italy,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,121.4556411
+ITA,Italy,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,134.5271168
+ITA,Italy,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,119.1108214
+ITA,Italy,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,87.19086505
+ITA,Italy,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,188.6357766
+ITA,Italy,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,222.3951715
+ITA,Italy,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,206.2493625
+ITA,Italy,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,273.1217724
+ITA,Italy,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,223.4789345
+ITA,Italy,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,213.9340313
+ITA,Italy,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,355.6673045
+ITA,Italy,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,367.8396566
+ITA,Italy,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,456.6065903
+ITA,Italy,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,587.6910867
+ITA,Italy,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,713.2818936
+ITA,Italy,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,681.9149262
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,4153.268091
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,4149.495577
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,4096.019954
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,5096.913451
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,4609.549227
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,4835.208266
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,5237.911353
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,5181.091586
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,4587.825648
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,6680.205064
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,6238.246792
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,5550.083081
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,5767.5836
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,5769.57438
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,5223.133936
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,3731.957098
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,4891.782025
+JPN,Japan,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,6889.574243
+KOR,Korea,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,901.1403863
+KOR,Korea,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,1190.70125
+KOR,Korea,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,1064.01641
+KOR,Korea,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,1581.590603
+KOR,Korea,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,1249.53441
+KOR,Korea,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,1350.023214
+KOR,Korea,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,1110.526678
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,6.67511216
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,8.19078445
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,7.595160857
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,3.710487486
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,2.370589307
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,7.210520322
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,8.039225374
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,8.845365883
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,4.994493519
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,13.2704468
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,15.10418284
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,21.32131054
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,56.26527831
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,66.10909307
+LVA,Latvia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,55.45922254
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,4.642600886
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,7.464716703
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,31.50396821
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,56.90808664
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,24.91950057
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,32.62006309
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,40.88812477
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,28.79943533
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,20.73948425
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,56.78556782
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,53.64292957
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,68.802686
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,116.7602304
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,135.1726509
+LTU,Lithuania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,134.5871126
+LUX,Luxembourg,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,24.84962524
+LUX,Luxembourg,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,20.94908142
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,7.688784763
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,7.359177356
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,0.28015731
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,0.761986678
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,31.15580407
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,30.15671844
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,185.2197327
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,162.5126824
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,5.492014718
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,4.801859906
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,53.03329526
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,77.89277004
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,54.30621854
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,54.77305763
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,34.61028258
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,66.63448892
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,415.9427052
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,414.7022752
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,371.8455849
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,182.1032076
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,206.2280322
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,165.6842236
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,109.0444585
+MEX,Mexico,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,96.56756976
+NLD,Netherlands,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,1708.917797
+NLD,Netherlands,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,1671.616113
+NLD,Netherlands,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,1740.019812
+NLD,Netherlands,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,1850.530402
+NLD,Netherlands,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,1916.512031
+NLD,Netherlands,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,1991.640627
+NLD,Netherlands,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,2202.445142
+NLD,Netherlands,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,2285.284662
+NLD,Netherlands,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,2407.169536
+NZL,New Zealand,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,12.99284235
+NZL,New Zealand,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,11.10935381
+NZL,New Zealand,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,13.16456499
+NZL,New Zealand,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,53.88869599
+NZL,New Zealand,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,64.9477469
+NZL,New Zealand,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,87.4647939
+NZL,New Zealand,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,120.6963832
+NZL,New Zealand,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,140.5050725
+NZL,New Zealand,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,172.1630471
+NZL,New Zealand,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,255.3394259
+NZL,New Zealand,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,394.7322651
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,58.24495319
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,56.45637107
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,62.06569403
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,76.37967632
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,96.32715051
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,124.197041
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,183.3319614
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,226.0500441
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,238.1135843
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,255.9995453
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,295.8882275
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,302.6277435
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,264.9813308
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,296.8478571
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,268.9320498
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,322.2791001
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,389.5486383
+NOR,Norway,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,425.7673277
+POL,Poland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,2494.886287
+POL,Poland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,3237.280986
+PRT,Portugal,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,58.10043535
+PRT,Portugal,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,65.5899356
+PRT,Portugal,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,74.90680161
+PRT,Portugal,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,218.471517
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,1.452060927
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,2.993153013
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,4.064040236
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,3.895574358
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,3.687898135
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,10.69493051
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,11.73997015
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,61.22286678
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,64.77972686
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,65.35303693
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,81.03750584
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,83.68340813
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,105.7644745
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,103.7774024
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,138.05258
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,287.5076233
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,280.0067988
+SVK,Slovak Republic,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,324.41765
+SVN,Slovenia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,0.884577943
+SVN,Slovenia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,0.579304638
+SVN,Slovenia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,1.079646161
+SVN,Slovenia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,1.350035595
+SVN,Slovenia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,1.11382358
+SVN,Slovenia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,0.497638706
+SVN,Slovenia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,0.837064073
+SVN,Slovenia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,1.10984214
+SVN,Slovenia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,2.478334584
+SVN,Slovenia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,9.788983891
+SVN,Slovenia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,11.5312914
+ESP,Spain,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,531.4319034
+ESP,Spain,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,659.6378604
+ESP,Spain,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,530.631848
+ESP,Spain,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,550.6357672
+ESP,Spain,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,589.1789421
+ESP,Spain,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,675.1517553
+ESP,Spain,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,1130.497856
+ESP,Spain,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,1214.449905
+SWE,Sweden,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,656.1613252
+SWE,Sweden,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,420.7844232
+SWE,Sweden,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,445.4057244
+SWE,Sweden,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,565.3886889
+SWE,Sweden,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,1539.068467
+SWE,Sweden,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,2874.137756
+SWE,Sweden,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,3778.548092
+CHE,Switzerland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,105.7759861
+CHE,Switzerland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,152.6020172
+CHE,Switzerland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,191.5691498
+CHE,Switzerland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,223.6371524
+CHE,Switzerland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,225.9011612
+CHE,Switzerland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,217.8293382
+CHE,Switzerland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,234.5280665
+CHE,Switzerland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,267.5344401
+CHE,Switzerland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,295.0284164
+CHE,Switzerland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,280.3134394
+CHE,Switzerland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,246.132653
+CHE,Switzerland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,234.2231108
+CHE,Switzerland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,320.7438533
+CHE,Switzerland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,403.3800789
+CHE,Switzerland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,449.7671496
+CHE,Switzerland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,473.0158024
+CHE,Switzerland,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,774.9570373
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,1.242204389
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,9.744177548
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,16.74687455
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,24.29128804
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,9.647271518
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,10.0532291
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,13.27479915
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,56.45205055
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,33.36808527
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,30.13234375
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,49.83497331
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,64.58008913
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,47.48220259
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,60.77060682
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,72.48529609
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,250.8879803
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,380.243695
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,476.3601243
+TUR,Türkiye,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,634.9125509
+USA,United States,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,29853.0
+USA,United States,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,28948.0
+USA,United States,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,34168.0
+USA,United States,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,37428.0
+USA,United States,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,41724.0
+USA,United States,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,43452.0
+USA,United States,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,49841.0
+USA,United States,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,46366.0
+USA,United States,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,47902.0
+BGR,Bulgaria,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,32.04465303
+CHN,China (People’s Republic of),A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,4972.619018
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,33.08491315
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,36.71659142
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,54.82259118
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,54.83537961
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,78.98608161
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,65.32015267
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,55.27234183
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,61.81789165
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,74.70410729
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,66.74230625
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,14.86115958
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,25.04518169
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,31.93381119
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,41.92936091
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,73.03999836
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,80.01053387
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,264.6043086
+HRV,Croatia,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,310.6719597
+ROU,Romania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,1.257830405
+ROU,Romania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,6.862501345
+ROU,Romania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,22.48688087
+ROU,Romania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,0.7235234
+ROU,Romania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,3.133732445
+ROU,Romania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,38.22542011
+ROU,Romania,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,54.70419735
+SGP,Singapore,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,54.69826294
+SGP,Singapore,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,76.65667099
+SGP,Singapore,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,100.8066478
+SGP,Singapore,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,136.1835623
+SGP,Singapore,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,143.0267601
+SGP,Singapore,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,186.7110761
+SGP,Singapore,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,193.4040661
+SGP,Singapore,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,183.7109544
+SGP,Singapore,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,119.1215785
+SGP,Singapore,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,127.111321
+SGP,Singapore,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,163.9197054
+SGP,Singapore,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,157.6609456
+SGP,Singapore,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,159.4310348
+SGP,Singapore,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,161.8094287
+SGP,Singapore,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,152.8569671
+SGP,Singapore,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,150.648432
+TWN,Chinese Taipei,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,254.2045408
+GBR,United Kingdom,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,18.33387129
+CAN,Canada,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,15.83153088
+ISR,Israel,A,Annual,B_ICTS,BERD performed in information and communication services,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,31.01205375
+GBR,United Kingdom,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,14344.17325
+CAN,Canada,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,2278.691189
+CAN,Canada,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,2134.657547
+ISR,Israel,A,Annual,B_ICTS,BERD performed in information and communication services,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,2189.223048

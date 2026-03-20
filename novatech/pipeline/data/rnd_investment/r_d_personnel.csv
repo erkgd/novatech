@@ -1,0 +1,860 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1981,1981,44532.0
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1984,1984,51256.0
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1985,1985,53259.0
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1986,1986,60079.0
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1987,1987,62702.0
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1988,1988,65926.0
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1990,1990,69048.0
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1992,1992,79510.0
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1994,1994,86882.9
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1996,1996,90691.51
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,91583.4
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2000,2000,95620.6
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,107209.0
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,116194.2
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,126701.8
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,137488.7
+CAN,Canada,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,236410.0
+CZE,Czechia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,43370.4311
+DNK,Denmark,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,70694.0
+DNK,Denmark,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,70688.584
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,4600.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,4545.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2000,2000,3710.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,3694.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,4129.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,4144.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,4735.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,4362.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,4741.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2007,2007,5002.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,5086.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2009,2009,5430.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,5277.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,5724.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,5855.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,5858.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,5789.9
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2015,2015,5636.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,5772.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,6048.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,6183.1
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,6394.3
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,6449.2
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,6783.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,8065.0
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,8772.0
+FIN,Finland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,54525.864
+FRA,France,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,411780.0
+FRA,France,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,416687.3487
+DEU,Germany,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1988,1988,422500.0
+DEU,Germany,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1990,1990,431100.0
+DEU,Germany,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1992,1992,487695.0
+DEU,Germany,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1996,1996,453679.0
+DEU,Germany,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,461539.0
+DEU,Germany,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2000,2000,484734.0
+DEU,Germany,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,480004.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1981,1981,51512.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1982,1982,49236.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1983,1983,48740.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1984,1984,49360.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1985,1985,48745.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1986,1986,49148.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1987,1987,47227.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1988,1988,45069.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1989,1989,42276.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1990,1990,36384.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1991,1991,29397.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1992,1992,24192.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1993,1993,22609.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1994,1994,22008.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1995,1995,19585.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1996,1996,19776.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1997,1997,20758.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,20315.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,21329.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2000,2000,23534.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,22942.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,23703.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,23311.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,54654.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,56943.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,59628.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,61149.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,62688.0
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,59739.0
+ISL,Iceland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,2272.925
+ISL,Iceland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,2797.061
+IRL,Ireland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,31126.0
+KOR,Korea,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1995,1995,152247.0
+KOR,Korea,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1996,1996,135703.0
+KOR,Korea,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1997,1997,136559.0
+KOR,Korea,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,128669.0
+KOR,Korea,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,137874.0
+KOR,Korea,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2000,2000,138077.0
+KOR,Korea,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,165715.0
+KOR,Korea,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,172270.0
+KOR,Korea,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,186215.0
+KOR,Korea,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,194054.4933
+KOR,Korea,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,215345.1606
+KOR,Korea,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,237599.4759
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1996,1996,12569.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1997,1997,12171.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,12847.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,12794.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2000,2000,11791.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,11949.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,9531.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,9648.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,10557.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,11002.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,11381.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2007,2007,12480.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,12504.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2009,2009,11936.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,12315.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,11173.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,10416.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,11080.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,11791.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2015,2015,10607.0
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,10923.8
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,11577.1
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,11955.8
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,12997.8
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,14245.4
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,14917.48
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,15674.7
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,14425.98
+LUX,Luxembourg,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2007,2007,4604.5
+MEX,Mexico,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,39161.0
+MEX,Mexico,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,39736.0
+MEX,Mexico,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,65411.86829
+NLD,Netherlands,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,183533.0
+NZL,New Zealand,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,38000.0
+NOR,Norway,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1981,1981,14843.0
+POL,Poland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,144103.0
+POL,Poland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,161993.1
+POL,Poland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,164006.0
+POL,Poland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,173391.6
+POL,Poland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,185313.4
+POL,Poland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,195095.6
+POL,Poland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,199866.8
+SVN,Slovenia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,14713.29
+SVN,Slovenia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,15685.71
+SVN,Slovenia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,16982.956
+SVN,Slovenia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,16833.4
+SVN,Slovenia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,17396.307
+SVN,Slovenia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,17356.0
+SVN,Slovenia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,17879.0
+ESP,Spain,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,215676.4
+SWE,Sweden,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,88928.0
+CHE,Switzerland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1986,1986,45000.0
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1990,1990,13951.0
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1991,1991,14969.0
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1992,1992,15701.0
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1993,1993,16087.0
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1994,1994,16899.0
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1995,1995,18498.0
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1996,1996,21983.0
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1997,1997,23432.0
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,22892.0
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,24267.0
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2000,2000,27003.0
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,27698.0
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,28964.0
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,38308.0
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,39960.148
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,49251.4349
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,54443.92287
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2007,2007,63376.5622
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,67244.1043
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2009,2009,73520.5207
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,81791.5423
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,92801.0965
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,105121.762
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,112969.0694
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,115444.147
+GBR,United Kingdom,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,324916.5
+ARG,Argentina,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2009,2009,58680.0
+BGR,Bulgaria,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,25410.0
+CHN,China (People’s Republic of),A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,821700.0
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,12960.0
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,9148.0
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,11162.0
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,9270.4
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,9515.8
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2007,2007,10123.9
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,10583.2
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2009,2009,11015.2
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,10858.6
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,10622.2
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,10367.9
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,10448.3
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,10026.5
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2015,2015,10644.5
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,11535.9
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,11777.8
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,13029.0
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,14491.7
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,15517.0
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,16528.2
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,17191.7
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,16663.6
+ROU,Romania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,29749.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1994,1994,1264138.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1995,1995,1210589.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1996,1996,1113244.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1997,1997,1053013.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,967499.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,989291.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2000,2000,1007257.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,1008091.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,986854.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,973382.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,951569.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,919716.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,916509.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2007,2007,912291.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,869772.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2009,2009,845942.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,839992.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,839183.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,828401.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,826733.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,829190.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2015,2015,833654.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,802317.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,778155.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,758462.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,753796.0
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,748721.0
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1993,1993,7957.5
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1994,1994,8238.1
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1995,1995,9496.5
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1996,1996,11124.5
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1997,1997,12064.2
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,13803.6
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,15097.8
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2000,2000,19365.1
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,19453.0
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,21870.71
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,23514.44
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,25492.02
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,28586.02
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,30129.06
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2007,2007,32197.78
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,33163.82
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2009,2009,35891.64
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,37010.46
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,38989.46
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,39445.98
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,41566.37
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,42521.44
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2015,2015,45454.04
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,45095.68
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,44515.2
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,44815.5
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,48714.53
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,49420.79
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,51712.24
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,56081.4307
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1997,1997,17890.0
+TWN,Chinese Taipei,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,107756.6477
+AUS,Australia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1981,1981,6.719205441
+AUS,Australia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1984,1984,7.475221428
+AUS,Australia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1985,1985,7.493709363
+AUS,Australia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1986,1986,8.248537058
+AUS,Australia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1987,1987,8.370734734
+AUS,Australia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1988,1988,8.429637864
+AUS,Australia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1990,1990,8.573406025
+AUS,Australia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1992,1992,10.09851597
+CAN,Canada,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2014,2014,13.01335987
+CZE,Czechia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2005,2005,8.810400739
+DNK,Denmark,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2023,2023,22.11807201
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1998,1998,7.573263089
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1999,1999,7.832155781
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2000,2000,6.338629763
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2001,2001,6.275908936
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2002,2002,7.016142736
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2003,2003,6.894027616
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2004,2004,7.908802405
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2005,2005,7.123958844
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2006,2006,7.382435378
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2007,2007,7.774323904
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2008,2008,7.920884597
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2009,2009,9.417273673
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2010,2010,9.627805145
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2011,2011,9.801369863
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2012,2012,9.865206403
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2013,2013,9.748710268
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2014,2014,9.562180017
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2015,2015,9.048001284
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2016,2016,9.239635025
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2017,2017,9.427903352
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2018,2018,9.551241106
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2019,2019,9.752703734
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2020,2020,10.11058895
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2021,2021,10.61916272
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2022,2022,12.07184706
+EST,Estonia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2023,2023,12.72196554
+FIN,Finland,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2011,2011,21.5628046
+FRA,France,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2013,2013,15.26047789
+DEU,Germany,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1988,1988,14.60068425
+DEU,Germany,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1990,1990,14.176724
+DEU,Germany,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1992,1992,12.71297117
+DEU,Germany,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1996,1996,11.91947349
+DEU,Germany,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1998,1998,11.98802597
+DEU,Germany,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2000,2000,12.12562538
+DEU,Germany,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2002,2002,12.09870444
+HUN,Hungary,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1992,1992,5.488363516
+HUN,Hungary,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1993,1993,5.472370602
+HUN,Hungary,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1994,1994,5.43368165
+IRL,Ireland,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2018,2018,13.7474074
+KOR,Korea,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1995,1995,7.450812688
+KOR,Korea,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1996,1996,6.50123833
+KOR,Korea,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1997,1997,6.430237747
+KOR,Korea,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1998,1998,6.44866497
+KOR,Korea,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1999,1999,6.788341393
+KOR,Korea,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2000,2000,6.52140031
+KOR,Korea,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2001,2001,7.667055177
+KOR,Korea,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2002,2002,7.748774717
+KOR,Korea,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2003,2003,8.379795742
+KOR,Korea,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2004,2004,8.555477861
+KOR,Korea,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2005,2005,9.432138785
+KOR,Korea,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2006,2006,10.24661252
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1996,1996,8.395531111
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1997,1997,8.080600186
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1998,1998,8.596605923
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1999,1999,8.753918018
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2000,2000,8.420831613
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2001,2001,8.862165842
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2002,2002,6.823800465
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2003,2003,6.751971424
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2004,2004,7.470174495
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2005,2005,7.726313498
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2006,2006,8.014619409
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2007,2007,8.613062316
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2008,2008,8.744074288
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2009,2009,9.037713677
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2010,2010,9.847934773
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2011,2011,8.886008096
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2012,2012,8.129941695
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2013,2013,8.531332628
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2014,2014,8.897296628
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2015,2015,7.892882416
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2016,2016,7.948663095
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2017,2017,8.484872915
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2018,2018,8.643680089
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2019,2019,9.348003072
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2020,2020,10.40657937
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2021,2021,10.75819892
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2022,2022,10.77311556
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2023,2023,9.774997222
+LUX,Luxembourg,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2007,2007,13.81674694
+MEX,Mexico,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2004,2004,1.819704345
+NLD,Netherlands,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1994,1994,11.08266837
+NZL,New Zealand,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2021,2021,13.77710101
+NOR,Norway,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1981,1981,7.569097399
+POL,Poland,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2019,2019,9.762901142
+SVN,Slovenia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2023,2023,16.27337153
+ESP,Spain,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2022,2022,12.67989179
+ESP,Spain,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2023,2023,13.19745598
+SWE,Sweden,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2017,2017,17.43720465
+CHE,Switzerland,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1989,1989,13.73605308
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1990,1990,0.85522863
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1991,1991,0.882854432
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1992,1992,0.91804716
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1993,1993,0.988142721
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1994,1994,0.961785594
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1995,1995,1.023832208
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1996,1996,1.18262087
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1997,1997,1.259933964
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1998,1998,1.199185196
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1999,1999,1.256048123
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2000,2000,1.427221875
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2001,2001,1.464452733
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2002,2002,1.536066618
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2003,2003,2.047680196
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2004,2004,2.095885241
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2005,2005,2.527140176
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2006,2006,2.744841082
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2007,2007,3.146800506
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2008,2008,3.266972953
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2009,2009,3.557903634
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2010,2010,3.726266164
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2011,2011,3.971459601
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2012,2012,4.360451385
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2013,2013,4.559248904
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2014,2014,4.503731399
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2020,2020,8.241118576
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2021,2021,8.550822462
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2022,2022,8.956922223
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2023,2023,9.276948136
+GBR,United Kingdom,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2005,2005,11.26104082
+BGR,Bulgaria,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2023,2023,7.298758493
+CHN,China (People’s Republic of),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1999,1999,1.150937054
+HRV,Croatia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2019,2019,8.905812635
+ROU,Romania,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2011,2011,3.490564599
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1998,1998,16.54862822
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1999,1999,15.71675272
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2000,2000,15.47959121
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2001,2001,15.47979976
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2002,2002,14.80451252
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2003,2003,14.67284704
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2004,2004,14.13522185
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2005,2005,13.4581425
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2006,2006,13.25028553
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2007,2007,12.89092836
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2008,2008,12.24979226
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2009,2009,12.18760985
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2010,2010,12.01121057
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2011,2011,11.84333235
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2012,2012,11.57874065
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2013,2013,11.58035327
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2014,2014,11.59074071
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2015,2015,11.52665782
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2016,2016,11.08279806
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2017,2017,10.76048177
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2018,2018,10.45692936
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2019,2019,10.47914031
+RUS,Russia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2020,2020,10.6049631
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1993,1993,4.845928993
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1994,1994,4.805798623
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1995,1995,5.208698991
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1996,1996,5.77656039
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1997,1997,5.896192757
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1998,1998,6.824343699
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1999,1999,7.319790556
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2000,2000,8.919487817
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2001,2001,8.960386918
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2002,2002,10.18142079
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2003,2003,11.01275759
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2004,2004,11.55262395
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2005,2005,12.32209147
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2006,2006,12.07142113
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2007,2007,11.79060349
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2008,2008,11.23359528
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2009,2009,12.0050975
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2010,2010,11.91732998
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2011,2011,12.07777089
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2012,2012,11.74896646
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2013,2013,11.8978618
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2014,2014,11.73458439
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2015,2015,12.43272429
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2016,2016,12.27728077
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2017,2017,12.13146563
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2018,2018,12.06404113
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2019,2019,12.87279814
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2020,2020,13.71542475
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2021,2021,14.24775864
+SGP,Singapore,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2022,2022,14.41756149
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1997,1997,1.940343796
+TWN,Chinese Taipei,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2001,2001,11.48424253
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1984,1984,4.799088061
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1985,1985,3.90783518
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1986,1986,12.80534745
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1987,1987,4.365918208
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1988,1988,5.141781761
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1990,1990,2.340418534
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1992,1992,7.308796691
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1994,1994,4.533689137
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1996,1996,2.168298844
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1998,1998,0.490513352
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2000,2000,2.180341774
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2002,2002,5.886328614
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,4.106201923
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,4.423721637
+AUS,Australia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,4.169867177
+CAN,Canada,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,
+CZE,Czechia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,
+DNK,Denmark,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1999,1999,-1.195652174
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2000,2000,-18.37183718
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2001,2001,-0.431266846
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2002,2002,11.77585273
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2003,2003,0.363284088
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,14.26158301
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,-7.87750792
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,8.68867492
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,5.505167686
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,1.679328269
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,6.763664963
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2010,2010,-2.817679558
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,8.470722001
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,2.288609364
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,0.051238258
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,-1.162512803
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2015,2015,-2.658076996
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,2.413058907
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,4.781704782
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,2.233796296
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,3.41576232
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,0.85857717
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,5.175835763
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,18.90019166
+EST,Estonia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,8.766274024
+FIN,Finland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,
+FRA,France,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,
+DEU,Germany,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1991,1991,
+HUN,Hungary,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,
+ISL,Iceland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,
+IRL,Ireland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,
+KOR,Korea,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1997,1997,-3.166520805
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1998,1998,5.55418618
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1999,1999,-0.412547677
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2000,2000,-7.839612318
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2001,2001,1.340005089
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2002,2002,-20.23600301
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2003,2003,1.227573182
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,9.421641791
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,4.215212655
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,3.444828213
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,9.656444952
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,0.192307692
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,-4.542546385
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2010,2010,3.175268097
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,-9.273244011
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,-6.775261792
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,6.374807988
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,6.416967509
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2015,2015,-10.04155712
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,2.986706892
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,5.980519599
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,3.2711128
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,8.715435186
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,9.598547446
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,4.71787384
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,5.076058423
+LTU,Lithuania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,-7.966468258
+LUX,Luxembourg,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,
+MEX,Mexico,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,
+NLD,Netherlands,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,
+NZL,New Zealand,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2001,2001,
+NOR,Norway,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1995,1995,
+POL,Poland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,28.90624301
+POL,Poland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,12.41480052
+POL,Poland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,1.242583789
+POL,Poland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,5.722717462
+POL,Poland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,6.875650262
+POL,Poland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,5.278733216
+POL,Poland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,2.445570274
+SVN,Slovenia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,
+ESP,Spain,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,
+SWE,Sweden,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,
+CHE,Switzerland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1992,1992,-2.08909072
+CHE,Switzerland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1996,1996,1.172551287
+CHE,Switzerland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2000,2000,1.045207344
+CHE,Switzerland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,-0.016739404
+CHE,Switzerland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,4.397795573
+CHE,Switzerland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,5.012093579
+CHE,Switzerland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2015,2015,2.572084535
+CHE,Switzerland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,-1.573439816
+CHE,Switzerland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,4.53667325
+CHE,Switzerland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,2.691936247
+CHE,Switzerland,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,3.127537266
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1991,1991,7.296967959
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1992,1992,4.89010622
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1993,1993,2.458442137
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1994,1994,5.047553926
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1995,1995,9.462098349
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1996,1996,18.83987458
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1997,1997,6.591457035
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1998,1998,-2.304540799
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1999,1999,6.006465141
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2000,2000,11.2745704
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2001,2001,2.573788098
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2002,2002,4.570727128
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2003,2003,32.26073747
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,4.312801504
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,23.25138259
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,10.54281562
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,16.40704575
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,6.102480106
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,9.333779467
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2010,2010,11.2499497
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,13.46050446
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,13.27642231
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,7.464969405
+TUR,Türkiye,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,2.190933876
+GBR,United Kingdom,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,
+ARG,Argentina,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,
+BGR,Bulgaria,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,-6.201550388
+CHN,China (People’s Republic of),A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2003,2003,-29.41358025
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,22.01574115
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,-16.94678373
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,2.647134967
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,6.390424347
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,4.536789182
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,4.08194119
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2010,2010,-1.421671872
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,-2.177076235
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,-2.394042665
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,0.775470442
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,-4.037020377
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2015,2015,6.163666284
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,8.374277796
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,2.096932186
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,10.62337618
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,11.22649474
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,7.075084359
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,6.516723593
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,4.01435123
+HRV,Croatia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,-3.071831174
+ROU,Romania,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1995,1995,-4.236009043
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1996,1996,-8.041127088
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1997,1997,-5.410404188
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1998,1998,-8.120887396
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1999,1999,2.252405429
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2000,2000,1.816048059
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2001,2001,0.082799127
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2002,2002,-2.106655054
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2003,2003,-1.365146212
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,-2.240949596
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,-3.347418842
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,-0.348694597
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,-0.460224613
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,-4.660683927
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,-2.739798476
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2010,2010,-0.703357913
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,-0.096310441
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,-1.28482107
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,-0.201351761
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,0.297193895
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2015,2015,0.53835671
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,-3.758993539
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,-3.011527862
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,-2.530729739
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,-0.615192323
+RUS,Russia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,-0.673259078
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1994,1994,3.526233113
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1995,1995,15.27536689
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1996,1996,17.14315801
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1997,1997,8.447121219
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1998,1998,14.41786443
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1999,1999,9.375815005
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2000,2000,28.26438289
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2001,2001,0.453909352
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2002,2002,12.42846862
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2003,2003,7.515668216
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,8.410066325
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,12.13713154
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,5.397883301
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,6.866194963
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,3.000331079
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,8.225288884
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2010,2010,3.117216154
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,5.347136999
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,1.170880541
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,5.375427357
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,2.297698837
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2015,2015,6.896756084
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,-0.788400767
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,-1.287218643
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,0.674601035
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,8.700181857
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,1.449793316
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,4.636611434
+SGP,Singapore,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,8.449045526
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1985,1985,10.44257213
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1987,1987,2.648175205
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1989,1989,-5.971969002
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1991,1991,10.57682946
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1993,1993,-6.2114499
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1997,1997,-2.19140902
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2001,2001,4.330404831
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2003,2003,9.012296936
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,17.89627471
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,-3.025173354
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,7.591748208
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,1.187759385
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,-1.756994119
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,0.291313262
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2010,2010,-4.547752782
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,5.059990328
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,13.14421034
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,8.291455423
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,1.339744887
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2015,2015,6.732094112
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,3.601310453
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,4.058730868
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,-1.095837485
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,-4.381772954
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,2.408030352
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,3.479134409
+ZAF,South Africa,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,0.146092664
+TWN,Chinese Taipei,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2003,2003,
+JPN,Japan,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,1.262453629
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,2.181266746
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,2.851908489
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2015,2015,2.141601604
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,1.306820068
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,4.534661105
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,5.460324874
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,2.949083607
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,3.525507419
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,3.839118192
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,2.924492156
+AUT,Austria,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,5.506942134
+BEL,Belgium,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1991,1991,-0.002495975
+BEL,Belgium,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,2.049793602
+CHL,Chile,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,-0.455461284
+GRC,Greece,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,1.113441492
+ITA,Italy,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,-1.502663153
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1994,1994,-20.03968254
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1995,1995,-0.019087612
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1996,1996,-9.431080565
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1997,1997,-6.471332209
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1998,1998,0.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1999,1999,-3.0651341
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2000,2000,26.6914671
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2001,2001,0.495503762
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2002,2002,-3.323593864
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2003,2003,-8.235738572
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2004,2004,5.043227666
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2005,2005,7.446600039
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,17.03447018
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2007,2007,-3.490727754
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2008,2008,5.490069433
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2009,2009,-16.04163478
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2010,2010,1.422060164
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2011,2011,-2.354844508
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,2.963917526
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2013,2013,-3.522259968
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2014,2014,6.356560415
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2015,2015,-2.944763896
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2016,2016,-8.078994614
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2017,2017,5.0390625
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2018,2018,7.958348829
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2019,2019,2.032380296
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2020,2020,10.71910871
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2021,2021,7.729836865
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2022,2022,-2.29266912
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2023,2023,-6.097914253
+PRT,Portugal,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2006,2006,18.66802779
+SVK,Slovak Republic,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",1997,1997,
+ISL,Iceland,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2002,2002,18.89906081
+JPN,Japan,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,896901.0
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,6861717.374
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,6948343.374
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,7099905.277
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,7302388.078
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2015,2015,7458776.138
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,7556248.922
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,7898899.203
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,8330204.761
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,8575869.464
+OECD,OECD,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,9515251.36
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,3283501.908
+JPN,Japan,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2018,2018,13.18855689
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1991,1991,9.405945112
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1993,1993,9.184059666
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1995,1995,9.102095406
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1996,1996,9.188124761
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1997,1997,9.137897838
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1998,1998,9.202297353
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1999,1999,9.295582657
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2000,2000,9.456599184
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2001,2001,9.503104405
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2002,2002,9.660761903
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2003,2003,9.674045431
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2004,2004,9.853728064
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2005,2005,10.028395
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2006,2006,10.28577611
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2007,2007,10.41538474
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2008,2008,10.80674142
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2009,2009,11.06795778
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2010,2010,11.45873705
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2011,2011,11.72265698
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2012,2012,12.06237145
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2013,2013,12.2121607
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2014,2014,12.37184485
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2015,2015,12.63433893
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2016,2016,12.72615645
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2017,2017,13.1907218
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2018,2018,13.6707829
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2019,2019,13.93405866
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2020,2020,14.31189451
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2021,2021,14.60347947
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2022,2022,14.84605219
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2023,2023,15.10246487
+OECD,OECD,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2011,2011,12.15611251
+OECD,OECD,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2012,2012,12.18942867
+OECD,OECD,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2013,2013,12.37259848
+OECD,OECD,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2014,2014,12.56638994
+OECD,OECD,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2015,2015,12.6613691
+OECD,OECD,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2016,2016,12.6377668
+OECD,OECD,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2017,2017,13.00922941
+OECD,OECD,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2018,2018,13.49441866
+OECD,OECD,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2019,2019,13.72635526
+OECD,OECD,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2022,2022,14.90415737
+AUT,Austria,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,92275.0
+BEL,Belgium,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1989,1989,40065.0
+CHL,Chile,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,11491.0
+GRC,Greece,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,36913.33
+ISR,Israel,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,77143.331
+ITA,Italy,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,333052.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1993,1993,6552.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1994,1994,5239.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1995,1995,5238.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1996,1996,4744.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1997,1997,4437.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1998,1998,4437.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1999,1999,4301.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2000,2000,5449.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2001,2001,5476.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2002,2002,5294.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2003,2003,4858.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2004,2004,5103.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2005,2005,5483.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2006,2006,6417.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2007,2007,6193.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,6533.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2009,2009,5485.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2010,2010,5563.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2011,2011,5432.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2012,2012,5593.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2013,2013,5396.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2014,2014,5739.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2015,2015,5570.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2016,2016,5120.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2017,2017,5378.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2018,2018,5806.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2019,2019,5924.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2020,2020,6559.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2021,2021,7066.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,6904.0
+LVA,Latvia,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2023,2023,6483.0
+PRT,Portugal,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2008,2008,47881.7626
+SVK,Slovak Republic,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,1997,1997,16365.0
+AUT,Austria,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1981,1981,5.371492784
+AUT,Austria,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1985,1985,5.901025947
+AUT,Austria,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1989,1989,6.615625002
+AUT,Austria,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1993,1993,6.792368772
+AUT,Austria,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2005,2005,12.29484433
+AUT,Austria,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2008,2008,14.18635411
+AUT,Austria,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2010,2010,14.62176561
+AUT,Austria,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2012,2012,15.47815971
+AUT,Austria,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2014,2014,16.44024933
+AUT,Austria,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2016,2016,17.28658349
+AUT,Austria,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2018,2018,17.82714573
+AUT,Austria,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2020,2020,18.33464163
+AUT,Austria,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2022,2022,19.70106897
+BEL,Belgium,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2023,2023,20.71527319
+CHL,Chile,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2010,2010,1.560726374
+GRC,Greece,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2022,2022,13.90680864
+GRC,Greece,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2023,2023,14.5247037
+ISR,Israel,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2012,2012,21.24193212
+ITA,Italy,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2023,2023,12.7715251
+LVA,Latvia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2022,2022,7.61973715
+LVA,Latvia,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2023,2023,7.144447212
+PRT,Portugal,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2023,2023,15.32620824
+SVK,Slovak Republic,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,1997,1997,7.687046774
+ISR,Israel,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,GY,"Growth rate, over 1 year",2012,2012,9.577038678
+USA,United States,A,Annual,T_TT,R&D personnel,FTE,Full time equivalent unit,_Z,Not applicable,_Z,Not applicable,2022,2022,2726638.0
+USA,United States,A,Annual,T_TT,R&D personnel,10P3EMP,Per 1 000 employment,_Z,Not applicable,_Z,Not applicable,2022,2022,16.99740049

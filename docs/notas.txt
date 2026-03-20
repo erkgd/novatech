@@ -1,0 +1,48 @@
+Alcance:
+
+[AUTO]
+- Retención macro / supervivencia de empresas → Eurostat, OECD
+
+NOOOO - Tiempo promedio de proyectos / adopción de herramientas digitales → DESI CSV
+
+NOOOO - Skills sectoriales / brechas de competencias → CEDEFOP Skills Panorama CSV
+
+- Incidentes de ciberseguridad → ENISA Threat Landscape CSV (si existe versión tabular)
+
+
+[NO-AUTO]
+
+------------------------------------------------------------------------------------
+CSAT / Customer Satisfaction (benchmark sectorial)
+
+Datos agregados de Zendesk, Qualtrics, Medallia, 1Flow.
+
+Solo disponibles en informes PDF/Excel que requieren descarga manual.
+
+------------------------------------------------------------------------------------
+
+Retention de clientes individuales (SaaS)
+
+Recurly / ProfitWell muestran tasas agregadas, pero solo en informes PDF.
+
+No hay dataset público abierto con millones de clientes de SaaS para análisis automático.
+
+------------------------------------------------------------------------------------
+
+DORA / State of DevOps: datos de empresas individuales no se liberan.
+
+Solo promedios y percentiles por sector en PDFs.
+
+------------------------------------------------------------------------------------
+
+Competencias de empleados específicas / microdatos
+
+LinkedIn Workforce Report y otras fuentes agregan datos por sector/país.
+
+------------------------------------------------------------------------------------
+
+CSAT / satisfacción por segmento de cliente (PyMEs, grandes empresas, sector público)
+
+En los benchmarks públicos solo se da promedio general de sector.
+------------------------------------------------------------------------------------
+

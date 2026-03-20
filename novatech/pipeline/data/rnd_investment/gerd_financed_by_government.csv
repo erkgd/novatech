@@ -1,0 +1,1171 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+SWE,Sweden,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,25.01993159
+SWE,Sweden,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1997,1997,0.845190495
+AUS,Australia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2002,2002,0.677405779
+AUT,Austria,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2022,2022,0.991760304
+BEL,Belgium,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1993,1993,0.385091615
+CAN,Canada,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2024,2024,0.496493559
+CHL,Chile,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2007,2007,0.110811137
+CHL,Chile,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2008,2008,0.126577832
+COL,Colombia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.047022556
+COL,Colombia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.04648513
+COL,Colombia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2002,2002,0.063753219
+COL,Colombia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2003,2003,0.073107084
+COL,Colombia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2004,2004,0.073984827
+COL,Colombia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2019,2019,0.076660561
+COL,Colombia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2020,2020,0.072222588
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2014,2014,0.261341146
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2015,2015,0.230868812
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2016,2016,0.204828841
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2017,2017,0.203606428
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2018,2018,0.175584314
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2020,2020,0.143058264
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2021,2021,0.128236768
+CZE,Czechia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1993,1993,0.231869895
+CZE,Czechia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1994,1994,0.261479779
+DNK,Denmark,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2007,2007,0.650056313
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1998,1998,0.357748758
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.438417697
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.354992186
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.363672304
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2002,2002,0.383067588
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2003,2003,0.371483556
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2004,2004,0.373354317
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2005,2005,0.398833308
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2006,2006,0.495708453
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2007,2007,0.483248449
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2008,2008,0.626236173
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2009,2009,0.681824953
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2010,2010,0.697048123
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2011,2011,0.752056372
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2012,2012,0.806286577
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2013,2013,0.803430788
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2014,2014,0.696516857
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2015,2015,0.668177479
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2016,2016,0.458065648
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2017,2017,0.503040797
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2018,2018,0.59175129
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2019,2019,0.592264772
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2020,2020,0.638458516
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2021,2021,0.647808481
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2022,2022,0.657823415
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2023,2023,0.652734824
+FIN,Finland,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2011,2011,0.907273279
+FRA,France,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2018,2018,0.695025291
+GRC,Greece,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2008,2008,0.417152205
+HUN,Hungary,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1994,1994,0.455365633
+ISL,Iceland,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2011,2011,0.950511311
+IRL,Ireland,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1995,1995,0.27630192
+ITA,Italy,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1990,1990,0.617176237
+KOR,Korea,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.484032771
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1995,1995,0.236273534
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1996,1996,0.229503565
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1997,1997,0.222302415
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1998,1998,0.206865341
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.203462606
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.185029444
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.205329788
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2002,2002,0.180144988
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2003,2003,0.174614458
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2004,2004,0.12985295
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2005,2005,0.252862347
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2006,2006,0.261088701
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2007,2007,0.290404716
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2008,2008,0.28698875
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2009,2009,0.206319637
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2010,2010,0.163007262
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2011,2011,0.166720022
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2012,2012,0.16478612
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2013,2013,0.152121089
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2014,2014,0.182970935
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2015,2015,0.209734874
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2016,2016,0.215118074
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2017,2017,0.231001669
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2018,2018,0.226970463
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2019,2019,0.233706489
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2020,2020,0.271417466
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2021,2021,0.261273505
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2022,2022,0.258689758
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2023,2023,0.299664267
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.36062526
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.374969409
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2002,2002,0.427202916
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2003,2003,0.428148523
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2004,2004,0.471768492
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2005,2005,0.469361061
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2006,2006,0.425507196
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2007,2007,0.375765517
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2008,2008,0.430932246
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2009,2009,0.436469823
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2010,2010,0.365381252
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2011,2011,0.384183096
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2012,2012,0.356358194
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2013,2013,0.329282305
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2014,2014,0.342418452
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2015,2015,0.367858908
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2016,2016,0.33068959
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2017,2017,0.325888733
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2018,2018,0.300674218
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2019,2019,0.31864428
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2020,2020,0.326854241
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2021,2021,0.327501443
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2022,2022,0.319891062
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2023,2023,0.400296588
+LUX,Luxembourg,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2012,2012,0.543829344
+MEX,Mexico,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1992,1992,0.1581025
+NLD,Netherlands,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1990,1990,0.924877581
+NZL,New Zealand,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.5182112
+NOR,Norway,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1984,1984,0.649376291
+POL,Poland,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1994,1994,0.38982324
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1982,1982,0.166990017
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1983,1983,0.183470867
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1984,1984,0.190215483
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1985,1985,0.212571695
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1986,1986,0.217760126
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1987,1987,0.238513173
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1988,1988,0.24361834
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1989,1989,0.272012266
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1990,1990,0.286462855
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1991,1991,0.309896462
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1992,1992,0.328835795
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1993,1993,0.327273345
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1994,1994,0.316305019
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1996,1996,0.367690586
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1998,1998,0.431607444
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.467491117
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2002,2002,0.436943863
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2004,2004,0.418992845
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2006,2006,0.463762977
+SVK,Slovak Republic,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1994,1994,0.33292469
+SVN,Slovenia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1993,1993,0.739429299
+SVN,Slovenia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1994,1994,0.761597866
+ESP,Spain,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1992,1992,0.41987676
+CHE,Switzerland,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1983,1983,0.435940838
+TUR,Türkiye,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2006,2006,0.268888238
+TUR,Türkiye,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2007,2007,0.322974388
+GBR,United Kingdom,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2018,2018,0.492882976
+ARG,Argentina,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1997,1997,0.24581903
+ARG,Argentina,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1998,1998,0.243714173
+ARG,Argentina,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.273566395
+ARG,Argentina,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.277568849
+ARG,Argentina,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.282303834
+BGR,Bulgaria,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1991,1991,0.326478582
+BGR,Bulgaria,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1992,1992,0.3086692
+BGR,Bulgaria,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1993,1993,0.264039124
+BGR,Bulgaria,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1994,1994,0.213308589
+CHN,China (People’s Republic of),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2009,2009,0.383127855
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2023,2023,0.462361434
+ROU,Romania,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1994,1994,0.443354538
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1994,1994,0.4891741
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1995,1995,0.487797273
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1996,1996,0.558887175
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1997,1997,0.592808869
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1998,1998,0.476194783
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.474782197
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.536255881
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.627633109
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2002,2002,0.678814149
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2003,2003,0.713702876
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2004,2004,0.649946408
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2005,2005,0.615921084
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2006,2006,0.610334791
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2007,2007,0.650682801
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2008,2008,0.629279862
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2009,2009,0.774638641
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2010,2010,0.740237644
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2011,2011,0.681121527
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2012,2012,0.697159693
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2013,2013,0.694927352
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2014,2014,0.742327094
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2015,2015,0.765290773
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2016,2016,0.75149548
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2017,2017,0.734234692
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2018,2018,0.663643022
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2019,2019,0.688621769
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2020,2020,0.744497349
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1994,1994,0.395076558
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1995,1995,0.370181411
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1996,1996,0.512096287
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1997,1997,0.579190445
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1998,1998,0.747677817
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.765662125
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.736172391
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.771678758
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2002,2002,0.86867272
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2003,2003,0.840867279
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2004,2004,0.791267088
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2005,2005,0.784299303
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2006,2006,0.771933242
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2007,2007,0.811049777
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2008,2008,0.777580699
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2009,2009,0.864017942
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2010,2010,0.798202567
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2011,2011,0.806616984
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2012,2012,0.757946024
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2013,2013,0.773234073
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2014,2014,0.792759412
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2015,2015,0.834768589
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2016,2016,0.826428943
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2017,2017,0.724691721
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2018,2018,0.693066845
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2019,2019,0.698907954
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2020,2020,0.750756801
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2021,2021,0.66986071
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2022,2022,0.613737043
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.233661211
+TWN,Chinese Taipei,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.675323256
+AUS,Australia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,41.17820703
+AUT,Austria,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,31.20954951
+BEL,Belgium,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1989,1989,32.0087936
+CAN,Canada,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2024,2024,27.75422572
+CHL,Chile,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,33.76165951
+COL,Colombia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,33.56805963
+COL,Colombia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,32.9597453
+COL,Colombia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,38.89628668
+COL,Colombia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,23.80673941
+COL,Colombia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,24.95574916
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,46.98577807
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,47.52624553
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,46.12143593
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,47.29102679
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,47.28907061
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,43.34815559
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,46.82756412
+CZE,Czechia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,32.27582853
+DNK,Denmark,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,25.90682531
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,63.31780883
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,64.75209497
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,59.16465309
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,52.03667322
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,53.84615385
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,48.59491493
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,44.14992272
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,43.49958567
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,44.55448758
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,45.64593064
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,50.0261009
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,48.81584127
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,44.14735203
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,32.75050423
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,38.30615451
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,47.22154576
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,49.47048853
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,46.36087445
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,37.59709995
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,40.19453207
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,42.78798819
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,37.22763097
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,36.9876687
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,36.98208218
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,37.21088234
+EST,Estonia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,35.65228613
+FIN,Finland,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,25.0327764
+FRA,France,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,31.53374856
+GRC,Greece,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,62.18210881
+HUN,Hungary,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,51.8101599
+ISL,Iceland,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,39.99208012
+IRL,Ireland,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,22.5483532
+ITA,Italy,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1990,1990,51.49640135
+KOR,Korea,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,23.07212771
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,53.04642718
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,56.125859
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,59.03499851
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,53.08787036
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,56.22170767
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,41.4958766
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,49.95262554
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,42.68550907
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,46.42113589
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,31.21994363
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,46.00965698
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,38.23531526
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,49.92610686
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,47.33672516
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,44.74128828
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,26.36364549
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,22.53518438
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,23.92251683
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,23.94265233
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,25.61425061
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,32.72010512
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,47.73550725
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,43.58230602
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,34.3179377
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,35.39959016
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,35.87185302
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,33.89443424
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,31.85055902
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,36.38467677
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,61.72787393
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,56.27271575
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,65.07131982
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,64.56225074
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,63.10599476
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,62.7492451
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,53.60292265
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,46.90576713
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,54.6341804
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,52.68289845
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,46.02987386
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,42.21890498
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,39.70110636
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,34.54422939
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,33.08547424
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,35.34503554
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,39.18537782
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,36.35941368
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,32.40676885
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,32.28367195
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,29.08502517
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,29.76106665
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,30.3821422
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,38.13184426
+LUX,Luxembourg,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,18.23867478
+MEX,Mexico,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1993,1993,73.36006468
+MEX,Mexico,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,76.7878487
+NLD,Netherlands,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,31.21488764
+NLD,Netherlands,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,28.99562689
+NZL,New Zealand,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,47.09786753
+NOR,Norway,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1984,1984,48.18059299
+POL,Poland,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,57.32132481
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1983,1983,62.04058536
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1985,1985,63.00745464
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1987,1987,65.04889671
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1989,1989,63.34366572
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1991,1991,60.34184097
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1993,1993,59.41058089
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,59.41058089
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,66.91392018
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,69.07293492
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,64.78879439
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,60.53238407
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,57.45143084
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,48.58804979
+SVK,Slovak Republic,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,34.5428719
+SVN,Slovenia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,40.6183252
+ESP,Spain,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,52.38037468
+ESP,Spain,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,43.92273429
+ESP,Spain,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,38.70902775
+CHE,Switzerland,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1983,1983,22.5785622
+TUR,Türkiye,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,47.0695482
+GBR,United Kingdom,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,18.19508111
+ARG,Argentina,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,65.49759948
+ARG,Argentina,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,66.24918673
+ARG,Argentina,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,67.46538043
+ARG,Argentina,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,70.71840924
+ARG,Argentina,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,74.33605049
+BGR,Bulgaria,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,69.69877278
+CHN,China (People’s Republic of),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,23.40996205
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,46.41078417
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,55.86233948
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,46.63584105
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,58.14774375
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,55.79843439
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,50.37384777
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,49.27449202
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,51.1932048
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,49.15599777
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,48.21007561
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,45.47700788
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,39.73550772
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,41.72980256
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,36.35741971
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,41.42279383
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,43.11181135
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,42.39035163
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,39.12031988
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,36.91544733
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,35.93894478
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,30.6269432
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,33.35940521
+ROU,Romania,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,60.39659439
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,62.29206106
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,61.53992536
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,62.08298984
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,60.9412119
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,53.56762477
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,51.13545794
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,54.80741775
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,57.21879106
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,58.43057083
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,59.60830649
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,60.63423823
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,61.94539338
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,61.09910763
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,62.61846829
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,64.72040015
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,66.46076656
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,70.34922423
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,67.07593229
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,67.83973248
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,67.64460169
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,69.22037882
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,69.5180257
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,68.17023078
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,66.1671699
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,67.03352383
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,66.29096023
+RUS,Russia,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,67.80303479
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,37.84510638
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,33.71531437
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,38.79775018
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,40.91354012
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,43.04211405
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,42.15622424
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,40.51609559
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,38.40528602
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,42.7324037
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,42.11094674
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,38.0674808
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,36.51205402
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,36.47108486
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,34.96115809
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,29.9445386
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,40.60418401
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,41.37517817
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,38.97550664
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,39.51063616
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,40.25080523
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,38.07168778
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,38.38989157
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,39.87097985
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,38.15906754
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,38.30227344
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,37.08249598
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,34.79211336
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,34.37514121
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,33.23868964
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,36.38240727
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,34.04963029
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,35.60632583
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,38.19254873
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,40.38722635
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,45.69412608
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,45.13801263
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,44.44367453
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,44.52928228
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,43.05387157
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,45.37637144
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,42.89492288
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,43.86937499
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,44.61185393
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,46.02473269
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,46.69431374
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,47.50758054
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,56.30567083
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,56.26354663
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,52.50482828
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,50.50211064
+TWN,Chinese Taipei,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,33.34025145
+SWE,Sweden,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1997,1997,17310.0
+AUS,Australia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2002,2002,5440.3
+AUT,Austria,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2022,2022,4443.16
+BEL,Belgium,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1987,1987,600.03
+BEL,Belgium,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1988,1988,604.29
+BEL,Belgium,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1991,1991,868.3487069
+CAN,Canada,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2024,2024,15254.0
+CHL,Chile,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2008,2008,118814.967
+COL,Colombia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2000,2000,91745.03958
+COL,Colombia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2001,2001,98929.65419
+COL,Colombia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2002,2002,148464.8978
+COL,Colombia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2019,2019,812654.0795
+COL,Colombia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2020,2020,721121.5967
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2014,2014,73178.99056
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2015,2015,69657.55049
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2016,2016,65660.5237
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2017,2017,69925.87383
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2018,2018,63236.19682
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2020,2020,52209.46536
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2021,2021,51713.56188
+CZE,Czechia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1995,1995,4513.0
+DNK,Denmark,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2007,2007,11331.42
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1998,1998,18.24672901
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1999,1999,23.70476984
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2000,2000,21.90885711
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2001,2001,25.39203305
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2002,2002,29.97448654
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2003,2003,32.49259905
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2004,2004,36.51263147
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2005,2005,45.2494
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2006,2006,67.2734
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2007,2007,79.2632
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2008,2008,104.0737
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2009,2009,96.3592
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2010,2010,102.7572
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2011,2011,125.9082
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2012,2012,145.8295
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2013,2013,153.9633
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2014,2014,141.8497
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2015,2015,140.39
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2016,2016,101.64
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2017,2017,122.32
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2018,2018,156.45
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2019,2019,168.63
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2020,2020,177.87
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2021,2021,203.757227
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2022,2022,238.796
+EST,Estonia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2023,2023,250.346096
+FIN,Finland,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2011,2011,1793.271
+FRA,France,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2018,2018,16370.36716
+GRC,Greece,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2008,2008,995.89
+HUN,Hungary,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2004,2004,94048.6
+ISL,Iceland,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2011,2011,16966.6
+IRL,Ireland,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1995,1995,151.29945
+ITA,Italy,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1989,1989,3782.045376
+ITA,Italy,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1990,1990,4521.588931
+KOR,Korea,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2006,2006,6309235.772
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1995,1995,9.2914
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1996,1996,10.4297
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1997,1997,11.6675
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1998,1998,12.1086
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1999,1999,12.4074
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2000,2000,12.3932
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2001,2001,15.0255
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2002,2002,14.6556
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2003,2003,15.9646
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2004,2004,13.8019
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2005,2005,33.1316
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2006,2006,42.5439
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2007,2007,62.4641
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2008,2008,67.0173
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2009,2009,38.133
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2010,2010,28.8843
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2011,2011,31.8723
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2012,2012,34.777
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2013,2013,33.4
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2014,2014,41.7
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2015,2015,49.8
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2016,2016,52.7
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2017,2017,60.1
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2018,2018,63.9
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2019,2019,69.1
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2020,2020,79.319963
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2021,2021,84.348961
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2022,2022,93.386162
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2023,2023,117.985044
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2000,2000,48.257
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2001,2001,53.261
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2002,2002,64.962
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2003,2003,71.391
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2004,2004,86.394
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2005,2005,98.5
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2006,2006,102.12
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2007,2007,109.1
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2008,2008,140.842
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2009,2009,117.731
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2010,2010,101.077
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2011,2011,119.352
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2012,2012,118.455
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2013,2013,114.834
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2014,2014,124.675
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2015,2015,137.729
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2016,2016,128.376
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2017,2017,137.768
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2018,2018,138.152
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2019,2019,156.898
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2020,2020,164.292
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2021,2021,185.62671
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2022,2022,215.784
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2023,2023,295.3902
+LUX,Luxembourg,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2012,2012,253.0233347
+MEX,Mexico,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1990,1990,1351.7
+MEX,Mexico,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1991,1991,1951.8
+MEX,Mexico,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1992,1992,2132.215
+NLD,Netherlands,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2022,2022,6268.408
+NZL,New Zealand,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2001,2001,667.0
+NOR,Norway,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1984,1984,3289.0
+POL,Poland,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1994,1994,986.5
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1983,1983,27.61719257
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1985,1985,48.98868726
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1987,1987,80.75612773
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1989,1989,129.45227
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1991,1991,199.2964456
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1993,1993,249.4062522
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1994,1994,261.0851046
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1996,1996,346.9219182
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1998,1998,480.6094812
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2000,2000,600.3261233
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2002,2002,622.8821043
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2004,2004,637.9098528
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2006,2006,771.0545
+SVK,Slovak Republic,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1997,1997,88.79373299
+SVN,Slovenia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2011,2011,281.7641
+ESP,Spain,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1994,1994,1725.654202
+ESP,Spain,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1996,1996,1692.182035
+ESP,Spain,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1998,1998,1825.13673
+CHE,Switzerland,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1983,1983,1049.0
+TUR,Türkiye,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2007,2007,2867.0902
+GBR,United Kingdom,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2018,2018,10608.34
+ARG,Argentina,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1997,1997,804.9
+ARG,Argentina,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1998,1998,814.6
+ARG,Argentina,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1999,1999,867.2
+ARG,Argentina,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2000,2000,882.0
+ARG,Argentina,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2001,2001,848.1
+BGR,Bulgaria,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1999,1999,93.71
+CHN,China (People’s Republic of),A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2009,2009,135827.1
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2002,2002,123.565
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2003,2003,163.78
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2004,2004,160.064
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2005,2005,178.406
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2006,2006,161.378
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2007,2007,170.721
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2008,2008,201.035
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2009,2009,189.85
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2010,2010,159.378
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2011,2011,160.11
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2012,2012,149.819
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2013,2013,141.76
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2014,2014,143.702
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2015,2015,137.703
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2016,2016,166.641
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2017,2017,180.87
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2018,2018,209.413
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2019,2019,231.383
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2020,2020,231.427
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2021,2021,260.41
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2022,2022,293.845
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2023,2023,360.921385
+ROU,Romania,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1994,1994,23.2818
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1994,1994,3205.613
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1995,1995,7476.768
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1996,1996,12040.308
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1997,1997,14899.938
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1998,1998,13435.867
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1999,1999,24570.856
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2000,2000,42035.7
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2001,2001,60228.9
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2002,2002,78883.9
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2003,2003,101252.1
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2004,2004,118867.3
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2005,2005,142960.8
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2006,2006,176457.4
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2007,2007,232364.8
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2008,2008,278992.3
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2009,2009,322889.2
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2010,2010,368191.8
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2011,2011,409449.4
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2012,2012,474789.8
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2013,2013,507197.6
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2014,2014,586661.4
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2015,2015,635859.9
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2016,2016,643401.0
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2017,2017,674344.3
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2018,2018,689270.6
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2019,2019,752261.0
+RUS,Russia,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2020,2020,796369.9
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1994,1994,444.68
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1995,1995,460.74
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1996,1996,695.31
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1997,1997,861.05
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1998,1998,1072.73
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,1999,1999,1119.8
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2000,2000,1219.34
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2001,2001,1241.52
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2002,2002,1439.374193
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2003,2003,1430.465756
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2004,2004,1538.484337
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2005,2005,1668.385006
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2006,2006,1822.988282
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2007,2007,2211.713278
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2008,2008,2130.117009
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2009,2009,2439.939146
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2010,2010,2609.96355
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2011,2011,2834.193158
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2012,2012,2795.081344
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2013,2013,2975.948297
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2014,2014,3162.697027
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2015,2015,3534.778338
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2016,2016,3642.79713
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2017,2017,3435.128622
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2018,2018,3523.334912
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2019,2019,3593.459007
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2020,2020,3620.177823
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2021,2021,3906.771683
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2022,2022,4217.787536
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2001,2001,2724.351074
+TWN,Chinese Taipei,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2001,2001,68338.85739
+SWE,Sweden,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,1855.006965
+AUS,Australia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,4070.588328
+AUT,Austria,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,6343.045481
+BEL,Belgium,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,794.5215603
+CAN,Canada,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,13433.89495
+CHL,Chile,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,308.4693839
+CHL,Chile,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,349.0442897
+COL,Colombia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,123.4368503
+COL,Colombia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,126.8688384
+COL,Colombia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,181.1338066
+COL,Colombia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,619.1034842
+COL,Colombia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,567.4800039
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,207.162852
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,196.7927691
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,191.4224991
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,205.0660955
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,187.1436354
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,159.163486
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,154.7760288
+CZE,Czechia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,404.3788623
+DNK,Denmark,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,1388.553747
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,41.90576981
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,51.27215063
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,46.72790357
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,52.04685479
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,61.64487537
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,66.89220827
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,73.96684774
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,89.90050102
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,129.1746178
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,143.838586
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,190.9415125
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,186.3328731
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,200.625066
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,246.1068202
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,279.8694249
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,294.7094703
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,269.2204895
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,261.2220234
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,192.5551762
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,228.6748803
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,290.3907943
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,318.9579637
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,345.2429509
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,381.496286
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,422.4955128
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2023,2023,420.3228415
+FIN,Finland,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,1996.810861
+FRA,France,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,21649.17105
+GRC,Greece,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,1406.720978
+HUN,Hungary,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,732.5892293
+ISL,Iceland,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,125.5371696
+IRL,Ireland,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,188.7720901
+ITA,Italy,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,11653.57582
+KOR,Korea,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,10078.69469
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,31.36301971
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,31.78425628
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,34.12048685
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,34.29346511
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,35.0179553
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,34.34826185
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,42.52627354
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,40.60244458
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,42.21121601
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,34.56333425
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,75.54083342
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,87.02088561
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,110.4231761
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,116.4422912
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,73.17134036
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,59.30014995
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,63.93564918
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,68.70165362
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,66.89760521
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,83.80892453
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,100.1134593
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,108.7643837
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,124.036369
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,130.4266599
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,144.0178454
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,168.885181
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,181.7428236
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,194.2802889
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2023,2023,235.224397
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,106.8418747
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,123.0764347
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,154.4031197
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,176.7231831
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,208.6679438
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,226.3531896
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,228.8380762
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,232.0835104
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,285.7837386
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,250.8072381
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,224.3905711
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,264.0988396
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,261.6878936
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,259.0162028
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,281.6734974
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,308.9909971
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,292.8023788
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,311.1867187
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,309.3279074
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,363.3458037
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,379.0312542
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,421.9212118
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,457.4223579
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2023,2023,585.259219
+LUX,Luxembourg,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,279.0320324
+MEX,Mexico,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,973.0562061
+MEX,Mexico,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,2464.878907
+NLD,Netherlands,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,8613.807935
+NZL,New Zealand,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,452.8797109
+NOR,Norway,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1984,1984,367.748294
+POL,Poland,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,1103.753394
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,1776.235839
+SVK,Slovak Republic,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,197.1002286
+SVN,Slovenia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,451.5664858
+ESP,Spain,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,9229.492892
+CHE,Switzerland,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1983,1983,540.8947626
+TUR,Türkiye,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,8082.379435
+GBR,United Kingdom,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,15425.50105
+ARG,Argentina,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2023,2023,4521.590496
+BGR,Bulgaria,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,178.4384165
+CHN,China (People’s Republic of),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,43088.32705
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,239.9887377
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,309.7540956
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,300.9018544
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,328.3753556
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,310.6453859
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,332.8366852
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,391.1517773
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,372.2447521
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,309.9590702
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,321.4666225
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,308.0695443
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,298.7574195
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,305.5529928
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,295.4701499
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,371.2465862
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,409.8976957
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,476.5306228
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,550.2983928
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,563.9973751
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,639.394323
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,703.0752679
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2023,2023,813.9417232
+ROU,Romania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,883.3055155
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,4466.768132
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,4359.19938
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,4902.45544
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,5362.735885
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,4123.456642
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,4435.459987
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,5757.207792
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,7236.6003
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,8506.374721
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,10261.91201
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,10285.44733
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,11224.82173
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,13984.2584
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,16615.8783
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,19453.90747
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,23035.68553
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,23272.138
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,22199.92449
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,24263.26078
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,26002.6761
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,27937.75426
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,26985.94582
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,26595.23942
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,27953.04462
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,28084.31343
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,30286.37923
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,32514.37106
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,446.5364969
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,457.8224441
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,693.1160797
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,863.7628667
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,1102.859151
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,1210.865209
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,1298.210602
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,1376.565518
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,1635.410262
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,1687.740117
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,1793.003684
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,1967.958672
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,2176.496227
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,2560.634007
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,2548.895324
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,2853.349996
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,3055.42695
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,3347.191246
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,3306.100888
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,3468.784438
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,3666.463532
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,4027.004406
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,4158.346406
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,3889.347148
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,4060.378036
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,4207.205295
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,4337.472899
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,4817.16618
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,4848.041742
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,936.7667019
+TWN,Chinese Taipei,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,4099.391112
+AUS,Australia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2002,2002,6188.478073
+AUT,Austria,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2022,2022,5709.848798
+BEL,Belgium,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1993,1993,1601.969909
+CAN,Canada,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2024,2024,10749.47995
+CHL,Chile,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,408.208713
+CHL,Chile,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2008,2008,483.9600167
+COL,Colombia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2000,2000,194.7013088
+COL,Colombia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,195.7056548
+COL,Colombia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2002,2002,275.1260251
+COL,Colombia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,327.8550798
+COL,Colombia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2004,2004,349.4856367
+COL,Colombia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2019,2019,648.9864356
+COL,Colombia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2020,2020,567.4800039
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2014,2014,256.8984035
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2015,2015,235.2322738
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2016,2016,217.4745721
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2017,2017,225.1646651
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,199.2549625
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2020,2020,159.163486
+CRI,Costa Rica,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2021,2021,153.9956384
+CZE,Czechia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1993,1993,584.9333616
+CZE,Czechia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,678.8202663
+DNK,Denmark,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,2152.940935
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1998,1998,93.02404994
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1999,1999,113.5155558
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2000,2000,101.1869829
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,109.7572133
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2002,2002,123.6260533
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,128.9946036
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2004,2004,138.460923
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2005,2005,161.9955203
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2006,2006,220.999954
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,231.7561219
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2008,2008,284.9372652
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2009,2009,264.84279
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2010,2010,277.3887959
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2011,2011,322.0453066
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2012,2012,357.9460442
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2013,2013,362.9432614
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2014,2014,325.1007894
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2015,2015,317.6060371
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2016,2016,224.4677215
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2017,2017,260.3969375
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,317.6503625
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2019,2019,329.7739901
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2020,2020,345.2429509
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2021,2021,379.2156604
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2022,2022,380.3565096
+EST,Estonia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,367.0571829
+FIN,Finland,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2011,2011,2588.012636
+FRA,France,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,24618.57133
+GRC,Greece,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2008,2008,1867.138008
+HUN,Hungary,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2004,2004,1179.777333
+ISL,Iceland,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2011,2011,160.7419862
+IRL,Ireland,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1995,1995,344.7655089
+ITA,Italy,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1990,1990,14581.3924
+KOR,Korea,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1999,1999,5342.193802
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1995,1995,60.14266023
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1996,1996,59.76300985
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1997,1997,63.19698937
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1998,1998,62.66043521
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1999,1999,63.36670698
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2000,2000,60.99179593
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,72.0562002
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2002,2002,68.06409805
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,71.53557852
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2004,2004,57.83939019
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2005,2005,125.7129009
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2006,2006,146.4499315
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,179.8585204
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2008,2008,171.7196817
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2009,2009,103.649711
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2010,2010,78.89245168
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2011,2011,83.13936469
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2012,2012,88.17805289
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2013,2013,83.10715485
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2014,2014,102.0552607
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2015,2015,121.4092274
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2016,2016,127.7028976
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2017,2017,141.7930985
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,145.3229043
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2019,2019,150.6463946
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2020,2020,168.885181
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2021,2021,173.8599803
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2022,2022,175.2508596
+LVA,Latvia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,208.803603
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2000,2000,190.5901893
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,211.0207197
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2002,2002,256.5716323
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,284.2726512
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2004,2004,333.601096
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2005,2005,357.559304
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2006,2006,348.1239821
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,341.4850776
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2008,2008,401.7990238
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2009,2009,346.5746906
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2010,2010,291.3669135
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2011,2011,325.7332168
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2012,2012,315.3841932
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2013,2013,303.215066
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2014,2014,327.2065593
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2015,2015,361.4746178
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2016,2016,333.6328043
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2017,2017,343.953778
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,332.9495691
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2019,2019,369.3525663
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2020,2020,379.0312542
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2021,2021,404.0119082
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2022,2022,404.6372751
+LTU,Lithuania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,508.0770266
+LUX,Luxembourg,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2012,2012,349.8271664
+MEX,Mexico,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1991,1991,2476.85692
+MEX,Mexico,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1992,1992,2364.986636
+NLD,Netherlands,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1990,1990,5755.611275
+NZL,New Zealand,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,709.1731675
+NOR,Norway,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1984,1984,1090.924987
+POL,Poland,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,1961.062817
+PRT,Portugal,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,2455.792754
+SVK,Slovak Republic,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1997,1997,334.4585497
+SVN,Slovenia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2008,2008,419.8927206
+SVN,Slovenia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2011,2011,591.2661324
+ESP,Spain,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1992,1992,5079.216753
+SWE,Sweden,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1997,1997,3048.671603
+CHE,Switzerland,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1983,1983,1433.141501
+TUR,Türkiye,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2016,2016,8030.775697
+GBR,United Kingdom,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,17404.77339
+ARG,Argentina,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,3818.429093
+BGR,Bulgaria,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1999,1999,352.0843985
+CHN,China (People’s Republic of),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2009,2009,46134.61635
+HRV,Croatia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,713.9127263
+ROU,Romania,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,1351.349179
+RUS,Russia,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2020,2020,32514.37106
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,678.1141685
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1995,1995,680.9751771
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1996,1996,1012.421062
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1997,1997,1240.293264
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1998,1998,1566.016177
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1999,1999,1695.389069
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2000,2000,1777.423333
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,1843.198542
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2002,2002,2156.278928
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,2182.192197
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2004,2004,2257.586045
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2005,2005,2402.542708
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2006,2006,2577.641331
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,2952.585505
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2008,2008,2883.493454
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2009,2009,3208.127335
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2010,2010,3394.082129
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2011,2011,3643.025184
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2012,2012,3575.042681
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2013,2013,3822.858954
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2014,2014,4073.641219
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2015,2015,4417.197904
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2016,2016,4530.002316
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2017,2017,4151.60679
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,4110.079228
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2019,2019,4200.467525
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2020,2020,4337.472899
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2021,2021,4245.140589
+SGP,Singapore,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2022,2022,4038.746032
+ZAF,South Africa,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,1210.313988
+TWN,Chinese Taipei,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2002,2002,5219.283819
+TWN,Chinese Taipei,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,5734.938328
+DEU,Germany,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2023,2023,39281.27286
+JPN,Japan,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2013,2013,2885408.08
+JPN,Japan,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2018,2018,2609360.144
+USA,United States,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2023,2023,180312.0
+ISR,Israel,A,Annual,G_FG,GERD financed by government,XDC,National currency,V,Current prices,_Z,Not applicable,2000,2000,4636.5
+DEU,Germany,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2023,2023,0.930988073
+DEU,Germany,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,29.75672759
+JPN,Japan,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,17.29853803
+JPN,Japan,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,14.56196275
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1991,1991,41.42284284
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1992,1992,40.39968013
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1993,1993,40.9852578
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,40.25281744
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,39.6991899
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,39.35689385
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,37.96670949
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,37.09317143
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,36.03316708
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,35.38373891
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,36.14424692
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,34.82876872
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,33.98219882
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,33.78307023
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,34.50951039
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,35.44036241
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,35.16397424
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,33.90320302
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,33.49931643
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,33.31421023
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,32.70890331
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,32.0302599
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,31.0297063
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,30.10596142
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,29.82788621
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,29.75450353
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,30.59311392
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,30.71635495
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,30.41066069
+OECD,OECD,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,34.3965687
+JPN,Japan,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2013,2013,0.567211456
+JPN,Japan,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2018,2018,0.468778125
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1991,1991,0.705295059
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1992,1992,0.679381863
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1993,1993,0.67942602
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1994,1994,0.647754101
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1995,1995,0.633958914
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1996,1996,0.632723199
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1997,1997,0.617014356
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1998,1998,0.605719865
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1999,1999,0.607332819
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2001,2001,0.614168455
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2003,2003,0.627644936
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2005,2005,0.596476218
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2006,2006,0.588858103
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2007,2007,0.585579734
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2008,2008,0.623419009
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2009,2009,0.666853069
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2010,2010,0.663058676
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2011,2011,0.649135809
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2012,2012,0.659431039
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2013,2013,0.657468659
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2014,2014,0.653016992
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2015,2015,0.640016337
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2016,2016,0.614148906
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2017,2017,0.60710487
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2018,2018,0.613701921
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2019,2019,0.622337192
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2020,2020,0.661791714
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2021,2021,0.651332351
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2023,2023,0.651441066
+OECD,OECD,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,1995,1995,0.689446689
+ISR,Israel,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2000,2000,0.833002243
+USA,United States,A,Annual,G_FG,GERD financed by government,PT_B1GQ,Percentage of GDP,_Z,Not applicable,_Z,Not applicable,2023,2023,0.650459554
+ISR,Israel,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,21.84544928
+USA,United States,A,Annual,G_FG,GERD financed by government,PT_GERD,Percentage of gross domestic expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,18.86941725
+JPN,Japan,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,25051.78864
+OECD,OECD,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,159729.9301
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2023,2023,173539.8693
+JPN,Japan,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,26309.25551
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1991,1991,97647.66331
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1992,1992,94571.75422
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1993,1993,94051.1147
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,92043.53691
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1995,1995,92378.1505
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1996,1996,93895.09399
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1997,1997,93933.95651
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1998,1998,95029.58847
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1999,1999,97860.62739
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,105270.6039
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,110324.3131
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2005,2005,109978.7215
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2006,2006,112850.5842
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,115901.6517
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2008,2008,124614.2192
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2009,2009,127630.0806
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2010,2010,129593.0954
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2011,2011,129398.5446
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2012,2012,130681.6619
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2013,2013,130040.3573
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2014,2014,131189.9788
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2015,2015,131787.7566
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2016,2016,128932.2127
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2017,2017,131206.4455
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,135406.1248
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2019,2019,140251.6183
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2020,2020,140696.47
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2021,2021,147673.4633
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,154220.0457
+OECD,OECD,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1995,1995,269565.3862
+DEU,Germany,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,47663.55458
+USA,United States,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,155371.7951
+ISR,Israel,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2000,2000,1663.567854
+DEU,Germany,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2023,2023,54089.99741
+ISR,Israel,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,1350.715253
+USA,United States,A,Annual,G_FG,GERD financed by government,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2023,2023,180312.0

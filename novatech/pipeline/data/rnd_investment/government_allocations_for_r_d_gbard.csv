@@ -1,0 +1,686 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+AUS,Australia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2024,2024,10082.367
+BEL,Belgium,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1989,1989,846.8811276
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2011,2011,210341.8674
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2012,2012,251779.435
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2013,2013,280229.747
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2014,2014,309676.821
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2015,2015,321572.515
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2016,2016,372153.1714
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2017,2017,388352.4505
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2018,2018,414224.195
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2019,2019,408798.566
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2020,2020,417461.6878
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2021,2021,449791.1608
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2022,2022,466449.7078
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2023,2023,523306.9397
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2000,2000,21313.54257
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2001,2001,44226.5149
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2002,2002,129250.9881
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2003,2003,131472.3007
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2004,2004,165433.6239
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2005,2005,164562.6369
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2006,2006,220361.1628
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2007,2007,282850.259
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2008,2008,359317.0351
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2009,2009,450850.536
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2010,2010,461113.5805
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2011,2011,368267.3868
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2012,2012,349270.5628
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2013,2013,630387.4645
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2014,2014,655824.1544
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2015,2015,791587.8561
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2016,2016,660734.8967
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2017,2017,821303.5636
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2018,2018,739961.4466
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2019,2019,736336.0018
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2020,2020,636534.8152
+CZE,Czechia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2024,2024,40220.17
+DNK,Denmark,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1983,1983,2642.5
+DNK,Denmark,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1988,1988,6092.3
+DNK,Denmark,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1999,1999,9592.8
+DNK,Denmark,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2001,2001,10147.3
+EST,Estonia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2002,2002,30.013
+EST,Estonia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2003,2003,32.493
+EST,Estonia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2004,2004,36.481
+EST,Estonia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2005,2005,45.24933149
+EST,Estonia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2006,2006,67.27322927
+EST,Estonia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2007,2007,77.5118
+EST,Estonia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2008,2008,104.0735
+EST,Estonia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2009,2009,96.3657
+EST,Estonia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2010,2010,102.7572
+EST,Estonia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2011,2011,125.908
+EST,Estonia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2012,2012,145.83
+EST,Estonia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2013,2013,153.963
+EST,Estonia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2014,2014,141.855
+EST,Estonia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2015,2015,140.455
+FIN,Finland,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1995,1995,930.3987904
+FIN,Finland,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1997,1997,1183.925271
+FRA,France,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2006,2006,14601.6045
+DEU,Germany,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1992,1992,15902.66025
+GRC,Greece,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2008,2008,1027.99
+GRC,Greece,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2023,2023,1280.89
+HUN,Hungary,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2013,2013,196744.0
+ISL,Iceland,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2013,2013,14531.68
+IRL,Ireland,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2024,2024,1114.011
+ITA,Italy,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2024,2024,13407.67
+KOR,Korea,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2005,2005,7799638.9
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1993,1993,4.5959
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1994,1994,7.7262
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1995,1995,9.2914
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1996,1996,10.4297
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1997,1997,11.6675
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1998,1998,12.1086
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1999,1999,12.4074
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2000,2000,12.3932
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2001,2001,15.0255
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2002,2002,14.6513
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2003,2003,19.038
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2004,2004,19.0665
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2005,2005,25.1848
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2006,2006,42.4016
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2007,2007,62.4641
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2008,2008,67.1595
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2009,2009,38.133
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2010,2010,28.8843
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2011,2011,29.738
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2012,2012,32.5838
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2013,2013,32.4
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2014,2014,38.2
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2015,2015,46.6
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2016,2016,52.6
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2017,2017,60.0
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2018,2018,63.9
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2019,2019,69.0
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2020,2020,79.2
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2021,2021,84.35
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2022,2022,93.36
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2023,2023,118.0
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2024,2024,147.665237
+LTU,Lithuania,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2007,2007,145.824
+LUX,Luxembourg,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2006,2006,102.5073
+MEX,Mexico,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1990,1990,1351.708
+MEX,Mexico,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1991,1991,1951.795
+MEX,Mexico,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1992,1992,2132.215
+MEX,Mexico,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1993,1993,2654.394
+MEX,Mexico,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1994,1994,3086.143
+MEX,Mexico,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1995,1995,3700.5624
+MEX,Mexico,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1996,1996,5229.203
+NLD,Netherlands,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1999,1999,3035.49
+NZL,New Zealand,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1989,1989,384.2
+NZL,New Zealand,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2001,2001,667.0
+NZL,New Zealand,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2003,2003,717.8
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2025,2025,45903.525
+POL,Poland,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2019,2019,10182.3
+PRT,Portugal,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2002,2002,620.67
+SVK,Slovak Republic,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1994,1994,61.50833167
+SVN,Slovenia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2023,2023,518.223146
+ESP,Spain,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1984,1984,442.4873487
+SWE,Sweden,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1995,1995,19578.0
+SWE,Sweden,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1996,1996,19578.0
+CHE,Switzerland,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1981,1981,546.8
+TUR,Türkiye,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2024,2024,174627.03
+TUR,Türkiye,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2025,2025,236262.072
+GBR,United Kingdom,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2001,2001,6751.9
+USA,United States,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1999,1999,77637.10471
+BGR,Bulgaria,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2008,2008,212.49
+HRV,Croatia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2024,2024,530.954084
+ROU,Romania,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1993,1993,11.1918
+ROU,Romania,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1994,1994,20.6088
+ROU,Romania,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1995,1995,32.8432
+ROU,Romania,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1996,1996,39.4482
+ROU,Romania,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1997,1997,67.7036
+RUS,Russia,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2005,2005,76909.0
+TWN,Chinese Taipei,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2000,2000,63855.4
+AUS,Australia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,7306.395659
+BEL,Belgium,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,5514.75524
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,604.4013936
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,725.1116484
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,801.3878893
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,843.3145228
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,821.6783522
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,936.821932
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,976.522002
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,1045.415058
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,1027.97303
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,1018.592303
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,1063.301424
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,1068.545028
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2023,2023,1197.227805
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,28.67595431
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,56.71673088
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,157.6919786
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,149.5962703
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,179.2540738
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,171.2374809
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,223.4001255
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,279.9381514
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,336.5964342
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,408.4487173
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,407.2709764
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,312.0914718
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,287.3009008
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,517.2108538
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,531.9407843
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,613.9558855
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,508.9848328
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,618.4437355
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,559.6608146
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,560.9621557
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,500.9152146
+CZE,Czechia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,3103.719329
+DNK,Denmark,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,1167.452055
+EST,Estonia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,274.984099
+FIN,Finland,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,3243.984986
+FRA,France,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,16320.23651
+DEU,Germany,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,62994.22264
+GRC,Greece,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,2515.645111
+HUN,Hungary,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,1241.840278
+ISL,Iceland,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,326.6103854
+IRL,Ireland,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,612.0325762
+ITA,Italy,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,21951.53098
+KOR,Korea,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,9886.474633
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,25.23080233
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,31.79506173
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,31.36301971
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,31.78425628
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,34.12048685
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,34.29346511
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,35.0179553
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,34.34826185
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,42.52627354
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,40.59053169
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,50.33744224
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,47.74718064
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,57.42194103
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,86.72981986
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,110.4231761
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,116.6893631
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,73.17134036
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,59.30014995
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,59.65425574
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,64.36900656
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,64.8946829
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,76.77460232
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,93.68046594
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,108.5579996
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,123.8299857
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,130.4266599
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,143.8094259
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,168.6297602
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,181.7450623
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,194.2258615
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2023,2023,235.2542145
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,300.0417219
+LTU,Lithuania,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,734.0517049
+LUX,Luxembourg,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,605.5238636
+MEX,Mexico,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2023,2023,6336.212297
+NLD,Netherlands,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,13011.32615
+NZL,New Zealand,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,542.7627736
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1981,1981,289.5807833
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1982,1982,321.7288295
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1983,1983,327.9312518
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1984,1984,351.687902
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1985,1985,376.6895929
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1986,1986,422.5875426
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,480.4045964
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,531.210603
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,591.42459
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,645.7576759
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,703.8186876
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,810.7179871
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,820.647429
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,842.2885962
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,832.38732
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,885.1326844
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,905.6382712
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,929.7691324
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,975.7383071
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,1062.242337
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,1151.626777
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,1280.395961
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,1335.438822
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,1440.639599
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,1535.867548
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,1787.516109
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,1947.759856
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,2088.228147
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,2270.90405
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,2379.990242
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,2474.067374
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,2564.0789
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,2759.706972
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,2903.377159
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,2917.06976
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,3081.135027
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,3477.89648
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,3651.064656
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,3851.694345
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,4106.296485
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,4276.679804
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,4875.548877
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2023,2023,4584.952384
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,4793.207362
+POL,Poland,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,9093.405773
+PRT,Portugal,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,1590.571298
+SVK,Slovak Republic,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,156.0841433
+SVN,Slovenia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2023,2023,927.0583647
+ESP,Spain,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,15545.56837
+SWE,Sweden,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,5406.152257
+CHE,Switzerland,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,7938.046013
+TUR,Türkiye,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,15113.29703
+GBR,United Kingdom,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,9722.279408
+USA,United States,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,203919.0
+BGR,Bulgaria,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,313.5552109
+HRV,Croatia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,1166.515535
+ROU,Romania,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,818.2549709
+RUS,Russia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,6038.647059
+TWN,Chinese Taipei,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,3449.14358
+AUS,Australia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,5686.583293
+BEL,Belgium,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1989,1989,2079.570288
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2011,2011,735.8765881
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2012,2012,874.17104
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2013,2013,951.4398421
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2014,2014,993.2831607
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2015,2015,982.7494003
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2016,2016,1087.720441
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2017,2017,1082.788216
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,1136.844642
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2019,2019,1093.865774
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2020,2020,1018.592303
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2021,2021,1026.936623
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2022,2022,990.1160982
+CHL,Chile,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,1042.150419
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2000,2000,45.23159674
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,87.49023869
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2002,2002,239.5199885
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,222.8253808
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2004,2004,260.0211314
+CZE,Czechia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2024,2024,2594.789646
+DNK,Denmark,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1983,1983,924.0609615
+DNK,Denmark,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1988,1988,1732.776591
+DNK,Denmark,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1999,1999,2197.009406
+DNK,Denmark,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,2200.624981
+EST,Estonia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2016,2016,320.5577507
+FIN,Finland,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2024,2024,2733.595766
+FRA,France,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2006,2006,24856.66733
+DEU,Germany,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1983,1983,25586.81545
+DEU,Germany,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1984,1984,25505.838
+DEU,Germany,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1985,1985,27055.67729
+DEU,Germany,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1987,1987,27314.38162
+GRC,Greece,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,2113.000401
+HUN,Hungary,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2024,2024,1045.337476
+ISL,Iceland,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1984,1984,37.44413213
+ISL,Iceland,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1986,1986,45.6163599
+ISL,Iceland,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1993,1993,61.37872456
+IRL,Ireland,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1983,1983,228.8108312
+ITA,Italy,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2024,2024,18690.59594
+KOR,Korea,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2005,2005,12043.78384
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1993,1993,52.41903846
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,64.67586184
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1995,1995,60.14266023
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1996,1996,59.76300985
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1997,1997,63.19698937
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1998,1998,62.66043521
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1999,1999,63.36670698
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2000,2000,60.99179593
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,72.0562002
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2002,2002,68.04412782
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,85.30713854
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2004,2004,79.90166086
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2005,2005,95.55995683
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2006,2006,145.9600887
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,179.8585204
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2008,2008,172.0840434
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2009,2009,103.649711
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2010,2010,78.89245168
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2011,2011,77.57201165
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2012,2012,82.61713316
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2013,2013,80.61891668
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2014,2014,93.4894714
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2015,2015,113.6078312
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2016,2016,127.4605771
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2017,2017,141.5571699
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,145.3229043
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2019,2019,150.4283825
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2020,2020,168.6297602
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2021,2021,173.8621219
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2022,2022,175.2017633
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,208.8300713
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2024,2024,254.7643492
+LTU,Lithuania,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2024,2024,609.3071494
+LUX,Luxembourg,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2024,2024,484.0564355
+MEX,Mexico,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2024,2024,5369.09655
+NLD,Netherlands,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2025,2025,10192.22885
+NZL,New Zealand,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2006,2006,811.1462419
+NZL,New Zealand,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,744.4208903
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1981,1981,993.9511565
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1982,1982,1036.387682
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1983,1983,1006.589674
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1984,1984,1043.281848
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1985,1985,1069.959729
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1986,1986,1093.860924
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1987,1987,1195.299675
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1988,1988,1260.517618
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1989,1989,1367.865304
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1990,1990,1451.821536
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1991,1991,1522.299954
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1992,1992,1676.211264
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1993,1993,1660.632625
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,1645.340896
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1995,1995,1593.876006
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1996,1996,1644.425361
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1997,1997,1660.542479
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1998,1998,1702.709169
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1999,1999,1737.949194
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2000,2000,1784.644072
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,1891.976888
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2002,2002,2041.53631
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,2104.164918
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2004,2004,2199.880093
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2005,2005,2258.283807
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2006,2006,2469.969611
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,2630.629574
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2008,2008,2673.558351
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2009,2009,2899.30499
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2010,2010,2957.012875
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2011,2011,2962.037015
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2012,2012,2978.644919
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2013,2013,3118.075193
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2014,2014,3283.733077
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2015,2015,3461.4054
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2016,2016,3625.196491
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2017,2017,3885.039297
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,3881.319745
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2019,2019,3943.491302
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2020,2020,4106.296485
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2021,2021,3898.987474
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2022,2022,3997.220316
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,3828.359291
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2024,2024,3658.738786
+POL,Poland,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2024,2024,7978.723511
+PRT,Portugal,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,1285.167378
+SVK,Slovak Republic,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,279.1192425
+SVN,Slovenia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,809.6252333
+ESP,Spain,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1984,1984,2441.215535
+SWE,Sweden,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2025,2025,4753.052481
+CHE,Switzerland,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2024,2024,6551.921242
+TUR,Türkiye,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2025,2025,12682.80906
+GBR,United Kingdom,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1985,1985,18363.78152
+USA,United States,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2024,2024,171595.9582
+BGR,Bulgaria,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2024,2024,501.6911925
+HRV,Croatia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,1054.645148
+ROU,Romania,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,1196.199819
+RUS,Russia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2005,2005,10713.45558
+TWN,Chinese Taipei,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,4996.92629
+AUS,Australia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2023,2023,113.0321318
+BEL,Belgium,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1989,1989,59.5444378
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2000,2000,12.16266552
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2001,2001,23.52591077
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2002,2002,64.40633791
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2003,2003,59.91719882
+COL,Colombia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2004,2004,69.91904501
+CZE,Czechia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2024,2024,120.4969389
+DNK,Denmark,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1983,1983,35.3057526
+DNK,Denmark,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1988,1988,66.20448669
+DNK,Denmark,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1999,1999,83.94150796
+DNK,Denmark,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2001,2001,84.07964885
+EST,Estonia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2016,2016,141.4421491
+FIN,Finland,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2024,2024,100.8494126
+FRA,France,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2006,2006,105.9643139
+DEU,Germany,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1983,1983,79.07592273
+DEU,Germany,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1984,1984,78.82566233
+DEU,Germany,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1985,1985,83.61543275
+DEU,Germany,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1987,1987,84.41495718
+GRC,Greece,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2023,2023,164.0699022
+HUN,Hungary,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2024,2024,95.18876746
+ISL,Iceland,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1984,1984,25.71271955
+ISL,Iceland,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1986,1986,31.32455212
+ISL,Iceland,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1993,1993,42.14849807
+IRL,Ireland,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1983,1983,17.97310763
+ITA,Italy,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2024,2024,100.7702669
+KOR,Korea,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2005,2005,81.76292091
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1993,1993,29.14459562
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1994,1994,35.95929829
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1995,1995,33.4388719
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1996,1996,33.22778911
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1997,1997,35.13705619
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1998,1998,34.83873607
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1999,1999,35.23141792
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2000,2000,33.91098503
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2001,2001,40.06271154
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2002,2002,37.83202913
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2003,2003,47.43013473
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2004,2004,44.42472933
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2005,2005,53.13062546
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2006,2006,81.15272402
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2007,2007,100.0
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2008,2008,95.6774486
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2009,2009,57.62846863
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2010,2010,43.86361653
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2011,2011,43.1294617
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2012,2012,45.93451174
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2013,2013,44.82351824
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2014,2014,51.97945096
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2015,2015,63.16510943
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2016,2016,70.86713317
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2017,2017,78.70473393
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2018,2018,80.79845423
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2019,2019,83.63706215
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2020,2020,93.7568928
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2021,2021,96.66604704
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2022,2022,97.4108777
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2023,2023,116.1079669
+LVA,Latvia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2024,2024,141.6470838
+LTU,Lithuania,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2024,2024,133.4935515
+LUX,Luxembourg,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2024,2024,212.9903203
+MEX,Mexico,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2024,2024,119.2288094
+NLD,Netherlands,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2025,2025,147.3366291
+NZL,New Zealand,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2006,2006,108.9633905
+NZL,New Zealand,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2007,2007,100.0
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1981,1981,37.78377489
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1982,1982,39.39694483
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1983,1983,38.26421188
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1984,1984,39.65901768
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1985,1985,40.67314301
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1986,1986,41.5817162
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1987,1987,45.43777986
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1988,1988,47.91695611
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1989,1989,51.99764031
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1990,1990,55.1891285
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1991,1991,57.86827493
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1992,1992,63.71901542
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1993,1993,63.1268135
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1994,1994,62.54551808
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1995,1995,60.58914649
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1996,1996,62.51071519
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1997,1997,63.12338669
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1998,1998,64.72629918
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1999,1999,66.06590341
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2000,2000,67.84094916
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2001,2001,71.9210681
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2002,2002,77.60637719
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2003,2003,79.9871232
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2004,2004,83.62561247
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2005,2005,85.84575453
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2006,2006,93.89271813
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2007,2007,100.0
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2008,2008,101.6318822
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2009,2009,110.2133504
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2010,2010,112.4070414
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2011,2011,112.5980276
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2012,2012,113.2293557
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2013,2013,118.5296183
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2014,2014,124.8268897
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2015,2015,131.5808746
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2016,2016,137.8071822
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2017,2017,147.6847723
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2018,2018,147.5433783
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2019,2019,149.9067501
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2020,2020,156.0955798
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2021,2021,148.2149943
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2022,2022,151.9491895
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2023,2023,145.5301548
+NOR,Norway,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2024,2024,139.0822494
+POL,Poland,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2024,2024,279.9042898
+PRT,Portugal,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2023,2023,78.19685568
+SVK,Slovak Republic,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1994,1994,92.07141839
+SVN,Slovenia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2023,2023,197.7255341
+ESP,Spain,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1984,1984,16.98453291
+SWE,Sweden,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2025,2025,127.1930832
+GBR,United Kingdom,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1985,1985,97.80786782
+USA,United States,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2024,2024,119.4930025
+BGR,Bulgaria,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2024,2024,138.4251645
+ROU,Romania,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1994,1994,67.09586113
+RUS,Russia,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2005,2005,75.96154534
+TWN,Chinese Taipei,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2001,2001,70.84657868
+AUT,Austria,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2024,2024,4611.2
+CAN,Canada,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1987,1987,3128.0
+CAN,Canada,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1989,1989,4085.0
+CAN,Canada,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1995,1995,4638.0
+JPN,Japan,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2021,2021,8081883.955
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1996,1996,769.4
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1997,1997,764.5
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1998,1998,800.1
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,1999,1999,773.6
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2000,2000,703.4
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2001,2001,618.3
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2002,2002,697.3
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2003,2003,865.0
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2004,2004,1013.1
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2005,2005,1313.8
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2006,2006,1708.6
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2007,2007,2364.4
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2008,2008,3161.827
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2009,2009,4271.025
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2010,2010,5241.67
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2011,2011,6601.415
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2012,2012,8677.28018
+ISR,Israel,A,Annual,C,Government Allocations for R&D (GBARD),XDC,National currency,V,Current prices,_Z,Not applicable,2023,2023,10306.88008
+OECD,OECD,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,148829.0755
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,191602.0723
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1991,1991,112417.5556
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1992,1992,110808.0285
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1993,1993,106010.8036
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,103203.3447
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1995,1995,102488.319
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1996,1996,103221.5991
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1997,1997,103319.5321
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1998,1998,103903.5206
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1999,1999,105904.7578
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2000,2000,112906.237
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,118215.6552
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2002,2002,120476.5681
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,122052.543
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2004,2004,118874.0704
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2005,2005,122066.2169
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2006,2006,122121.322
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,126421.262
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2008,2008,134619.2675
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2009,2009,139261.1153
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2010,2010,138037.22
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2011,2011,136092.2569
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2012,2012,130026.0069
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2013,2013,130689.8105
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2014,2014,130037.6963
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2015,2015,130267.7828
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2016,2016,132192.3496
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2017,2017,135597.3411
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2018,2018,139116.5813
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2019,2019,147233.6954
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2020,2020,156102.4974
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2021,2021,163257.2243
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2022,2022,162906.5099
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2023,2023,162496.2908
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2024,2024,162392.5962
+OECD,OECD,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1995,1995,254583.7503
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1991,1991,88.92298159
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1992,1992,87.64983576
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1993,1993,83.85520118
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1994,1994,81.63448384
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1995,1995,81.06889406
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1996,1996,81.64892318
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1997,1997,81.72638876
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1998,1998,82.18832732
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1999,1999,83.77131827
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2000,2000,89.30953166
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2001,2001,93.50931429
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2002,2002,95.29771032
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2003,2003,96.54431622
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2004,2004,94.03012474
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2005,2005,96.5551324
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2006,2006,96.59872086
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2007,2007,100.0
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2008,2008,106.484673
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2009,2009,110.1564033
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2010,2010,109.1882946
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2011,2011,107.6498167
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2012,2012,102.8513755
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2013,2013,103.3764482
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2014,2014,102.8606219
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2015,2015,103.0426217
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2016,2016,104.5649659
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2017,2017,107.2583352
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2018,2018,110.042076
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2019,2019,116.4627635
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2020,2020,123.4780407
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2021,2021,129.1374739
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2022,2022,128.8600567
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2023,2023,128.5355708
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2024,2024,128.4535478
+OECD,OECD,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1995,1995,69.29050323
+AUT,Austria,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2024,2024,175.9938252
+CAN,Canada,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1987,1987,52.87822445
+CAN,Canada,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1989,1989,63.78394738
+CAN,Canada,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1995,1995,63.13109171
+ISR,Israel,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1994,1994,90.29888055
+JPN,Japan,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2018,2018,138.7514968
+JPN,Japan,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2019,2019,165.6872772
+JPN,Japan,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2020,2020,256.2509007
+JPN,Japan,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2021,2021,231.7192525
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1996,1996,68.75454933
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1997,1997,68.63557753
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1998,1998,73.07780953
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,1999,1999,71.97941898
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2000,2000,64.77546621
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2001,2001,57.56998402
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2002,2002,49.73018118
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2003,2003,55.891133
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2004,2004,61.79651335
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2005,2005,72.64344956
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2006,2006,83.05970051
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2007,2007,100.0
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2008,2008,108.5695665
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2009,2009,127.1102073
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2010,2010,129.0141551
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2011,2011,131.347809
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,IX,Index,2012,2012,141.1530029
+AUT,Austria,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2024,2024,5376.553355
+CAN,Canada,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1987,1987,4992.572521
+CAN,Canada,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1989,1989,6022.251811
+CAN,Canada,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1995,1995,5960.611517
+JPN,Japan,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2021,2021,80387.40091
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1996,1996,1827.175354
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1997,1997,1824.013638
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1998,1998,1942.067453
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1999,1999,1912.877353
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2000,2000,1721.429877
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2001,2001,1529.941756
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2002,2002,1321.596349
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2003,2003,1485.325723
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2004,2004,1642.263199
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2005,2005,1930.52419
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2006,2006,2207.339575
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2007,2007,2657.533751
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2008,2008,2885.272874
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2009,2009,3377.996661
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2010,2010,3428.594715
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2011,2011,3490.612355
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,2012,2012,3751.188693
+ISR,Israel,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",Q,Constant prices,_Z,Not applicable,1994,1994,1132.941439
+ARG,Argentina,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,2694.781034
+JPN,Japan,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,88897.8523
+JPN,Japan,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,81461.33409
+AUT,Austria,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2024,2024,6289.459652
+CAN,Canada,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,3838.041208
+ISR,Israel,A,Annual,C,Government Allocations for R&D (GBARD),USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2023,2023,2885.947045

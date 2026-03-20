@@ -1,0 +1,99 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+CHL,Chile,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,10.7478
+COL,Colombia,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,5.8085
+CRI,Costa Rica,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,10.2266
+EST,Estonia,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,17.7299
+ISL,Iceland,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,3.3238
+LVA,Latvia,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,3.2785
+LTU,Lithuania,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,10.0425
+SVK,Slovak Republic,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,19.1714
+SVN,Slovenia,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,21.1311
+TUR,Türkiye,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,68.7068
+BGR,Bulgaria,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,10.1407
+HRV,Croatia,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,5.3827
+ROU,Romania,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,20.3435
+CHL,Chile,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.017155855
+COL,Colombia,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.009271645
+CRI,Costa Rica,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.016323905
+EST,Estonia,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.028300824
+ISL,Iceland,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.005305517
+LVA,Latvia,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.005233208
+LTU,Lithuania,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.016030041
+SVK,Slovak Republic,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.030601775
+SVN,Slovenia,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.033729888
+TUR,Türkiye,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.109671179
+BGR,Bulgaria,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.01618679
+HRV,Croatia,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.008591974
+ROU,Romania,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.032472705
+AUS,Australia,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.700327066
+AUT,Austria,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.631251915
+BEL,Belgium,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.726618408
+CAN,Canada,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,1.186329173
+CZE,Czechia,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.105147171
+DNK,Denmark,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.623016696
+FIN,Finland,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.563697644
+FRA,France,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,3.404893053
+DEU,Germany,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,7.190706008
+GRC,Greece,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.036470438
+HUN,Hungary,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.061708115
+IRL,Ireland,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.264713798
+ISR,Israel,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,1.168165305
+ITA,Italy,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,1.588991987
+JPN,Japan,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,26.16601408
+KOR,Korea,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,6.546793353
+LUX,Luxembourg,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.063263632
+MEX,Mexico,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.037935928
+NLD,Netherlands,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,1.505845997
+NZL,New Zealand,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.138067456
+NOR,Norway,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.254375559
+POL,Poland,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.124361991
+PRT,Portugal,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.052956838
+ESP,Spain,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.574866875
+SWE,Sweden,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,1.261241859
+CHE,Switzerland,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,2.472627219
+GBR,United Kingdom,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,3.143262195
+USA,United States,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,24.33563753
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,18.96846938
+OECD,OECD,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,85.20091112
+ARG,Argentina,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.02305724
+CHN,China (People’s Republic of),A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,11.67494206
+RUS,Russia,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.113695409
+SGP,Singapore,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.383852477
+ZAF,South Africa,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,0.032295365
+TWN,Chinese Taipei,A,Annual,P_TRIAD,Triadic patent families,PT_PATN_FM_T,Percentage of world triadic patent families,_Z,Not applicable,_Z,Not applicable,2021,2021,1.032911027
+AUS,Australia,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,438.7409
+AUT,Austria,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,395.4667
+BEL,Belgium,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,455.2119
+CAN,Canada,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,743.2115
+CZE,Czechia,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,65.8726
+DNK,Denmark,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,390.3075
+FIN,Finland,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,353.1453
+FRA,France,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,2133.0974
+DEU,Germany,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,4504.8335
+GRC,Greece,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,22.848
+HUN,Hungary,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,38.6589
+IRL,Ireland,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,165.8379
+ISR,Israel,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,731.8322
+ITA,Italy,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,995.4717
+JPN,Japan,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,16392.4845
+KOR,Korea,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,4101.4351
+LUX,Luxembourg,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,39.6334
+MEX,Mexico,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,23.7661
+NLD,Netherlands,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,943.3824
+NZL,New Zealand,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,86.4965
+NOR,Norway,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,159.3612
+POL,Poland,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,77.9103
+PRT,Portugal,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,33.1764
+ESP,Spain,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,360.1426
+SWE,Sweden,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,790.1428
+CHE,Switzerland,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,1549.0515
+GBR,United Kingdom,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,1969.1909
+USA,United States,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,15245.7902
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,11883.3667
+OECD,OECD,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,53376.6668
+ARG,Argentina,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,14.4449
+CHN,China (People’s Republic of),A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,7314.1177
+RUS,Russia,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,71.2279
+SGP,Singapore,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,240.4759
+ZAF,South Africa,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,20.2324
+TWN,Chinese Taipei,A,Annual,P_TRIAD,Triadic patent families,PATN,Patents,_Z,Not applicable,_Z,Not applicable,2021,2021,647.0981

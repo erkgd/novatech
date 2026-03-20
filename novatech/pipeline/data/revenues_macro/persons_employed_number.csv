@@ -1,0 +1,1244 @@
+freq_code,freq_label,nace_r2_code,nace_r2_label,indic_sb_code,indic_sb_label,geo_code,geo_label,time_code,time_label,value
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,AL,Albania,2019,2019,4471.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,AL,Albania,2020,2020,3801.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,AT,Austria,2008,2008,18307.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,AT,Austria,2009,2009,17274.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,AT,Austria,2010,2010,18159.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,AT,Austria,2011,2011,16824.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,AT,Austria,2012,2012,16317.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,AT,Austria,2013,2013,16005.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,AT,Austria,2014,2014,15398.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,AT,Austria,2015,2015,15139.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,AT,Austria,2016,2016,14877.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,AT,Austria,2017,2017,14568.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,AT,Austria,2018,2018,14101.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,AT,Austria,2019,2019,14503.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,AT,Austria,2020,2020,14016.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2011,2011,8607.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2012,2012,8612.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2013,2013,8462.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2014,2014,8481.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2015,2015,8390.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2016,2016,8382.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2017,2017,8512.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2018,2018,8445.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2019,2019,8424.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2020,2020,8456.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BE,Belgium,2009,2009,29598.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BE,Belgium,2010,2010,29182.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BE,Belgium,2011,2011,30397.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BE,Belgium,2012,2012,26217.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BE,Belgium,2013,2013,27106.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BE,Belgium,2014,2014,25637.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BE,Belgium,2015,2015,25966.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BE,Belgium,2016,2016,25118.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BE,Belgium,2017,2017,23846.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BE,Belgium,2018,2018,23568.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BE,Belgium,2019,2019,23508.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BE,Belgium,2020,2020,19869.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BG,Bulgaria,2008,2008,20990.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BG,Bulgaria,2009,2009,21277.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BG,Bulgaria,2010,2010,20507.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BG,Bulgaria,2011,2011,21847.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BG,Bulgaria,2012,2012,21713.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BG,Bulgaria,2013,2013,21134.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BG,Bulgaria,2014,2014,20476.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BG,Bulgaria,2015,2015,21234.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BG,Bulgaria,2016,2016,21470.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BG,Bulgaria,2017,2017,21264.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BG,Bulgaria,2018,2018,20666.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BG,Bulgaria,2019,2019,20272.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,BG,Bulgaria,2020,2020,19903.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CH,Switzerland,2009,2009,24269.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CH,Switzerland,2010,2010,22491.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CH,Switzerland,2011,2011,22095.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CH,Switzerland,2012,2012,23111.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CH,Switzerland,2013,2013,22937.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CH,Switzerland,2014,2014,24152.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CH,Switzerland,2015,2015,26779.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CH,Switzerland,2016,2016,28205.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CH,Switzerland,2017,2017,27317.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CH,Switzerland,2018,2018,27816.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CH,Switzerland,2019,2019,27705.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CH,Switzerland,2020,2020,25041.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CY,Cyprus,2005,2005,2871.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CY,Cyprus,2006,2006,2999.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CY,Cyprus,2007,2007,3013.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CY,Cyprus,2008,2008,3608.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CY,Cyprus,2009,2009,3712.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CY,Cyprus,2010,2010,4018.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CY,Cyprus,2011,2011,4058.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CY,Cyprus,2012,2012,4029.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CY,Cyprus,2013,2013,4035.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CY,Cyprus,2014,2014,3892.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CY,Cyprus,2015,2015,3622.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CY,Cyprus,2016,2016,3633.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CY,Cyprus,2017,2017,3624.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CY,Cyprus,2018,2018,3723.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CY,Cyprus,2019,2019,3848.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CY,Cyprus,2020,2020,3909.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CZ,Czechia,2008,2008,22196.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CZ,Czechia,2009,2009,21859.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CZ,Czechia,2010,2010,21264.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CZ,Czechia,2011,2011,19831.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CZ,Czechia,2012,2012,18722.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CZ,Czechia,2013,2013,18191.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CZ,Czechia,2014,2014,18189.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CZ,Czechia,2015,2015,17733.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CZ,Czechia,2016,2016,19125.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CZ,Czechia,2017,2017,20459.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CZ,Czechia,2018,2018,22009.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CZ,Czechia,2019,2019,22374.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,CZ,Czechia,2020,2020,22080.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DE,Germany,2008,2008,185914.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DE,Germany,2009,2009,177422.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DE,Germany,2010,2010,131027.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DE,Germany,2011,2011,118758.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DE,Germany,2012,2012,104879.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DE,Germany,2013,2013,105368.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DE,Germany,2014,2014,114340.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DE,Germany,2015,2015,113437.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DE,Germany,2016,2016,115383.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DE,Germany,2017,2017,103965.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DE,Germany,2018,2018,180382.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DE,Germany,2019,2019,172329.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DE,Germany,2020,2020,161451.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DK,Denmark,2008,2008,18132.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DK,Denmark,2009,2009,16734.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DK,Denmark,2010,2010,16577.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DK,Denmark,2011,2011,22151.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DK,Denmark,2012,2012,20897.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DK,Denmark,2013,2013,20525.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DK,Denmark,2014,2014,19218.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DK,Denmark,2015,2015,19310.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DK,Denmark,2016,2016,14591.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DK,Denmark,2017,2017,14334.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DK,Denmark,2018,2018,14391.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DK,Denmark,2019,2019,15764.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,DK,Denmark,2020,2020,14949.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EE,Estonia,2008,2008,3378.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EE,Estonia,2009,2009,3755.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EE,Estonia,2010,2010,3735.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EE,Estonia,2011,2011,4130.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EE,Estonia,2012,2012,4256.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EE,Estonia,2013,2013,4331.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EE,Estonia,2014,2014,4339.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EE,Estonia,2015,2015,4337.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EE,Estonia,2016,2016,4216.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EE,Estonia,2017,2017,4223.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EE,Estonia,2019,2019,4259.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EL,Greece,2008,2008,29120.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EL,Greece,2009,2009,22727.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EL,Greece,2010,2010,22554.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EL,Greece,2011,2011,22215.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EL,Greece,2012,2012,22617.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EL,Greece,2013,2013,18954.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EL,Greece,2014,2014,22456.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EL,Greece,2015,2015,22983.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EL,Greece,2016,2016,23041.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EL,Greece,2017,2017,22970.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EL,Greece,2018,2018,23146.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EL,Greece,2019,2019,24616.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EL,Greece,2020,2020,24724.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,ES,Spain,2008,2008,68034.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,ES,Spain,2009,2009,67627.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,ES,Spain,2010,2010,67923.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,ES,Spain,2011,2011,69122.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,ES,Spain,2012,2012,65421.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,ES,Spain,2013,2013,61908.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,ES,Spain,2014,2014,62720.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,ES,Spain,2015,2015,65319.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,ES,Spain,2016,2016,67012.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,ES,Spain,2017,2017,67021.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,ES,Spain,2018,2018,70045.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,ES,Spain,2019,2019,69258.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,ES,Spain,2020,2020,70499.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU27_2007,European Union - 27 countries (2007-2013),2010,2010,1090800.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2011,2011,860000.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2012,2012,820000.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2013,2013,801029.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2014,2014,820000.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2015,2015,811538.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2016,2016,820000.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2017,2017,813780.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2018,2018,888538.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2019,2019,900000.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2020,2020,848215.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2011,2011,1070000.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2012,2012,1000000.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2013,2013,1012121.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2014,2014,1030000.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2015,2015,1046223.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2016,2016,1040000.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2017,2017,1036418.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2018,2018,1110789.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FI,Finland,2009,2009,13352.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FI,Finland,2010,2010,12223.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FI,Finland,2011,2011,12091.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FI,Finland,2012,2012,12630.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FI,Finland,2014,2014,12304.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FI,Finland,2015,2015,12306.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FI,Finland,2016,2016,12001.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FI,Finland,2017,2017,11806.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FI,Finland,2018,2018,12283.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FI,Finland,2019,2019,12664.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FI,Finland,2020,2020,12248.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FR,France,2010,2010,169418.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FR,France,2011,2011,168181.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FR,France,2012,2012,165023.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FR,France,2013,2013,152511.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FR,France,2014,2014,169110.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FR,France,2015,2015,157856.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FR,France,2016,2016,161085.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FR,France,2017,2017,161013.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FR,France,2018,2018,154698.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FR,France,2019,2019,154564.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,FR,France,2020,2020,153183.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HR,Croatia,2009,2009,10408.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HR,Croatia,2010,2010,11409.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HR,Croatia,2011,2011,9880.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HR,Croatia,2012,2012,9612.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HR,Croatia,2013,2013,9354.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HR,Croatia,2014,2014,9060.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HR,Croatia,2015,2015,9298.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HR,Croatia,2016,2016,9028.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HR,Croatia,2017,2017,9262.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HR,Croatia,2018,2018,9068.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HR,Croatia,2019,2019,9098.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HR,Croatia,2020,2020,9160.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HU,Hungary,2008,2008,18027.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HU,Hungary,2009,2009,17911.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HU,Hungary,2010,2010,17335.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HU,Hungary,2011,2011,17236.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HU,Hungary,2012,2012,18217.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HU,Hungary,2013,2013,18955.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HU,Hungary,2014,2014,19316.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HU,Hungary,2015,2015,18196.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HU,Hungary,2016,2016,17473.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HU,Hungary,2017,2017,17774.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HU,Hungary,2018,2018,19953.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HU,Hungary,2019,2019,19332.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,HU,Hungary,2020,2020,18381.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IE,Ireland,2008,2008,15207.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IE,Ireland,2009,2009,14299.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IE,Ireland,2010,2010,13437.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IE,Ireland,2011,2011,12618.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IE,Ireland,2012,2012,12435.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IE,Ireland,2013,2013,11970.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IE,Ireland,2014,2014,11002.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IE,Ireland,2015,2015,11169.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IE,Ireland,2016,2016,11748.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IE,Ireland,2017,2017,12406.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IE,Ireland,2019,2019,13752.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IE,Ireland,2020,2020,13596.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IS,Iceland,2015,2015,1407.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IS,Iceland,2016,2016,1382.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IS,Iceland,2017,2017,1365.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IS,Iceland,2018,2018,1595.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IS,Iceland,2019,2019,1525.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IS,Iceland,2020,2020,1389.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IT,Italy,2008,2008,104213.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IT,Italy,2009,2009,102608.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IT,Italy,2010,2010,99172.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IT,Italy,2011,2011,95668.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IT,Italy,2012,2012,93982.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IT,Italy,2013,2013,90454.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IT,Italy,2014,2014,84851.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IT,Italy,2015,2015,84621.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IT,Italy,2016,2016,90252.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IT,Italy,2017,2017,94282.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IT,Italy,2018,2018,90613.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IT,Italy,2019,2019,87166.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,IT,Italy,2020,2020,84682.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LT,Lithuania,2008,2008,6769.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LT,Lithuania,2009,2009,6296.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LT,Lithuania,2010,2010,6528.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LT,Lithuania,2011,2011,6418.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LT,Lithuania,2012,2012,6496.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LT,Lithuania,2013,2013,6296.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LT,Lithuania,2014,2014,6096.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LT,Lithuania,2015,2015,5732.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LT,Lithuania,2016,2016,5724.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LT,Lithuania,2017,2017,5374.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LT,Lithuania,2018,2018,5063.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LT,Lithuania,2019,2019,4697.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LT,Lithuania,2020,2020,4719.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LU,Luxembourg,2005,2005,3632.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LU,Luxembourg,2006,2006,3790.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LU,Luxembourg,2007,2007,3868.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LU,Luxembourg,2008,2008,4135.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LU,Luxembourg,2009,2009,4348.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LU,Luxembourg,2010,2010,4500.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LU,Luxembourg,2011,2011,4675.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LU,Luxembourg,2012,2012,4612.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LU,Luxembourg,2013,2013,4658.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LU,Luxembourg,2014,2014,4819.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LU,Luxembourg,2015,2015,4949.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LU,Luxembourg,2016,2016,4941.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LU,Luxembourg,2017,2017,4947.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LU,Luxembourg,2018,2018,5051.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LU,Luxembourg,2019,2019,4989.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LU,Luxembourg,2020,2020,5003.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LV,Latvia,2008,2008,5359.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LV,Latvia,2009,2009,5250.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LV,Latvia,2010,2010,5377.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LV,Latvia,2011,2011,5575.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LV,Latvia,2012,2012,5098.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LV,Latvia,2013,2013,5133.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LV,Latvia,2014,2014,5091.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LV,Latvia,2015,2015,5215.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LV,Latvia,2016,2016,5198.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LV,Latvia,2017,2017,5231.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LV,Latvia,2018,2018,6048.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LV,Latvia,2019,2019,5823.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,LV,Latvia,2020,2020,5696.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,MK,North Macedonia,2020,2020,3124.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,MT,Malta,2015,2015,1723.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NL,Netherlands,2008,2008,40718.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NL,Netherlands,2009,2009,35377.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NL,Netherlands,2010,2010,32617.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NL,Netherlands,2011,2011,33171.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NL,Netherlands,2012,2012,32552.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NL,Netherlands,2013,2013,31088.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NL,Netherlands,2014,2014,31728.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NL,Netherlands,2015,2015,30761.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NL,Netherlands,2016,2016,31354.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NL,Netherlands,2017,2017,32009.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NL,Netherlands,2018,2018,29933.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NL,Netherlands,2019,2019,28309.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NL,Netherlands,2020,2020,27102.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NO,Norway,2008,2008,13433.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NO,Norway,2009,2009,12964.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NO,Norway,2010,2010,13080.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NO,Norway,2011,2011,13451.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NO,Norway,2012,2012,13540.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NO,Norway,2013,2013,13687.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NO,Norway,2014,2014,13240.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NO,Norway,2015,2015,13038.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NO,Norway,2016,2016,12630.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NO,Norway,2017,2017,12803.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NO,Norway,2018,2018,12707.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NO,Norway,2019,2019,13082.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,NO,Norway,2020,2020,12190.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PL,Poland,2008,2008,64226.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PL,Poland,2009,2009,66731.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PL,Poland,2010,2010,63060.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PL,Poland,2011,2011,58666.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PL,Poland,2012,2012,55515.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PL,Poland,2013,2013,56077.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PL,Poland,2014,2014,55687.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PL,Poland,2015,2015,53954.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PL,Poland,2016,2016,55870.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PL,Poland,2017,2017,56420.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PL,Poland,2018,2018,59864.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PL,Poland,2019,2019,59358.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PL,Poland,2020,2020,59097.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PT,Portugal,2008,2008,13662.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PT,Portugal,2009,2009,14141.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PT,Portugal,2010,2010,14519.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PT,Portugal,2011,2011,14060.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PT,Portugal,2012,2012,14695.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PT,Portugal,2013,2013,14958.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PT,Portugal,2014,2014,15291.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PT,Portugal,2015,2015,16988.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PT,Portugal,2016,2016,16348.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PT,Portugal,2017,2017,15946.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PT,Portugal,2018,2018,15399.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PT,Portugal,2019,2019,14739.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,PT,Portugal,2020,2020,14770.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,RO,Romania,2008,2008,51435.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,RO,Romania,2009,2009,49159.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,RO,Romania,2010,2010,45547.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,RO,Romania,2011,2011,45859.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,RO,Romania,2012,2012,43392.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,RO,Romania,2013,2013,44419.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,RO,Romania,2014,2014,44094.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,RO,Romania,2015,2015,44249.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,RO,Romania,2016,2016,43049.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,RO,Romania,2017,2017,42787.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,RO,Romania,2018,2018,43957.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,RO,Romania,2019,2019,44155.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,RO,Romania,2020,2020,40171.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,RS,Serbia,2016,2016,15934.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,RS,Serbia,2017,2017,15728.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,RS,Serbia,2018,2018,15804.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,RS,Serbia,2019,2019,15336.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,RS,Serbia,2020,2020,15600.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SE,Sweden,2005,2005,36593.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SE,Sweden,2006,2006,35032.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SE,Sweden,2007,2007,31924.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SE,Sweden,2008,2008,30432.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SE,Sweden,2009,2009,29396.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SE,Sweden,2010,2010,28354.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SE,Sweden,2011,2011,27211.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SE,Sweden,2012,2012,27691.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SE,Sweden,2013,2013,27729.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SE,Sweden,2014,2014,28184.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SE,Sweden,2015,2015,30016.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SE,Sweden,2016,2016,30145.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SE,Sweden,2017,2017,30407.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SE,Sweden,2018,2018,29491.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SE,Sweden,2019,2019,28143.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SE,Sweden,2020,2020,26500.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SI,Slovenia,2008,2008,5213.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SI,Slovenia,2009,2009,5180.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SI,Slovenia,2010,2010,4950.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SI,Slovenia,2011,2011,4889.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SI,Slovenia,2012,2012,5060.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SI,Slovenia,2013,2013,5162.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SI,Slovenia,2014,2014,5198.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SI,Slovenia,2015,2015,5141.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SI,Slovenia,2016,2016,4955.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SI,Slovenia,2017,2017,4857.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SI,Slovenia,2018,2018,4752.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SI,Slovenia,2019,2019,4710.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SI,Slovenia,2020,2020,5350.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SK,Slovakia,2008,2008,9418.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SK,Slovakia,2009,2009,9542.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SK,Slovakia,2010,2010,9731.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SK,Slovakia,2011,2011,9693.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SK,Slovakia,2012,2012,9599.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SK,Slovakia,2013,2013,10330.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SK,Slovakia,2014,2014,10688.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SK,Slovakia,2015,2015,10284.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SK,Slovakia,2016,2016,10538.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SK,Slovakia,2017,2017,11185.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SK,Slovakia,2018,2018,11445.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SK,Slovakia,2019,2019,11527.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,SK,Slovakia,2020,2020,11384.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,TR,Türkiye,2009,2009,72634.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,UK,United Kingdom,2008,2008,215016.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,UK,United Kingdom,2009,2009,227423.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,UK,United Kingdom,2010,2010,224752.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,UK,United Kingdom,2011,2011,217884.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,UK,United Kingdom,2012,2012,203185.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,UK,United Kingdom,2013,2013,211092.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,UK,United Kingdom,2014,2014,210829.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,UK,United Kingdom,2015,2015,234685.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,UK,United Kingdom,2016,2016,223426.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,UK,United Kingdom,2017,2017,222638.0
+A,Annual,J61,Telecommunications,V16110,Persons employed - number,UK,United Kingdom,2018,2018,222251.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,AL,Albania,2019,2019,5673.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,AL,Albania,2020,2020,5938.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,AT,Austria,2008,2008,34957.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,AT,Austria,2009,2009,35986.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,AT,Austria,2010,2010,37298.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,AT,Austria,2011,2011,40536.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,AT,Austria,2012,2012,43675.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,AT,Austria,2013,2013,45989.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,AT,Austria,2014,2014,47817.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,AT,Austria,2015,2015,49342.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,AT,Austria,2016,2016,52499.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,AT,Austria,2017,2017,54991.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,AT,Austria,2018,2018,55049.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,AT,Austria,2019,2019,58196.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,AT,Austria,2020,2020,63589.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BA,Bosnia and Herzegovina,2012,2012,2587.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BA,Bosnia and Herzegovina,2013,2013,2645.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BA,Bosnia and Herzegovina,2014,2014,2997.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BA,Bosnia and Herzegovina,2015,2015,3703.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BA,Bosnia and Herzegovina,2016,2016,3873.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BA,Bosnia and Herzegovina,2017,2017,5096.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BA,Bosnia and Herzegovina,2018,2018,5947.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BA,Bosnia and Herzegovina,2019,2019,6863.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BA,Bosnia and Herzegovina,2020,2020,7711.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BE,Belgium,2008,2008,62153.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BE,Belgium,2009,2009,61767.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BE,Belgium,2010,2010,65083.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BE,Belgium,2011,2011,65369.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BE,Belgium,2012,2012,68323.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BE,Belgium,2013,2013,70973.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BE,Belgium,2014,2014,69162.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BE,Belgium,2015,2015,70737.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BE,Belgium,2016,2016,75555.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BE,Belgium,2017,2017,81027.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BE,Belgium,2018,2018,89338.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BE,Belgium,2019,2019,95420.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BE,Belgium,2020,2020,97379.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BG,Bulgaria,2008,2008,21118.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BG,Bulgaria,2009,2009,24887.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BG,Bulgaria,2010,2010,26178.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BG,Bulgaria,2011,2011,28152.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BG,Bulgaria,2012,2012,31337.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BG,Bulgaria,2013,2013,34678.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BG,Bulgaria,2014,2014,37196.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BG,Bulgaria,2015,2015,42398.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BG,Bulgaria,2016,2016,48636.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BG,Bulgaria,2017,2017,54433.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BG,Bulgaria,2018,2018,59415.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BG,Bulgaria,2019,2019,66591.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,BG,Bulgaria,2020,2020,71551.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CH,Switzerland,2009,2009,65265.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CH,Switzerland,2010,2010,57340.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CH,Switzerland,2011,2011,62309.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CH,Switzerland,2012,2012,68525.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CH,Switzerland,2013,2013,72432.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CH,Switzerland,2014,2014,75702.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CH,Switzerland,2015,2015,71178.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CH,Switzerland,2016,2016,74252.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CH,Switzerland,2017,2017,79597.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CH,Switzerland,2018,2018,81652.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CH,Switzerland,2019,2019,85969.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CH,Switzerland,2020,2020,95274.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CY,Cyprus,2005,2005,1482.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CY,Cyprus,2006,2006,1733.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CY,Cyprus,2007,2007,1730.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CY,Cyprus,2008,2008,1799.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CY,Cyprus,2009,2009,1520.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CY,Cyprus,2010,2010,1938.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CY,Cyprus,2011,2011,2041.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CY,Cyprus,2012,2012,2201.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CY,Cyprus,2013,2013,2283.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CY,Cyprus,2014,2014,2476.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CY,Cyprus,2015,2015,2663.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CY,Cyprus,2016,2016,3228.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CY,Cyprus,2017,2017,3922.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CY,Cyprus,2018,2018,5216.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CY,Cyprus,2019,2019,6379.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CY,Cyprus,2020,2020,6681.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CZ,Czechia,2008,2008,51964.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CZ,Czechia,2009,2009,53224.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CZ,Czechia,2010,2010,55983.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CZ,Czechia,2011,2011,59335.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CZ,Czechia,2012,2012,62030.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CZ,Czechia,2013,2013,64145.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CZ,Czechia,2014,2014,66510.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CZ,Czechia,2015,2015,70507.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CZ,Czechia,2016,2016,75495.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CZ,Czechia,2017,2017,82506.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CZ,Czechia,2018,2018,86209.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CZ,Czechia,2019,2019,91752.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,CZ,Czechia,2020,2020,95069.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DE,Germany,2008,2008,449945.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DE,Germany,2009,2009,458843.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DE,Germany,2010,2010,483653.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DE,Germany,2011,2011,526521.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DE,Germany,2012,2012,557561.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DE,Germany,2013,2013,606524.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DE,Germany,2014,2014,665197.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DE,Germany,2015,2015,687992.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DE,Germany,2016,2016,715431.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DE,Germany,2017,2017,772118.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DE,Germany,2018,2018,838435.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DE,Germany,2019,2019,856137.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DE,Germany,2020,2020,861708.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DK,Denmark,2008,2008,46102.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DK,Denmark,2009,2009,45668.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DK,Denmark,2010,2010,46314.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DK,Denmark,2011,2011,57014.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DK,Denmark,2012,2012,57972.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DK,Denmark,2013,2013,57255.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DK,Denmark,2014,2014,57140.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DK,Denmark,2015,2015,58668.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DK,Denmark,2016,2016,53449.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DK,Denmark,2017,2017,55607.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DK,Denmark,2018,2018,58055.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DK,Denmark,2019,2019,59956.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,DK,Denmark,2020,2020,61266.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EE,Estonia,2008,2008,6392.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EE,Estonia,2009,2009,6281.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EE,Estonia,2010,2010,6712.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EE,Estonia,2011,2011,7205.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EE,Estonia,2012,2012,8093.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EE,Estonia,2013,2013,8577.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EE,Estonia,2014,2014,9255.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EE,Estonia,2015,2015,9832.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EE,Estonia,2016,2016,10690.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EE,Estonia,2018,2018,14267.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EE,Estonia,2019,2019,16830.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EE,Estonia,2020,2020,17894.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EL,Greece,2008,2008,15309.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EL,Greece,2009,2009,17944.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EL,Greece,2010,2010,15365.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EL,Greece,2011,2011,15100.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EL,Greece,2012,2012,15508.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EL,Greece,2013,2013,16361.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EL,Greece,2014,2014,24250.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EL,Greece,2015,2015,22167.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EL,Greece,2016,2016,22888.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EL,Greece,2017,2017,23823.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EL,Greece,2018,2018,25270.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EL,Greece,2019,2019,27357.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EL,Greece,2020,2020,29989.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,ES,Spain,2008,2008,206448.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,ES,Spain,2009,2009,203039.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,ES,Spain,2010,2010,205872.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,ES,Spain,2011,2011,210502.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,ES,Spain,2012,2012,218914.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,ES,Spain,2013,2013,213702.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,ES,Spain,2014,2014,221677.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,ES,Spain,2015,2015,237526.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,ES,Spain,2016,2016,257309.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,ES,Spain,2017,2017,274274.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,ES,Spain,2018,2018,293560.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,ES,Spain,2019,2019,310036.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,ES,Spain,2020,2020,331450.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EU27_2007,European Union - 27 countries (2007-2013),2010,2010,2614800.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2011,2011,2232125.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2012,2012,2346893.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2014,2014,2614718.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2015,2015,2759176.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2016,2016,2900000.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2018,2018,3318286.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2019,2019,3491208.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2020,2020,3600000.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2011,2011,2756800.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2012,2012,2845467.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2013,2013,3000000.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2014,2014,3225156.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2015,2015,3380464.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2016,2016,3600000.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2017,2017,3900000.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2018,2018,3983928.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FI,Finland,2008,2008,44441.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FI,Finland,2009,2009,42783.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FI,Finland,2010,2010,43647.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FI,Finland,2011,2011,45190.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FI,Finland,2012,2012,47850.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FI,Finland,2014,2014,50685.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FI,Finland,2015,2015,51334.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FI,Finland,2016,2016,53016.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FI,Finland,2017,2017,58526.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FI,Finland,2018,2018,60354.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FI,Finland,2019,2019,64269.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FI,Finland,2020,2020,67719.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FR,France,2010,2010,319802.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FR,France,2011,2011,337850.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FR,France,2012,2012,353603.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FR,France,2013,2013,363328.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FR,France,2014,2014,396376.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FR,France,2015,2015,388135.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FR,France,2016,2016,399157.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FR,France,2017,2017,444800.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FR,France,2018,2018,414481.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FR,France,2019,2019,429531.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,FR,France,2020,2020,455903.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HR,Croatia,2008,2008,9552.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HR,Croatia,2009,2009,10309.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HR,Croatia,2010,2010,11433.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HR,Croatia,2011,2011,12178.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HR,Croatia,2012,2012,12668.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HR,Croatia,2013,2013,13764.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HR,Croatia,2014,2014,14445.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HR,Croatia,2015,2015,15418.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HR,Croatia,2016,2016,16422.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HR,Croatia,2017,2017,18681.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HR,Croatia,2018,2018,20998.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HR,Croatia,2019,2019,25820.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HR,Croatia,2020,2020,27763.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HU,Hungary,2008,2008,47977.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HU,Hungary,2009,2009,48120.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HU,Hungary,2010,2010,49587.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HU,Hungary,2011,2011,52246.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HU,Hungary,2012,2012,54860.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HU,Hungary,2013,2013,55534.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HU,Hungary,2014,2014,60273.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HU,Hungary,2015,2015,66350.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HU,Hungary,2016,2016,70394.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HU,Hungary,2017,2017,75090.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HU,Hungary,2018,2018,78548.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HU,Hungary,2019,2019,84299.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,HU,Hungary,2020,2020,87948.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IE,Ireland,2008,2008,31378.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IE,Ireland,2009,2009,28284.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IE,Ireland,2011,2011,32051.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IE,Ireland,2012,2012,34676.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IE,Ireland,2013,2013,38105.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IE,Ireland,2014,2014,42529.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IE,Ireland,2015,2015,46883.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IE,Ireland,2016,2016,52478.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IE,Ireland,2017,2017,57524.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IE,Ireland,2018,2018,61839.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IE,Ireland,2019,2019,68413.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IE,Ireland,2020,2020,72530.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IS,Iceland,2015,2015,3573.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IS,Iceland,2016,2016,3929.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IS,Iceland,2017,2017,4117.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IS,Iceland,2018,2018,3910.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IS,Iceland,2019,2019,4537.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IS,Iceland,2020,2020,4692.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IT,Italy,2008,2008,219099.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IT,Italy,2009,2009,232370.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IT,Italy,2010,2010,232300.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IT,Italy,2011,2011,231041.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IT,Italy,2012,2012,236553.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IT,Italy,2013,2013,241139.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IT,Italy,2014,2014,246228.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IT,Italy,2015,2015,256529.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IT,Italy,2016,2016,275910.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IT,Italy,2017,2017,286204.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IT,Italy,2018,2018,291047.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IT,Italy,2019,2019,296866.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,IT,Italy,2020,2020,310127.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LT,Lithuania,2008,2008,6667.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LT,Lithuania,2009,2009,7576.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LT,Lithuania,2010,2010,8234.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LT,Lithuania,2011,2011,9081.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LT,Lithuania,2012,2012,10237.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LT,Lithuania,2013,2013,11624.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LT,Lithuania,2014,2014,13485.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LT,Lithuania,2015,2015,15903.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LT,Lithuania,2016,2016,17236.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LT,Lithuania,2017,2017,18110.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LT,Lithuania,2018,2018,19176.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LT,Lithuania,2019,2019,21705.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LT,Lithuania,2020,2020,23616.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LU,Luxembourg,2011,2011,7933.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LU,Luxembourg,2012,2012,8188.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LU,Luxembourg,2013,2013,8478.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LU,Luxembourg,2014,2014,8740.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LU,Luxembourg,2015,2015,8904.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LU,Luxembourg,2016,2016,9527.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LU,Luxembourg,2017,2017,10616.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LU,Luxembourg,2018,2018,11283.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LU,Luxembourg,2019,2019,11780.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LV,Latvia,2008,2008,6412.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LV,Latvia,2009,2009,6214.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LV,Latvia,2010,2010,6178.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LV,Latvia,2011,2011,7388.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LV,Latvia,2012,2012,9486.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LV,Latvia,2013,2013,9751.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LV,Latvia,2014,2014,11867.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LV,Latvia,2015,2015,13423.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LV,Latvia,2016,2016,14885.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LV,Latvia,2017,2017,15776.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LV,Latvia,2018,2018,17041.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LV,Latvia,2019,2019,17456.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,LV,Latvia,2020,2020,18753.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,MK,North Macedonia,2016,2016,4990.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,MK,North Macedonia,2017,2017,5984.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,MK,North Macedonia,2018,2018,6974.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,MK,North Macedonia,2019,2019,8061.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,MK,North Macedonia,2020,2020,8885.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,MT,Malta,2008,2008,1632.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,MT,Malta,2009,2009,1876.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,MT,Malta,2010,2010,2041.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,MT,Malta,2011,2011,2419.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,MT,Malta,2012,2012,2486.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,MT,Malta,2013,2013,2640.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,MT,Malta,2014,2014,3270.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,MT,Malta,2015,2015,3734.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,MT,Malta,2017,2017,4912.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,MT,Malta,2018,2018,5613.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,MT,Malta,2019,2019,6334.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,MT,Malta,2020,2020,6519.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NL,Netherlands,2008,2008,153998.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NL,Netherlands,2009,2009,151510.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NL,Netherlands,2010,2010,150611.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NL,Netherlands,2011,2011,154275.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NL,Netherlands,2012,2012,158935.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NL,Netherlands,2013,2013,159518.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NL,Netherlands,2014,2014,168281.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NL,Netherlands,2015,2015,179190.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NL,Netherlands,2016,2016,188157.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NL,Netherlands,2017,2017,199201.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NL,Netherlands,2018,2018,212736.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NL,Netherlands,2019,2019,222977.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NL,Netherlands,2020,2020,231550.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NO,Norway,2008,2008,32268.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NO,Norway,2009,2009,32827.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NO,Norway,2010,2010,33823.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NO,Norway,2011,2011,36051.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NO,Norway,2012,2012,37655.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NO,Norway,2013,2013,38664.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NO,Norway,2014,2014,41134.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NO,Norway,2015,2015,43009.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NO,Norway,2016,2016,43546.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NO,Norway,2017,2017,44538.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NO,Norway,2018,2018,48343.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NO,Norway,2019,2019,51902.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,NO,Norway,2020,2020,54372.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PL,Poland,2008,2008,81452.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PL,Poland,2009,2009,83731.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PL,Poland,2010,2010,93726.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PL,Poland,2011,2011,101398.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PL,Poland,2012,2012,115154.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PL,Poland,2013,2013,127922.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PL,Poland,2014,2014,142319.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PL,Poland,2015,2015,162912.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PL,Poland,2016,2016,189733.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PL,Poland,2017,2017,210780.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PL,Poland,2018,2018,224692.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PL,Poland,2019,2019,249223.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PL,Poland,2020,2020,261312.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PT,Portugal,2008,2008,36966.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PT,Portugal,2009,2009,38322.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PT,Portugal,2010,2010,39430.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PT,Portugal,2011,2011,41067.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PT,Portugal,2012,2012,43120.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PT,Portugal,2013,2013,44640.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PT,Portugal,2014,2014,46004.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PT,Portugal,2015,2015,48232.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PT,Portugal,2016,2016,51636.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PT,Portugal,2017,2017,57234.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PT,Portugal,2018,2018,64553.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PT,Portugal,2019,2019,74355.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,PT,Portugal,2020,2020,81488.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,RO,Romania,2008,2008,41322.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,RO,Romania,2009,2009,39115.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,RO,Romania,2010,2010,41118.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,RO,Romania,2011,2011,45136.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,RO,Romania,2012,2012,50857.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,RO,Romania,2013,2013,56131.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,RO,Romania,2014,2014,62027.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,RO,Romania,2015,2015,74397.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,RO,Romania,2016,2016,83106.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,RO,Romania,2017,2017,93819.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,RO,Romania,2018,2018,103766.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,RO,Romania,2019,2019,110675.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,RO,Romania,2020,2020,121133.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,RS,Serbia,2016,2016,17546.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,RS,Serbia,2017,2017,19854.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,RS,Serbia,2018,2018,22112.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,RS,Serbia,2019,2019,24730.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,RS,Serbia,2020,2020,35615.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SE,Sweden,2005,2005,84675.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SE,Sweden,2006,2006,87834.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SE,Sweden,2007,2007,94730.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SE,Sweden,2008,2008,98625.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SE,Sweden,2009,2009,95319.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SE,Sweden,2010,2010,99403.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SE,Sweden,2011,2011,106464.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SE,Sweden,2012,2012,106443.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SE,Sweden,2013,2013,114290.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SE,Sweden,2014,2014,109596.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SE,Sweden,2015,2015,133202.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SE,Sweden,2016,2016,136956.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SE,Sweden,2017,2017,144051.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SE,Sweden,2018,2018,151492.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SE,Sweden,2019,2019,159743.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SE,Sweden,2020,2020,157541.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SI,Slovenia,2008,2008,9420.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SI,Slovenia,2009,2009,10210.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SI,Slovenia,2010,2010,10549.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SI,Slovenia,2011,2011,10714.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SI,Slovenia,2012,2012,10962.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SI,Slovenia,2013,2013,11637.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SI,Slovenia,2014,2014,12095.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SI,Slovenia,2015,2015,13005.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SI,Slovenia,2016,2016,13803.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SI,Slovenia,2017,2017,14725.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SI,Slovenia,2018,2018,15839.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SI,Slovenia,2019,2019,16919.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SI,Slovenia,2020,2020,17938.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SK,Slovakia,2008,2008,17311.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SK,Slovakia,2009,2009,11089.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SK,Slovakia,2010,2010,17927.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SK,Slovakia,2011,2011,23872.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SK,Slovakia,2012,2012,25154.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SK,Slovakia,2013,2013,23508.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SK,Slovakia,2014,2014,25861.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SK,Slovakia,2015,2015,29793.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SK,Slovakia,2016,2016,33337.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SK,Slovakia,2017,2017,35858.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SK,Slovakia,2018,2018,40019.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SK,Slovakia,2019,2019,42499.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,SK,Slovakia,2020,2020,45463.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,TR,Türkiye,2009,2009,39404.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,UK,United Kingdom,2008,2008,540549.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,UK,United Kingdom,2009,2009,486104.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,UK,United Kingdom,2010,2010,522617.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,UK,United Kingdom,2011,2011,524675.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,UK,United Kingdom,2012,2012,498574.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,UK,United Kingdom,2013,2013,553383.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,UK,United Kingdom,2014,2014,610438.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,UK,United Kingdom,2015,2015,621288.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,UK,United Kingdom,2016,2016,683339.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,UK,United Kingdom,2017,2017,710889.0
+A,Annual,J62,"Computer programming, consultancy and related activities",V16110,Persons employed - number,UK,United Kingdom,2018,2018,665642.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,AL,Albania,2019,2019,1328.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,AL,Albania,2020,2020,2051.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,AT,Austria,2008,2008,15247.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,AT,Austria,2009,2009,14970.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,AT,Austria,2010,2010,15985.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,AT,Austria,2011,2011,17157.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,AT,Austria,2012,2012,17695.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,AT,Austria,2013,2013,17679.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,AT,Austria,2014,2014,19456.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,AT,Austria,2015,2015,18698.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,AT,Austria,2016,2016,19210.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,AT,Austria,2017,2017,21418.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,AT,Austria,2018,2018,23909.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,AT,Austria,2019,2019,23700.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,AT,Austria,2020,2020,21665.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2011,2011,481.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2012,2012,585.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2013,2013,622.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2014,2014,715.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2015,2015,827.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2016,2016,921.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2017,2017,1172.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2018,2018,1391.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2019,2019,1481.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BA,Bosnia and Herzegovina,2020,2020,2024.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BE,Belgium,2009,2009,3459.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BE,Belgium,2010,2010,3653.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BE,Belgium,2011,2011,4888.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BE,Belgium,2012,2012,6667.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BE,Belgium,2013,2013,6838.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BE,Belgium,2014,2014,6775.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BE,Belgium,2015,2015,6486.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BE,Belgium,2016,2016,6835.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BE,Belgium,2017,2017,7173.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BE,Belgium,2018,2018,8155.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BE,Belgium,2019,2019,8990.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BE,Belgium,2020,2020,9695.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BG,Bulgaria,2008,2008,4624.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BG,Bulgaria,2009,2009,5527.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BG,Bulgaria,2010,2010,5774.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BG,Bulgaria,2011,2011,6039.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BG,Bulgaria,2012,2012,6389.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BG,Bulgaria,2013,2013,7259.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BG,Bulgaria,2014,2014,8255.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BG,Bulgaria,2015,2015,9654.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BG,Bulgaria,2016,2016,10991.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BG,Bulgaria,2017,2017,11782.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BG,Bulgaria,2018,2018,12752.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BG,Bulgaria,2019,2019,13702.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,BG,Bulgaria,2020,2020,13924.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CH,Switzerland,2009,2009,4850.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CH,Switzerland,2010,2010,6151.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CH,Switzerland,2011,2011,6585.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CH,Switzerland,2012,2012,7050.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CH,Switzerland,2013,2013,7237.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CH,Switzerland,2014,2014,8420.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CH,Switzerland,2015,2015,8441.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CH,Switzerland,2016,2016,9328.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CH,Switzerland,2017,2017,10029.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CH,Switzerland,2018,2018,10504.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CH,Switzerland,2019,2019,11802.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CH,Switzerland,2020,2020,12930.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CY,Cyprus,2005,2005,185.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CY,Cyprus,2006,2006,217.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CY,Cyprus,2007,2007,216.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CY,Cyprus,2008,2008,218.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CY,Cyprus,2009,2009,290.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CY,Cyprus,2010,2010,289.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CY,Cyprus,2011,2011,382.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CY,Cyprus,2012,2012,470.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CY,Cyprus,2013,2013,479.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CY,Cyprus,2014,2014,571.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CY,Cyprus,2015,2015,525.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CY,Cyprus,2016,2016,552.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CY,Cyprus,2017,2017,507.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CY,Cyprus,2018,2018,535.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CY,Cyprus,2019,2019,616.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CY,Cyprus,2020,2020,685.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CZ,Czechia,2008,2008,12102.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CZ,Czechia,2009,2009,12219.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CZ,Czechia,2010,2010,12087.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CZ,Czechia,2011,2011,11866.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CZ,Czechia,2012,2012,11816.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CZ,Czechia,2013,2013,11923.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CZ,Czechia,2014,2014,12457.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CZ,Czechia,2015,2015,12808.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CZ,Czechia,2016,2016,13967.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CZ,Czechia,2017,2017,14631.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CZ,Czechia,2018,2018,15513.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CZ,Czechia,2019,2019,16787.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,CZ,Czechia,2020,2020,16811.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DE,Germany,2008,2008,97076.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DE,Germany,2009,2009,72744.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DE,Germany,2010,2010,72534.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DE,Germany,2011,2011,86474.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DE,Germany,2012,2012,83778.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DE,Germany,2013,2013,90497.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DE,Germany,2014,2014,92618.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DE,Germany,2015,2015,97172.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DE,Germany,2016,2016,108366.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DE,Germany,2017,2017,111405.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DE,Germany,2018,2018,120396.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DE,Germany,2019,2019,110601.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DE,Germany,2020,2020,96521.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DK,Denmark,2008,2008,3805.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DK,Denmark,2009,2009,3846.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DK,Denmark,2010,2010,4035.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DK,Denmark,2011,2011,5819.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DK,Denmark,2012,2012,5755.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DK,Denmark,2013,2013,6652.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DK,Denmark,2014,2014,7064.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DK,Denmark,2015,2015,7732.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DK,Denmark,2016,2016,7899.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DK,Denmark,2017,2017,8145.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DK,Denmark,2018,2018,8981.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DK,Denmark,2019,2019,9396.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,DK,Denmark,2020,2020,9235.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EE,Estonia,2008,2008,1089.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EE,Estonia,2010,2010,1439.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EE,Estonia,2011,2011,1737.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EE,Estonia,2012,2012,2017.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EE,Estonia,2013,2013,1986.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EE,Estonia,2014,2014,2182.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EE,Estonia,2015,2015,2235.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EE,Estonia,2016,2016,2433.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EE,Estonia,2017,2017,2898.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EE,Estonia,2018,2018,3082.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EE,Estonia,2019,2019,3337.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EE,Estonia,2020,2020,3437.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EL,Greece,2008,2008,2876.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EL,Greece,2009,2009,2917.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EL,Greece,2010,2010,3226.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EL,Greece,2011,2011,3310.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EL,Greece,2012,2012,3165.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EL,Greece,2013,2013,3451.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EL,Greece,2014,2014,8322.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EL,Greece,2015,2015,7210.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EL,Greece,2016,2016,7754.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EL,Greece,2017,2017,6902.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EL,Greece,2018,2018,6985.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EL,Greece,2019,2019,7480.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EL,Greece,2020,2020,8208.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,ES,Spain,2008,2008,22460.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,ES,Spain,2009,2009,21471.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,ES,Spain,2010,2010,21464.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,ES,Spain,2011,2011,21373.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,ES,Spain,2012,2012,21667.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,ES,Spain,2013,2013,20382.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,ES,Spain,2014,2014,20739.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,ES,Spain,2015,2015,24150.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,ES,Spain,2016,2016,24228.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,ES,Spain,2017,2017,27106.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,ES,Spain,2018,2018,26608.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,ES,Spain,2019,2019,29686.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,ES,Spain,2020,2020,32661.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EU27_2007,European Union - 27 countries (2007-2013),2010,2010,481200.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2011,2011,442136.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2013,2013,463915.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2016,2016,500000.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EU27_2020,European Union - 27 countries (from 2020),2020,2020,600000.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2011,2011,494738.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2012,2012,510000.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2013,2013,529614.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2014,2014,549646.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2015,2015,580338.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2016,2016,600000.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2017,2017,600000.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,EU28,European Union - 28 countries (2013-2020),2018,2018,630968.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FI,Finland,2009,2009,4376.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FI,Finland,2010,2010,3802.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FI,Finland,2014,2014,4623.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FI,Finland,2015,2015,5216.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FI,Finland,2016,2016,6750.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FI,Finland,2017,2017,6341.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FI,Finland,2018,2018,6161.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FI,Finland,2019,2019,5841.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FI,Finland,2020,2020,5170.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FR,France,2010,2010,61945.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FR,France,2011,2011,56190.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FR,France,2012,2012,57920.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FR,France,2013,2013,56382.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FR,France,2014,2014,49609.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FR,France,2015,2015,58857.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FR,France,2016,2016,51132.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FR,France,2017,2017,39715.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FR,France,2018,2018,41657.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FR,France,2019,2019,49750.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,FR,France,2020,2020,62920.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HR,Croatia,2008,2008,1719.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HR,Croatia,2011,2011,2027.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HR,Croatia,2012,2012,2002.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HR,Croatia,2013,2013,2287.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HR,Croatia,2014,2014,2542.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HR,Croatia,2015,2015,2607.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HR,Croatia,2016,2016,2670.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HR,Croatia,2017,2017,2758.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HR,Croatia,2018,2018,2922.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HR,Croatia,2019,2019,3576.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HR,Croatia,2020,2020,3821.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HU,Hungary,2008,2008,10858.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HU,Hungary,2009,2009,11266.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HU,Hungary,2010,2010,12411.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HU,Hungary,2011,2011,11620.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HU,Hungary,2012,2012,12448.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HU,Hungary,2013,2013,12199.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HU,Hungary,2014,2014,14667.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HU,Hungary,2015,2015,13003.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HU,Hungary,2016,2016,14155.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HU,Hungary,2017,2017,13734.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HU,Hungary,2018,2018,14199.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HU,Hungary,2019,2019,16700.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,HU,Hungary,2020,2020,18022.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IE,Ireland,2008,2008,3979.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IE,Ireland,2012,2012,4953.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IE,Ireland,2013,2013,5589.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IE,Ireland,2014,2014,6324.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IS,Iceland,2015,2015,626.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IS,Iceland,2016,2016,666.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IS,Iceland,2017,2017,684.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IS,Iceland,2018,2018,785.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IS,Iceland,2019,2019,786.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IS,Iceland,2020,2020,762.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IT,Italy,2008,2008,142875.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IT,Italy,2009,2009,142213.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IT,Italy,2010,2010,134023.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IT,Italy,2011,2011,120076.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IT,Italy,2012,2012,119085.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IT,Italy,2013,2013,119841.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IT,Italy,2014,2014,115060.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IT,Italy,2015,2015,117177.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IT,Italy,2016,2016,117961.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IT,Italy,2017,2017,117406.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IT,Italy,2018,2018,119939.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IT,Italy,2019,2019,121582.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,IT,Italy,2020,2020,124748.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LT,Lithuania,2008,2008,1134.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LT,Lithuania,2009,2009,1270.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LT,Lithuania,2010,2010,1480.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LT,Lithuania,2011,2011,1948.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LT,Lithuania,2012,2012,2349.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LT,Lithuania,2013,2013,2765.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LT,Lithuania,2014,2014,3296.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LT,Lithuania,2015,2015,3621.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LT,Lithuania,2016,2016,4394.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LT,Lithuania,2017,2017,4898.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LT,Lithuania,2018,2018,5619.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LT,Lithuania,2019,2019,6010.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LT,Lithuania,2020,2020,6741.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LU,Luxembourg,2011,2011,606.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LU,Luxembourg,2012,2012,696.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LV,Latvia,2008,2008,1781.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LV,Latvia,2009,2009,1917.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LV,Latvia,2010,2010,2170.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LV,Latvia,2011,2011,2341.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LV,Latvia,2012,2012,3205.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LV,Latvia,2013,2013,4722.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LV,Latvia,2014,2014,5522.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LV,Latvia,2015,2015,6188.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LV,Latvia,2016,2016,7476.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LV,Latvia,2017,2017,8617.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LV,Latvia,2018,2018,9929.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LV,Latvia,2019,2019,9539.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,LV,Latvia,2020,2020,9766.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,MK,North Macedonia,2016,2016,945.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,MK,North Macedonia,2017,2017,1169.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,MK,North Macedonia,2018,2018,1342.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,MK,North Macedonia,2019,2019,1618.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,MK,North Macedonia,2020,2020,1770.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,MT,Malta,2012,2012,248.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,MT,Malta,2013,2013,237.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,MT,Malta,2015,2015,435.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,MT,Malta,2017,2017,642.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,MT,Malta,2018,2018,648.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,MT,Malta,2019,2019,829.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,MT,Malta,2020,2020,1028.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NL,Netherlands,2008,2008,15317.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NL,Netherlands,2009,2009,17095.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NL,Netherlands,2010,2010,14807.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NL,Netherlands,2011,2011,15209.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NL,Netherlands,2012,2012,15079.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NL,Netherlands,2013,2013,16731.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NL,Netherlands,2014,2014,17958.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NL,Netherlands,2015,2015,16324.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NL,Netherlands,2016,2016,17984.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NL,Netherlands,2017,2017,19157.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NL,Netherlands,2018,2018,20174.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NL,Netherlands,2019,2019,21270.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NL,Netherlands,2020,2020,22860.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NO,Norway,2008,2008,3957.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NO,Norway,2009,2009,4398.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NO,Norway,2010,2010,4455.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NO,Norway,2011,2011,5529.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NO,Norway,2012,2012,5490.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NO,Norway,2013,2013,5612.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NO,Norway,2014,2014,5466.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NO,Norway,2015,2015,5530.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NO,Norway,2016,2016,5451.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NO,Norway,2017,2017,5496.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NO,Norway,2018,2018,5022.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NO,Norway,2019,2019,5965.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,NO,Norway,2020,2020,6035.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PL,Poland,2008,2008,17864.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PL,Poland,2009,2009,23640.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PL,Poland,2010,2010,25134.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PL,Poland,2011,2011,32356.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PL,Poland,2012,2012,35321.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PL,Poland,2013,2013,35283.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PL,Poland,2014,2014,39420.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PL,Poland,2015,2015,41679.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PL,Poland,2016,2016,41307.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PL,Poland,2017,2017,44358.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PL,Poland,2018,2018,43275.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PL,Poland,2019,2019,44167.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PL,Poland,2020,2020,45807.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PT,Portugal,2008,2008,3592.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PT,Portugal,2009,2009,3913.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PT,Portugal,2010,2010,4176.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PT,Portugal,2011,2011,5462.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PT,Portugal,2012,2012,4365.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PT,Portugal,2013,2013,4646.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PT,Portugal,2014,2014,5113.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PT,Portugal,2015,2015,5934.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PT,Portugal,2016,2016,6406.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PT,Portugal,2017,2017,7922.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PT,Portugal,2018,2018,9412.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PT,Portugal,2019,2019,10782.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,PT,Portugal,2020,2020,11220.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,RO,Romania,2008,2008,7629.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,RO,Romania,2009,2009,7796.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,RO,Romania,2010,2010,7736.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,RO,Romania,2011,2011,8565.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,RO,Romania,2012,2012,9735.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,RO,Romania,2013,2013,10881.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,RO,Romania,2014,2014,12934.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,RO,Romania,2015,2015,14459.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,RO,Romania,2016,2016,16095.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,RO,Romania,2017,2017,17143.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,RO,Romania,2018,2018,17746.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,RO,Romania,2019,2019,17640.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,RO,Romania,2020,2020,18733.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,RS,Serbia,2016,2016,1719.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,RS,Serbia,2017,2017,1947.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,RS,Serbia,2018,2018,2336.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,RS,Serbia,2019,2019,2849.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,RS,Serbia,2020,2020,3847.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SE,Sweden,2005,2005,7141.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SE,Sweden,2006,2006,7408.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SE,Sweden,2007,2007,7989.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SE,Sweden,2008,2008,8064.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SE,Sweden,2009,2009,7363.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SE,Sweden,2010,2010,7814.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SE,Sweden,2011,2011,8129.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SE,Sweden,2012,2012,8491.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SE,Sweden,2013,2013,9010.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SE,Sweden,2014,2014,9926.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SE,Sweden,2015,2015,10526.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SE,Sweden,2016,2016,11515.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SE,Sweden,2017,2017,12522.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SE,Sweden,2018,2018,10824.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SE,Sweden,2019,2019,11729.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SE,Sweden,2020,2020,11448.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SI,Slovenia,2008,2008,1471.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SI,Slovenia,2009,2009,1455.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SI,Slovenia,2010,2010,1542.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SI,Slovenia,2011,2011,1555.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SI,Slovenia,2012,2012,1634.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SI,Slovenia,2013,2013,1822.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SI,Slovenia,2014,2014,1757.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SI,Slovenia,2015,2015,1837.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SI,Slovenia,2016,2016,1925.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SI,Slovenia,2017,2017,2014.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SI,Slovenia,2018,2018,2086.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SI,Slovenia,2019,2019,2252.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SI,Slovenia,2020,2020,2348.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SK,Slovakia,2008,2008,5047.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SK,Slovakia,2009,2009,3143.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SK,Slovakia,2010,2010,7278.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SK,Slovakia,2011,2011,8237.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SK,Slovakia,2012,2012,7751.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SK,Slovakia,2013,2013,9246.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SK,Slovakia,2014,2014,9812.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SK,Slovakia,2015,2015,10176.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SK,Slovakia,2016,2016,10184.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SK,Slovakia,2017,2017,11343.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SK,Slovakia,2018,2018,11028.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SK,Slovakia,2019,2019,11148.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,SK,Slovakia,2020,2020,11365.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,TR,Türkiye,2009,2009,9305.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,UK,United Kingdom,2008,2008,62096.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,UK,United Kingdom,2009,2009,63689.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,UK,United Kingdom,2011,2011,52602.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,UK,United Kingdom,2012,2012,62858.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,UK,United Kingdom,2013,2013,65699.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,UK,United Kingdom,2016,2016,61689.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,UK,United Kingdom,2017,2017,76322.0
+A,Annual,J63,Information service activities,V16110,Persons employed - number,UK,United Kingdom,2018,2018,78658.0

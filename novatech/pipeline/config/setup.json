@@ -1,0 +1,71 @@
+{
+  "project": {
+    "name": "novatech_case_study_pipeline_programmatic",
+    "description": "Benchmark de KPIs internos de NovaTech usando únicamente datos públicos accesibles programáticamente",
+    "sector_focus": ["J62", "J61", "J63"],
+    "time_range": {"start_year": 1981, "end_year": 2025}
+  },
+  "benchmarks": {
+    "retention_macro": {
+      "description": "Supervivencia de empresas por sector y año (macro) vía Eurostat SBS",
+      "data_sources": [
+        {
+          "provider": "Eurostat Structural Business Statistics (SBS)",
+          "metrics": [
+            "active_companies",
+            "business_survival_rate",
+            "birth_rate",
+            "death_rate"
+          ],
+          "api_endpoint": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_na_sca_r2?format=JSON&lang=EN",
+          "notes": "Filtrar localmente por país, sector (NACE) y año en el pipeline"
+        }
+      ]
+    },
+    "revenues_macro": {
+      "description": "Ingresos y valor añadido por sector y año vía Eurostat SBS",
+      "data_sources": [
+        {
+          "provider": "Eurostat SBS",
+          "metrics": [
+            {
+              "name": "turnover",
+              "description": "Revenue: total de ingresos por ventas de bienes y servicios de la empresa/sector, antes de impuestos indirectos (IVA)."
+            },
+            {
+              "name": "value_added",
+              "description": "Valor añadido bruto del sector, útil para analizar productividad."
+            },
+            {
+              "name": "employees_total",
+              "description": "Número total de empleados, relevante para productividad por empleado."
+            }
+          ],
+          "api_endpoint": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_na_sca_r2?format=JSON&lang=EN",
+          "notes": "Filtrar localmente por país, sector (NACE) y año en el pipeline"
+        }
+      ]
+    },
+    "rnd_investment": {
+      "description": "Inversión en I+D y personal por sector/país vía OCDE",
+      "data_sources": [
+        {
+          "provider": "OECD SDMX API",
+          "metrics": [
+            "GERD_total",
+            "GERD_by_sector",
+            "R&D_personnel_by_sector",
+            "productivity_index"
+          ],
+          "api_endpoint_template": "https://stats.oecd.org/SDMX-JSON/data/{DATAFLOW}/{FILTERS}?startTime={startYear}&endTime={endYear}",
+          "notes": "Reemplazar {DATAFLOW} y {FILTERS} por dataset y filtros de país/sector según documentación SDMX OCDE"
+        }
+      ]
+    }
+  },
+  "output": {
+    "format": ["json", "csv", "parquet"],
+    "include_comparison_tables": true,
+    "include_dashboard": true
+  }
+}

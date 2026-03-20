@@ -1,0 +1,86 @@
+{
+  "retention_macro__enterprises_number": {
+    "name": "Número de empresas",
+    "description": "Total de empresas activas en el sector. Se usa como proxy de supervivencia y dinámica empresarial. No es un cálculo directo de retención, pero permite inferir estabilidad del sector comparando evolución temporal."
+  },
+
+  "revenues_macro__persons_employed_number": {
+    "name": "Número de empleados",
+    "description": "Total de personas empleadas en el sector. Se utiliza para medir tamaño y capacidad productiva. Puede combinarse con ingresos o valor añadido para calcular productividad (ej: ingresos/empleado)."
+  },
+
+  "revenues_macro__turnover_or_gross_premiums_written_million_euro": {
+    "name": "Ingresos (facturación)",
+    "description": "Total de ingresos generados por ventas de bienes y servicios. No incluye IVA. Es el principal indicador de tamaño de mercado. Se usa para analizar crecimiento y calcular ratios como ingresos por empleado."
+  },
+
+  "revenues_macro__value_added_at_factor_cost_million_euro": {
+    "name": "Valor añadido",
+    "description": "Valor económico generado por el sector. Se calcula como ingresos menos costes intermedios. Es clave para medir productividad real y contribución al PIB."
+  },
+
+  "rnd_investment__business_enterprise_expenditure_on_r_d_berd__usd_ppp": {
+    "name": "Gasto empresarial en I+D",
+    "description": "Total de inversión en I+D realizada por empresas. Expresado en USD ajustados por paridad de poder adquisitivo. Es el principal indicador de esfuerzo innovador empresarial."
+  },
+
+  "rnd_investment__business_enterprise_expenditure_on_r_d_berd__pt_b1gq": {
+    "name": "Gasto en I+D (% del PIB)",
+    "description": "Porcentaje del PIB dedicado a I+D empresarial. Se calcula como (gasto I+D / PIB) × 100. Permite comparar intensidad innovadora entre países."
+  },
+
+  "rnd_investment__gross_domestic_expenditure_on_r_d_gerd__usd_ppp": {
+    "name": "Gasto total en I+D (GERD)",
+    "description": "Gasto total en I+D de un país (empresas + gobierno + universidades). Es el indicador estándar de inversión en innovación a nivel nacional."
+  },
+
+  "rnd_investment__gerd_financed_by_the_business_enterprise_sector__usd_ppp": {
+    "name": "I+D financiada por empresas",
+    "description": "Parte del gasto en I+D financiada por el sector privado. Indica dependencia de inversión privada para innovación."
+  },
+
+  "rnd_investment__gerd_financed_by_government__usd_ppp": {
+    "name": "I+D financiada por el gobierno",
+    "description": "Parte del gasto en I+D financiada por el sector público. Refleja apoyo institucional a la innovación."
+  },
+
+  "rnd_investment__business_enterprise_r_d_personnel__fte": {
+    "name": "Personal de I+D en empresas",
+    "description": "Número de trabajadores dedicados a I+D en equivalente a tiempo completo (FTE). Se usa para medir capacidad innovadora real."
+  },
+
+  "rnd_investment__researchers__fte": {
+    "name": "Investigadores (FTE)",
+    "description": "Número de investigadores en equivalente a tiempo completo. Se usa como indicador de talento científico-tecnológico."
+  },
+
+  "rnd_investment__woman_researchers__ps": {
+    "name": "Mujeres investigadoras",
+    "description": "Número total de investigadoras. Permite analizar diversidad en I+D. Puede expresarse también como porcentaje del total."
+  },
+
+  "rnd_investment__patent_applications_filed_under_the_pct": {
+    "name": "Solicitudes de patentes (PCT)",
+    "description": "Número de solicitudes de patentes internacionales bajo el tratado PCT. Se usa como proxy de output innovador."
+  },
+
+  "rnd_investment__patents_in_the_ict_sector_applications_filed_under_the_pct": {
+    "name": "Patentes en sector TIC",
+    "description": "Número de patentes en tecnologías de la información y comunicación. Indicador directo de innovación en el sector IT."
+  },
+
+  "rnd_investment__total_employment": {
+    "name": "Empleo total",
+    "description": "Número total de personas empleadas en la economía. Se usa como base para ratios de intensidad de I+D (ej: investigadores por empleado)."
+  },
+
+  "rnd_investment__gross_domestic_product__usd_ppp": {
+    "name": "PIB",
+    "description": "Producto Interior Bruto ajustado por paridad de poder adquisitivo. Se usa como referencia para ratios macroeconómicos."
+  },
+
+  "rnd_investment__purchasing_power_parity": {
+    "name": "Paridad de poder adquisitivo (PPA)",
+    "description": "Factor de ajuste que permite comparar valores monetarios entre países eliminando diferencias de precios."
+  }
+}

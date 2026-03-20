@@ -1,0 +1,630 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,2.533571414
+AUT,Austria,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,3.732652795
+BEL,Belgium,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,24.90636828
+CHL,Chile,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,4.86199675
+CZE,Czechia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,3.996313087
+DNK,Denmark,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,22.07149888
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,0.200405607
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,1.312361357
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,0.4118776
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,0.635604113
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,0.899632136
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,0.630692004
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,0.299403778
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,0.517964072
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,0.387496771
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,0.273291925
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,0.636104195
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,0.869355496
+FIN,Finland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,3.50769865
+FIN,Finland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,3.560813292
+FRA,France,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,5.282979894
+DEU,Germany,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,8.88457448
+GRC,Greece,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,5.542620014
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,18.0086495
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,0.259409642
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,0.134176683
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,0.422666466
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,0.570449654
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,0.423531405
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,0.5464033
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,0.096999589
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,0.117416037
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,0.035148906
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,0.022191525
+IRL,Ireland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,10.68613109
+ITA,Italy,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,4.922857747
+ITA,Italy,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,4.140017948
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,7.51473411
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,7.640750919
+KOR,Korea,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,1.839372331
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,13.65472276
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,8.771990393
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,14.92082826
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,14.21319797
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,4.671280277
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,7.161803714
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,10.18518519
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,11.04
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,9.805615551
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,9.278752437
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,6.45499224
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,6.780044618
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,8.565789722
+LTU,Lithuania,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,0.49217878
+LTU,Lithuania,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,0.057844081
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,1.802775196
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,3.445164188
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,2.992080359
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,3.437702012
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,3.150496059
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,3.162721469
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,2.953178603
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,3.098591671
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,3.932719109
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,6.488142104
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,6.730294196
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,8.639033989
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,4.922207191
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,5.867030576
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,7.136627863
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,6.842714543
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,15.30366653
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,17.12984123
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,5.756005267
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,7.639395841
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,7.11739074
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,7.285580189
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,6.169840185
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,6.169840185
+NLD,Netherlands,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,3.097107216
+NLD,Netherlands,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,2.806014401
+NLD,Netherlands,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,2.827115081
+NLD,Netherlands,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,2.527977618
+NLD,Netherlands,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,2.662416799
+NLD,Netherlands,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,2.327695945
+NLD,Netherlands,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,2.228600371
+NLD,Netherlands,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,2.541822316
+NLD,Netherlands,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,2.475475169
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,2.572543661
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,7.491102198
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,6.581283969
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,6.136150467
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,7.819775979
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,6.159322165
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,5.599423112
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,4.750681508
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,4.847316096
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,3.439725331
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,3.535534579
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,4.530755879
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,2.645448759
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,3.450900022
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,3.129785529
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,2.445902039
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,1.732241331
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,2.160527264
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,2.36585531
+PRT,Portugal,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,6.945781824
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,6.387236597
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,7.356791918
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,3.877161038
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,0.733418276
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,1.708698347
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,1.19965157
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,1.668319286
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,0.745180487
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,0.645690349
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,0.576060946
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,0.460911772
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,0.561540136
+SVN,Slovenia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,36.01924489
+SVN,Slovenia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,37.0199985
+ESP,Spain,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,8.286773959
+SWE,Sweden,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,6.525505346
+CHE,Switzerland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,34.69050319
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,2.83603102
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,2.33662783
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,4.031887443
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,3.250582574
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,2.990804701
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,2.501729137
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,2.235896609
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,2.536206663
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,1.941250104
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,2.544033475
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,1.564399664
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,1.756008289
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,1.769530436
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,1.706118455
+GBR,United Kingdom,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,1.093978513
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,17.72663454
+BGR,Bulgaria,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,17.2905681
+CHN,China (People’s Republic of),A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,4.368154683
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,3.252443679
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,4.702114633
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,3.863801365
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,27.09931268
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,15.07382129
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,17.82511995
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,18.38025323
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,22.89601748
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,22.59778912
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,28.84895463
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,33.75581144
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,35.35103353
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,31.62990908
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,19.68069189
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,17.29703603
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,17.65280082
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,2.168959932
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,9.831594475
+ROU,Romania,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,3.763546511
+ROU,Romania,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,5.847553574
+SGP,Singapore,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,2.101800497
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,1.262862599
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,1.249783374
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,0.999443354
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,1.260740057
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,1.15455346
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,1.181153623
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,1.152163302
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,1.121860384
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,1.106612434
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,1.343702906
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,1.403109878
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,1.453231911
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,1.640433312
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,1.620600823
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,1.696820117
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,1.948086764
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,1.744745581
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,2.010896851
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,1.837059588
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,1.557836361
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,1.3781649
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,1.439199313
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,1.316595601
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,1.133443621
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,43.91722733
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,59.61704645
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,63.41671428
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,70.77862931
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,71.56211865
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,75.3020989
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,87.34469815
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,105.66932
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,96.53462161
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,93.94859756
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,99.52201391
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,121.1003442
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,136.1823401
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,149.2316584
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,152.8460858
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,147.0295352
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,166.4308586
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,172.5603778
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,178.0423765
+AUS,Australia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,303.3799013
+AUT,Austria,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,131.8667945
+AUT,Austria,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,138.6020401
+AUT,Austria,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,149.5894556
+AUT,Austria,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,152.3283483
+AUT,Austria,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,158.743709
+AUT,Austria,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,159.8011955
+AUT,Austria,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,187.4844657
+AUT,Austria,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,269.7188233
+AUT,Austria,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,296.3516062
+AUT,Austria,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,198.6495942
+AUT,Austria,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,293.7928277
+AUT,Austria,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,376.182294
+AUT,Austria,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,401.4641914
+AUT,Austria,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,377.5633545
+AUT,Austria,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,434.4928555
+BEL,Belgium,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,493.659808
+BEL,Belgium,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,572.5193195
+BEL,Belgium,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,578.0716282
+BEL,Belgium,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,712.0428868
+BEL,Belgium,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,705.8480033
+BEL,Belgium,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,767.5636606
+BEL,Belgium,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,852.589017
+BEL,Belgium,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,814.5379606
+BEL,Belgium,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,1136.537364
+BEL,Belgium,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,1252.834401
+CHL,Chile,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,39.73170589
+CHL,Chile,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,53.13485424
+CHL,Chile,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,37.2731825
+CHL,Chile,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,28.46768047
+CZE,Czechia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,16.5691206
+CZE,Czechia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,10.99738489
+CZE,Czechia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,14.32928837
+CZE,Czechia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,17.82168733
+CZE,Czechia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,26.41976807
+CZE,Czechia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,29.97145429
+CZE,Czechia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,40.52856599
+CZE,Czechia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,37.78632787
+CZE,Czechia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,60.67109119
+DNK,Denmark,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,1376.190839
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,0.456865947
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,6.229478589
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,1.731077877
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,1.89309833
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,2.131372923
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,1.636475316
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,0.789620203
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,1.390706699
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,1.113675146
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,1.248367764
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,3.664106754
+EST,Estonia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,5.548442721
+FIN,Finland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,194.8847244
+FIN,Finland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,216.1806115
+FIN,Finland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,228.6324606
+FIN,Finland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,246.1268862
+FRA,France,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,2560.890298
+FRA,France,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,2509.447964
+FRA,France,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,2148.002466
+FRA,France,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,2144.749758
+FRA,France,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,2209.633199
+FRA,France,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,2133.22202
+FRA,France,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,2207.505153
+FRA,France,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,2359.644973
+FRA,France,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,2443.066899
+FRA,France,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,2437.943437
+FRA,France,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,2468.686717
+FRA,France,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,2525.049314
+FRA,France,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,2480.329553
+FRA,France,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,2639.379897
+DEU,Germany,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,1588.199449
+DEU,Germany,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,1545.199084
+DEU,Germany,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,1469.150176
+DEU,Germany,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,1344.435039
+DEU,Germany,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,1269.877143
+DEU,Germany,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,1563.887731
+DEU,Germany,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,1950.990147
+DEU,Germany,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,2002.666262
+DEU,Germany,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,2190.799044
+DEU,Germany,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,2376.688958
+DEU,Germany,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,2453.655819
+DEU,Germany,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,2735.377575
+DEU,Germany,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,3428.38007
+DEU,Germany,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,3608.276393
+DEU,Germany,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,3891.418885
+DEU,Germany,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,4313.252062
+GRC,Greece,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,83.91910948
+GRC,Greece,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,84.0944683
+GRC,Greece,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,70.60169926
+GRC,Greece,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,102.9813963
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,99.47529397
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,101.8723552
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,104.7532823
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,117.1961537
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,99.96585155
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,123.0356529
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,145.8624379
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,179.2401922
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,178.3889692
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,168.4560667
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,206.753505
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,279.1602427
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,353.0632655
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,279.1732158
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,337.9457419
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,364.0349196
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,391.6992411
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,380.7508892
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,435.9685202
+HUN,Hungary,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,420.2886008
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,0.352496552
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,0.238906597
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,0.99058142
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,1.391130967
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,1.084777728
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,1.418738781
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,0.340381706
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,0.404877008
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,0.160798768
+ISL,Iceland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,0.117050023
+IRL,Ireland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,179.2035034
+IRL,Ireland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,186.9408778
+IRL,Ireland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,280.6135563
+IRL,Ireland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,387.7756884
+IRL,Ireland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,467.3234674
+ITA,Italy,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,764.9950893
+ITA,Italy,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,783.8137186
+ITA,Italy,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,682.7377625
+ITA,Italy,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,618.5477449
+ITA,Italy,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,606.3601557
+ITA,Italy,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,579.2012829
+ITA,Italy,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,556.259127
+ITA,Italy,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,614.4257206
+ITA,Italy,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,607.7090165
+ITA,Italy,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,639.2670671
+ITA,Italy,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,627.3636723
+ITA,Italy,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,584.4144653
+ITA,Italy,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,573.6721344
+ITA,Italy,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,426.7644237
+ITA,Italy,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,452.2421533
+ITA,Italy,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,413.0877605
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,1914.854039
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,2154.21855
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,2402.650459
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,2750.671809
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,3159.915372
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,3465.768562
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,3451.182476
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,3538.56681
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,3685.657517
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,3916.443377
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,3822.248317
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,4093.648598
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,4254.919316
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,4823.888541
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,5419.171146
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,6716.942051
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,6330.841206
+JPN,Japan,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,6746.577502
+KOR,Korea,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,134.9999605
+KOR,Korea,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,162.8862423
+KOR,Korea,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,162.9056888
+KOR,Korea,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,104.1226777
+KOR,Korea,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,221.6515649
+KOR,Korea,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,184.7187664
+KOR,Korea,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,360.301176
+KOR,Korea,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,329.4081429
+KOR,Korea,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,308.0177393
+KOR,Korea,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,393.9261858
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,8.405658183
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,7.303015597
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,9.679906339
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,11.21636495
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,5.426477128
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,5.427838155
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,5.675560817
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,8.544269011
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,9.26662028
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,9.920766196
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,10.62665572
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,13.55492812
+LVA,Latvia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,18.87128095
+LTU,Lithuania,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,1.174186349
+LTU,Lithuania,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,1.550449774
+LTU,Lithuania,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,0.434562263
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,8.578717623
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,13.52364419
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,13.99717249
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,17.1471255
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,26.0227163
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,28.31102993
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,29.62195639
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,33.98770223
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,53.82885472
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,92.61666839
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,140.5924693
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,216.8366756
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,132.3945677
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,159.0228088
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,181.8018227
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,195.3378776
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,458.9535496
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,538.5145603
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,130.5779923
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,170.6316088
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,120.2616688
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,129.8836232
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,126.7140778
+MEX,Mexico,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,112.2154277
+NLD,Netherlands,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,360.827218
+NLD,Netherlands,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,327.6466495
+NLD,Netherlands,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,332.1968271
+NLD,Netherlands,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,318.0599128
+NLD,Netherlands,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,363.101679
+NLD,Netherlands,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,329.5798323
+NLD,Netherlands,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,344.0506021
+NLD,Netherlands,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,418.5454062
+NLD,Netherlands,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,435.583059
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,19.99401556
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,28.176375
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,34.67789091
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,39.32824118
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,42.97826449
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,46.85555232
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,48.34066189
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,44.1172111
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,37.44767154
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,36.46465419
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,47.39006299
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,58.7047941
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,57.13095579
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,47.03342553
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,42.44526342
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,46.3086952
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,56.81948154
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,52.12541768
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,52.86007538
+NOR,Norway,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,55.71177433
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,71.00040902
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,66.09152532
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,67.06177139
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,101.1810048
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,85.16960632
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,86.03272794
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,92.87099386
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,144.1402192
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,122.8118773
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,150.6952985
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,215.9643744
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,179.8777734
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,262.7835267
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,303.430128
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,274.0426606
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,207.6735521
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,292.9828351
+POL,Poland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,381.2941532
+PRT,Portugal,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,46.44613858
+PRT,Portugal,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,63.77127171
+PRT,Portugal,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,79.9001909
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,22.28975099
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,25.29883395
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,18.59488868
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,4.220331219
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,8.683324204
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,6.327347177
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,10.6996478
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,5.848523649
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,4.98478299
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,4.809176588
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,4.275289904
+SVK,Slovak Republic,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,5.922144921
+SVN,Slovenia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,30.38396042
+SVN,Slovenia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,33.59155252
+SVN,Slovenia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,34.35009285
+SVN,Slovenia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,43.99054657
+SVN,Slovenia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,48.64806718
+SVN,Slovenia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,53.67057274
+SVN,Slovenia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,61.14691159
+SVN,Slovenia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,70.76009451
+SVN,Slovenia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,90.18473063
+SVN,Slovenia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,107.5930307
+SVN,Slovenia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,133.5506876
+SVN,Slovenia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,172.3022783
+SVN,Slovenia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,124.1355011
+SVN,Slovenia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,172.1197059
+SVN,Slovenia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,175.9005031
+ESP,Spain,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,319.1824604
+ESP,Spain,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,432.7147934
+ESP,Spain,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,548.8871879
+ESP,Spain,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,609.4118266
+ESP,Spain,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,629.0860251
+ESP,Spain,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,711.1034806
+ESP,Spain,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,827.8540842
+ESP,Spain,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,843.5554382
+SWE,Sweden,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,933.0208073
+SWE,Sweden,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,746.4802736
+SWE,Sweden,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,829.3954853
+SWE,Sweden,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,762.4010736
+SWE,Sweden,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,856.7255624
+SWE,Sweden,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,827.974124
+SWE,Sweden,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,851.4838759
+SWE,Sweden,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,797.699441
+SWE,Sweden,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,813.4560539
+SWE,Sweden,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,984.0300586
+CHE,Switzerland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,523.9281133
+CHE,Switzerland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,665.9327385
+CHE,Switzerland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,832.5067741
+CHE,Switzerland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,1258.80687
+CHE,Switzerland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,1556.487604
+CHE,Switzerland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,1816.390154
+CHE,Switzerland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,2362.806973
+CHE,Switzerland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,2709.419476
+CHE,Switzerland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,2977.821221
+CHE,Switzerland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,3067.182745
+CHE,Switzerland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,2913.172553
+CHE,Switzerland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,2865.910053
+CHE,Switzerland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,2843.047103
+CHE,Switzerland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,2992.770362
+CHE,Switzerland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,3823.411117
+CHE,Switzerland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,4289.158797
+CHE,Switzerland,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,5066.68831
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,101.4235583
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,100.0915118
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,201.0265801
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,187.7703952
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,196.4871375
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,198.4166104
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,215.6167525
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,297.9754996
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,258.3071362
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,394.6589043
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,271.9901738
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,320.2946228
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,401.2852755
+TUR,Türkiye,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,460.8306525
+GBR,United Kingdom,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,855.9140119
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,4100.0
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,4906.197671
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,5807.65
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,6287.35
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,7060.8
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,7944.0
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,9146.0
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,9633.0
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,10215.0
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,9773.0
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,11898.69339
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,12666.88247
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,12707.33857
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,12793.0
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,10137.0
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,14200.88799
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,15965.73823
+USA,United States,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,47731.97702
+BGR,Bulgaria,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,25.7980862
+CHN,China (People’s Republic of),A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,866.4711806
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,7.575938945
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,9.609375295
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,10.37574076
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,95.27849073
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,44.30075285
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,49.56529047
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,54.79448875
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,71.10815658
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,85.12984765
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,101.9261267
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,140.52443
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,146.2676929
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,145.5434832
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,106.2570014
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,119.1528742
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,129.1315573
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,17.95096922
+HRV,Croatia,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,122.4761926
+ROU,Romania,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,12.14440083
+ROU,Romania,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,19.15317024
+ROU,Romania,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,20.41786004
+ROU,Romania,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,35.63400993
+SGP,Singapore,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,16.32063382
+SGP,Singapore,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,6.563248517
+SGP,Singapore,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,6.338020264
+SGP,Singapore,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,9.82410911
+SGP,Singapore,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,20.44591869
+SGP,Singapore,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,19.98038539
+SGP,Singapore,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,23.94475746
+SGP,Singapore,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,22.94655064
+SGP,Singapore,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,53.15400546
+SGP,Singapore,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,60.33048571
+SGP,Singapore,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,49.13085694
+SGP,Singapore,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,76.92866885
+SGP,Singapore,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,302.5264076
+SGP,Singapore,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,148.6942222
+SGP,Singapore,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,37.82556782
+SGP,Singapore,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,91.54495689
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,65.97183463
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,69.33317744
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,59.14129161
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,81.4855791
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,84.39549766
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,99.67899264
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,112.6335559
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,125.9298288
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,142.0423155
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,195.7875313
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,213.0120315
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,248.4621976
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,311.2153756
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,332.3448144
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,374.6963898
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,463.8245995
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,431.7708268
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,527.286633
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,535.6267874
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,494.9721805
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,482.3542349
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,582.7461838
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,632.4974314
+TWN,Chinese Taipei,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,634.4494423
+CAN,Canada,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,4.048133041
+ISR,Israel,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,1.158703909
+CAN,Canada,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,545.8333632
+ISR,Israel,A,Annual,B_DRUG,BERD performed in the pharmaceutical industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,264.6088036

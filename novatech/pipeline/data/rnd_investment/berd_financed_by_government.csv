@@ -1,0 +1,292 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+BGR,Bulgaria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,16.16636528
+LUX,Luxembourg,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,1.572700297
+LUX,Luxembourg,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,2.530311017
+LUX,Luxembourg,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,5.171568627
+LUX,Luxembourg,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,4.04040404
+LUX,Luxembourg,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,3.250478011
+LUX,Luxembourg,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,6.881118881
+LUX,Luxembourg,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,6.542288557
+LUX,Luxembourg,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,5.713572854
+LUX,Luxembourg,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,7.649225323
+LUX,Luxembourg,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,7.3680774
+POL,Poland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,33.92957746
+SWE,Sweden,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,7.629855563
+AUS,Australia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,3.992277992
+AUT,Austria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1981,1981,7.399268144
+AUT,Austria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1984,1984,7.143759983
+AUT,Austria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1985,1985,7.904134339
+AUT,Austria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1989,1989,5.62765736
+AUT,Austria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1993,1993,9.813772587
+AUT,Austria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,5.529375502
+AUT,Austria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,5.605988596
+AUT,Austria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,6.443676456
+AUT,Austria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,6.546284782
+AUT,Austria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,5.474795913
+AUT,Austria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,5.97078051
+AUT,Austria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,6.566879349
+AUT,Austria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,5.560292812
+AUT,Austria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,5.179070767
+AUT,Austria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,3.677391891
+AUT,Austria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,3.674394166
+AUT,Austria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,4.40645526
+AUT,Austria,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,4.867298934
+BEL,Belgium,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1991,1991,7.799719522
+CAN,Canada,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,4.114953609
+CHL,Chile,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,7.876658879
+COL,Colombia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,1.211283067
+CRI,Costa Rica,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,3.0
+CZE,Czechia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1993,1993,4.078014184
+CZE,Czechia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,2.988849293
+DNK,Denmark,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,2.436071528
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,6.981981981
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,18.97810219
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,9.049079755
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,5.220101285
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,9.805389221
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,5.585331453
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,4.125347085
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,6.936483974
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,7.620457147
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,9.320177046
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,7.139265012
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,11.01312147
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,11.13878345
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,6.799077765
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,9.225555955
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,10.18001285
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,10.33046861
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,8.368590893
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,4.719488542
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,4.41289514
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,5.741410488
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,5.370600414
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,5.720988308
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,6.707463714
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,7.746024002
+EST,Estonia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,10.10291142
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1981,1981,4.174305458
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1983,1983,3.523074683
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1985,1985,3.237736829
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1987,1987,3.188326129
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1989,1989,3.096983033
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1991,1991,5.446987599
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1993,1993,6.119568181
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,5.578211298
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,4.110141977
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,4.413718961
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,4.19272142
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,3.457148245
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,3.412161258
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,3.208192308
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,3.287795719
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,3.662767626
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,3.768669921
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,3.733053741
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,3.456831696
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,2.540634426
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,2.471226474
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,2.575827646
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,2.848557777
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,3.003311695
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,2.776812098
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,2.952715727
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,3.639463346
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,3.570238614
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,3.11049326
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,2.794009794
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,2.527280564
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,3.664707276
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,3.309828063
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,2.854324326
+FIN,Finland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,2.934247789
+FRA,France,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,7.454391617
+DEU,Germany,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1993,1993,10.28149462
+GRC,Greece,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,8.044786334
+ISL,Iceland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,4.94741144
+IRL,Ireland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,4.605673049
+ITA,Italy,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1990,1990,19.34744502
+JPN,Japan,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,1.144316164
+KOR,Korea,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,4.744456575
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,4.334667181
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,1.977367481
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,3.322929274
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,3.858105149
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,9.773303741
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,5.916844793
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,5.201107669
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,20.16206555
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,16.02398008
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,3.473334656
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,12.6953984
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,2.791953779
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,2.952001434
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,3.21285934
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,3.669733644
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,3.508845477
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,4.347704303
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,4.567600487
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,1.52284264
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,1.384083045
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,1.595744681
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,2.592592593
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,6.133333333
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,3.671706263
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,3.703703704
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,4.94043747
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,2.170612747
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,2.738379584
+LVA,Latvia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,4.271156199
+LTU,Lithuania,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,0.802865582
+MEX,Mexico,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,2.146183642
+MEX,Mexico,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,1.089455789
+NLD,Netherlands,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,2.274795268
+NZL,New Zealand,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,8.988549618
+NOR,Norway,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,11.89420476
+PRT,Portugal,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,3.683027106
+SVK,Slovak Republic,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,13.74045802
+SVN,Slovenia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,15.08281433
+ESP,Spain,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,10.6090056
+CHE,Switzerland,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1983,1983,1.448435689
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1991,1991,0.01708781
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1992,1992,0.092466613
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1993,1993,0.132867592
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,1.588305901
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,1.691601545
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,1.868282058
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,2.039060223
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,1.510063268
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,1.551345291
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,4.251486386
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,3.263771295
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,2.900881853
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,4.378997742
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,4.242532861
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,6.894867359
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,8.719059326
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,9.677586967
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,9.536418367
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,15.16132183
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,10.42002502
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,8.911826255
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,9.407278465
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,8.570182346
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,8.924180538
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,9.764900884
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,9.090860291
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,8.253174772
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,9.164636452
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,10.83566654
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,10.05898668
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,10.08698746
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,17.27624505
+TUR,Türkiye,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,17.9675075
+GBR,United Kingdom,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,6.313272998
+USA,United States,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,12.61387092
+ARG,Argentina,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,8.682289666
+CHN,China (People’s Republic of),A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,4.328359228
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,1.869537281
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,1.620259346
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,1.764339632
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,21.02788599
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,2.112749023
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,2.273849281
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,1.76257042
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,2.115565518
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,3.936969324
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,3.135102371
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,1.171913795
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,0.936493018
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,0.463403185
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,0.46388405
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,1.129100865
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,1.427783414
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,1.800533585
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,1.984843515
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,2.309086427
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,1.839952058
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,1.486224858
+HRV,Croatia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,1.441653572
+ROU,Romania,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,54.54225569
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,51.441462
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,51.13974109
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,52.8619149
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,50.13637326
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,43.00221529
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,40.75864041
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,45.45117962
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,49.03536543
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,50.57464685
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,51.52505981
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,52.96277123
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,53.56495411
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,52.01597632
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,55.27505367
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,56.03693572
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,57.37402042
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,64.18250991
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,58.66657135
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,60.43858154
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,61.47737293
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,62.67144593
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,63.41198719
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,58.9630705
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,56.58742885
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,56.20773185
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,57.25428725
+RUS,Russia,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,56.36611951
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,2.336226451
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,5.147609431
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,6.343632546
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,9.121960868
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,10.11262288
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,11.04401326
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,7.774711289
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,6.531019408
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,8.870316936
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,7.523504455
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,6.371178003
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,6.267682385
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,6.141865084
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,5.397856421
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,5.380358376
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,8.364028488
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,7.274600492
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,5.85550273
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,6.330089942
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,6.684174194
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,5.386152798
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,4.609443893
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,4.967870968
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,4.626992525
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,4.395853994
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,4.482672555
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,4.461596129
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,3.256916507
+SGP,Singapore,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,2.242495785
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,9.58329134
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,6.442229365
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,7.683376633
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,16.15449037
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,19.09050279
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,21.66724093
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,20.81687887
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,12.83540451
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,8.272911549
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,4.771568714
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,6.46756902
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,5.819221295
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,5.194481569
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,3.783070497
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,3.07116818
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,2.340377641
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,1.484934755
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,6.059179932
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,5.89758786
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,5.719389033
+ZAF,South Africa,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,4.291475014
+TWN,Chinese Taipei,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,1.765231426
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2023,2023,6.29005615
+OECD,OECD,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,13.19170155
+HUN,Hungary,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,16.28403224
+ISR,Israel,A,Annual,B_FG,BERD financed by government,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,9.812003443

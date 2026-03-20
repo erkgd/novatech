@@ -1,0 +1,405 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,0.0
+ISL,Iceland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,0.153067801
+ISL,Iceland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,0.130123007
+ISL,Iceland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,0.037577033
+ISL,Iceland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,0.017570318
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,0.03044142
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,0.026186864
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,0.002462313
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,0.014143426
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,0.01308668
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,0.006513013
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,0.477268015
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,0.712048783
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,0.558288236
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,0.64500019
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,0.66301169
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,0.846918959
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,1.805242482
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,1.518811916
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,1.667881621
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,1.667881621
+PRT,Portugal,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,0.215327466
+PRT,Portugal,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,0.129373719
+PRT,Portugal,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,0.044878103
+PRT,Portugal,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,0.192565466
+PRT,Portugal,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,0.225821261
+PRT,Portugal,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,0.209804458
+PRT,Portugal,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,0.130508435
+PRT,Portugal,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,0.098766602
+PRT,Portugal,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,0.314527533
+HRV,Croatia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,0.0
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,0.665989928
+AUT,Austria,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,0.558220245
+BEL,Belgium,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,2.204249481
+BEL,Belgium,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,1.964329024
+CZE,Czechia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,1.281712229
+DNK,Denmark,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,0.05281986
+FIN,Finland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,0.352746664
+FRA,France,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,11.18701317
+DEU,Germany,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,4.994669631
+HUN,Hungary,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,0.280479489
+HUN,Hungary,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,0.574503353
+ITA,Italy,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,11.06565234
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,0.012560961
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,0.017272698
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,0.020816413
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,0.022091055
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,0.167191763
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,0.178575696
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,0.208413157
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,0.265856509
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,0.384243405
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,0.362333988
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,0.49682352
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,0.581012984
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,0.635463788
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,0.577144577
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,0.460418665
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,0.795529962
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,0.417865043
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,0.302108853
+KOR,Korea,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,1.158972971
+LTU,Lithuania,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,0.047365498
+LTU,Lithuania,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,0.009455371
+LTU,Lithuania,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,0.041447341
+NOR,Norway,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,0.156240675
+NOR,Norway,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,0.072948068
+NOR,Norway,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,0.064564872
+NOR,Norway,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,0.039834796
+NOR,Norway,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,0.034599958
+NOR,Norway,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,0.028927827
+NOR,Norway,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,0.024507574
+NOR,Norway,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,0.04242222
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,3.208858257
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,3.137276005
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,1.550081453
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,1.283718589
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,2.185940341
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,3.371191635
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,3.810767833
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,2.533186048
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,2.579793998
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,2.168054062
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,2.197018332
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,1.477615107
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,1.534068219
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,1.324394387
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,1.417447936
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,1.074087076
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,0.834479817
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,0.792477418
+SVN,Slovenia,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,0.0
+ESP,Spain,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,3.609837324
+USA,United States,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,3.717798653
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,0.233536625
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,0.666765551
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,0.849893205
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,1.193985387
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,1.199083289
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,0.079810912
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,0.166449484
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,0.285151148
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,0.445480413
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,0.641836641
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,1.292890078
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,0.235629585
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,0.004502365
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,1.861972644
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,5.613375644
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,9.832709993
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,9.601186895
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,14.10993674
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,38.10969824
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,19.67602621
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,7.850832755
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,10.64327567
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,7.16014222
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,4.295101349
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,3.780853185
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,1.960942982
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,2.416011412
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,2.937752575
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,2.618800277
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,4.807769627
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,3.986018299
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,39.2550674
+AUS,Australia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,70.25081633
+AUT,Austria,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,7.675118222
+AUT,Austria,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,7.233160235
+AUT,Austria,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,7.19791935
+AUT,Austria,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,7.12142081
+AUT,Austria,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,7.76590102
+AUT,Austria,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,8.406038934
+AUT,Austria,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,7.802043785
+AUT,Austria,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,5.745130541
+AUT,Austria,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,37.4230196
+AUT,Austria,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,51.63712107
+AUT,Austria,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,43.61053852
+AUT,Austria,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,60.09494533
+AUT,Austria,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,80.37721685
+AUT,Austria,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,71.76399004
+AUT,Austria,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,64.97864166
+BEL,Belgium,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,27.44790541
+BEL,Belgium,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,33.44137293
+BEL,Belgium,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,45.56693066
+BEL,Belgium,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,80.97584292
+BEL,Belgium,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,69.22124089
+BEL,Belgium,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,79.77141772
+BEL,Belgium,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,77.76025402
+BEL,Belgium,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,77.87133831
+BEL,Belgium,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,103.51214
+BEL,Belgium,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,98.80922615
+CZE,Czechia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,36.47808941
+CZE,Czechia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,27.61710665
+CZE,Czechia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,20.73206343
+CZE,Czechia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,40.40427134
+CZE,Czechia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,39.16109868
+CZE,Czechia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,46.48727867
+CZE,Czechia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,45.16935833
+CZE,Czechia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,29.21834201
+CZE,Czechia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,20.9415545
+CZE,Czechia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,24.64798662
+CZE,Czechia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,25.68620501
+CZE,Czechia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,23.50849367
+CZE,Czechia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,19.45865547
+DNK,Denmark,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,3.293396983
+FIN,Finland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,4.726423034
+FIN,Finland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,5.287749196
+FIN,Finland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,6.370969016
+FIN,Finland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,5.938143256
+FIN,Finland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,5.239947689
+FIN,Finland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,7.984774275
+FIN,Finland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,8.37712262
+FIN,Finland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,3.727999768
+FIN,Finland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,17.87295102
+FIN,Finland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,30.23699342
+FIN,Finland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,24.38219328
+FRA,France,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,3362.613106
+FRA,France,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,3598.817737
+FRA,France,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,3072.043859
+FRA,France,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,3368.879369
+FRA,France,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,3810.405514
+FRA,France,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,4140.742288
+FRA,France,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,4598.409102
+FRA,France,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,4759.444451
+FRA,France,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,4643.399865
+FRA,France,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,4420.899544
+FRA,France,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,4189.33088
+FRA,France,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,5154.03297
+FRA,France,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,5978.404783
+FRA,France,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,5589.038434
+DEU,Germany,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,2308.912492
+DEU,Germany,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,2027.209505
+DEU,Germany,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,1719.393351
+DEU,Germany,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,1948.06254
+DEU,Germany,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,2241.218145
+DEU,Germany,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,2353.579112
+DEU,Germany,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,2556.345128
+DEU,Germany,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,2392.473649
+DEU,Germany,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,2346.114289
+DEU,Germany,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,2221.173293
+DEU,Germany,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,1657.080276
+DEU,Germany,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,2275.162646
+DEU,Germany,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,2154.332502
+DEU,Germany,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,2473.578664
+DEU,Germany,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,2285.827806
+DEU,Germany,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,2424.794696
+HUN,Hungary,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,11.66327027
+HUN,Hungary,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,24.27630163
+ISL,Iceland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,0.0
+ISL,Iceland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,0.0
+ISL,Iceland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,0.0
+ISL,Iceland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,0.0
+ISL,Iceland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,0.0
+ISL,Iceland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,0.0
+ITA,Italy,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,729.7122581
+ITA,Italy,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,693.8025531
+ITA,Italy,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,739.8393713
+ITA,Italy,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,691.5614138
+ITA,Italy,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,542.9595446
+ITA,Italy,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,622.356623
+ITA,Italy,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,545.0190527
+ITA,Italy,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,679.4624254
+ITA,Italy,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,791.6068439
+ITA,Italy,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,773.3118465
+ITA,Italy,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,708.1577981
+ITA,Italy,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,603.7321425
+ITA,Italy,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,754.9756377
+ITA,Italy,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,862.6087771
+ITA,Italy,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,924.0068577
+ITA,Italy,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,1104.122157
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,12.3579764
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,18.49755774
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,23.92796202
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,25.77756021
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,173.8948167
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,191.9889356
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,238.0175056
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,310.2979518
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,481.4088187
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,477.700226
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,657.2660397
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,733.3336388
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,834.3046058
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,788.5759918
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,633.8665431
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,1094.547932
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,599.1152885
+JPN,Japan,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,483.6427983
+KOR,Korea,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,143.5247108
+KOR,Korea,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,139.11727
+KOR,Korea,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,161.8311913
+KOR,Korea,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,26.59099975
+KOR,Korea,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,0.23991753
+KOR,Korea,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,402.4687202
+KOR,Korea,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,619.9207548
+KOR,Korea,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,311.6963611
+KOR,Korea,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,102.1144035
+KOR,Korea,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,248.2095627
+LTU,Lithuania,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,0.058844155
+LTU,Lithuania,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,0.024851883
+LTU,Lithuania,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,0.253776434
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,0.0
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,0.0
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,0.0
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,0.0
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,0.0
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,0.0
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,0.0
+MEX,Mexico,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,0.0
+NOR,Norway,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,3.800289697
+NOR,Norway,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,1.904230481
+NOR,Norway,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,1.794346351
+NOR,Norway,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,1.175074469
+NOR,Norway,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,1.079142512
+NOR,Norway,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,0.972053201
+NOR,Norway,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,0.91477685
+NOR,Norway,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,1.659579202
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,30.41344821
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,31.50560855
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,16.94078537
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,16.61018641
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,30.22665048
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,51.79690961
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,74.49663703
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,75.32704384
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,92.10890795
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,92.4090959
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,104.7237376
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,100.4707101
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,116.8181791
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,128.3989445
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,158.8130667
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,128.7692854
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,113.1613873
+POL,Poland,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,127.7199855
+PRT,Portugal,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,0.0
+PRT,Portugal,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,0.0
+SVN,Slovenia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,0.0
+SVN,Slovenia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,0.0
+SVN,Slovenia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,0.0
+SVN,Slovenia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,0.0
+SVN,Slovenia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,0.0
+SVN,Slovenia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,0.0
+SVN,Slovenia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,0.0
+SVN,Slovenia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,0.0
+SVN,Slovenia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,0.0
+SVN,Slovenia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,0.0
+SVN,Slovenia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,0.0
+SVN,Slovenia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,0.0
+SVN,Slovenia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,0.0
+SVN,Slovenia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,0.0
+SVN,Slovenia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,0.0
+ESP,Spain,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,187.3134886
+ESP,Spain,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,228.8117279
+ESP,Spain,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,257.1108232
+ESP,Spain,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,221.2260259
+ESP,Spain,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,352.8789926
+ESP,Spain,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,386.8105613
+ESP,Spain,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,568.2670207
+ESP,Spain,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,367.4648206
+USA,United States,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,24458.0
+USA,United States,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,24168.0
+USA,United States,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,22331.0
+USA,United States,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,20635.0
+USA,United States,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,16629.0
+USA,United States,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,17158.0
+USA,United States,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,15056.0
+USA,United States,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,14260.0
+USA,United States,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,16951.0
+USA,United States,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,16224.0
+USA,United States,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,16298.03745
+USA,United States,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,14457.38939
+USA,United States,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,14980.66026
+USA,United States,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,10319.0
+USA,United States,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,7868.0
+USA,United States,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,18708.0
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,1.404317551
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,4.32111455
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,6.084682391
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,5.617564738
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,7.801274672
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,0.734470496
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,2.11407124
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,4.327057555
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,7.569662111
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,11.48044179
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,23.45471567
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,5.100448454
+ROU,Romania,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,0.109323218
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,0.0
+EST,Estonia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,0.0
+HRV,Croatia,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,0.0
+CHN,China (People’s Republic of),A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,2.324754304
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,2.392662693
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,1.219136295
+CAN,Canada,A,Annual,B_AERO,BERD performed in the aerospace industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,8.989640192
+CHN,China (People’s Republic of),A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,461.1404019
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,9.450481832
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,8.786580931
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,5.382163837
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,11.74952336
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,18.71047693
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,15.51915484
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,15.23274159
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,14.81534848
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,24.65567424
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,30.16185314
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,15.60522176
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,21.96093883
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,24.74504553
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,29.47865864
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,55.44957061
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,51.08184622
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,110.574321
+SGP,Singapore,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,66.63700364
+CAN,Canada,A,Annual,B_AERO,BERD performed in the aerospace industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,1293.264833

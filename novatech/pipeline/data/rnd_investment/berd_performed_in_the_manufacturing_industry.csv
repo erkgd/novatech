@@ -1,0 +1,708 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,25.8783922
+AUT,Austria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,68.50461361
+BEL,Belgium,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,67.9637941
+CHL,Chile,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,27.49439019
+CHL,Chile,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,25.26302881
+CZE,Czechia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,62.46259384
+DNK,Denmark,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,52.86667787
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,40.28346383
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,29.57713311
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,33.50993927
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,22.67604223
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,20.53587827
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,36.72389931
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,63.78767995
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,43.3699807
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,34.54755784
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,21.54070215
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,26.966583
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,24.64470943
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,29.58703523
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,28.48101266
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,27.48240166
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,35.47491663
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,32.39929365
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,79.45062057
+FRA,France,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,58.73998393
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,89.54765112
+GRC,Greece,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,29.9799426
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,56.32589267
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,50.1843783
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,24.79161296
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,19.38994947
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,21.18502931
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,21.35027893
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,23.13328533
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,26.59344862
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,18.83004521
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,19.55381906
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,23.20550448
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,25.97169907
+IRL,Ireland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,38.90807985
+ITA,Italy,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,70.5350879
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,87.53780564
+KOR,Korea,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,85.35346536
+KOR,Korea,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,87.94316619
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,25.30123202
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,39.90831308
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,44.56152378
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,49.99987268
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,52.37515225
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,59.64467005
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,51.90311419
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,44.03183024
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,62.48148148
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,50.37333333
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,47.86177106
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,49.25925926
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,43.30186239
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,44.9319409
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,54.66864341
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,41.24881586
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,52.60241804
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,31.85296487
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,30.98874707
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,33.35034416
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,37.06736621
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,42.9170678
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,35.1339704
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,32.95391061
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,33.75853267
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,38.58262859
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,33.28956133
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,26.2516155
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,33.12567475
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,36.17681666
+LUX,Luxembourg,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,64.49600798
+LUX,Luxembourg,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,66.45944664
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1994,1994,56.58838264
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1995,1995,66.29390657
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1996,1996,63.95474621
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,62.79156888
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,80.3982792
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,79.55523009
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,50.50877848
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,53.80892116
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,80.57778903
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,79.66879905
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,80.61763833
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,80.84784977
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,67.20078585
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,69.28924143
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,77.11572984
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,74.0027359
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,53.48604756
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,58.65411599
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,45.33322031
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,53.92178216
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,60.4285539
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,61.89635687
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,61.45394816
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,61.45394816
+NLD,Netherlands,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,50.58608453
+NLD,Netherlands,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,50.70944515
+NLD,Netherlands,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,49.8791382
+NLD,Netherlands,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,50.09992006
+NLD,Netherlands,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,50.47342271
+NLD,Netherlands,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,50.88197854
+NLD,Netherlands,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,49.92402499
+NLD,Netherlands,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,50.1705376
+NLD,Netherlands,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,49.85438381
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,36.91103659
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,39.25678856
+POL,Poland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,33.73591927
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,35.05953306
+SVK,Slovak Republic,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1997,1997,22.75367273
+SVK,Slovak Republic,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,28.27160486
+SVK,Slovak Republic,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1999,1999,33.0549958
+SVK,Slovak Republic,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,39.02621708
+SVK,Slovak Republic,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,41.7776754
+SVK,Slovak Republic,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2002,2002,39.76435967
+SVK,Slovak Republic,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2003,2003,39.76245799
+SVK,Slovak Republic,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2004,2004,37.76999414
+SVN,Slovenia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,87.73970295
+ESP,Spain,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,44.30654158
+SWE,Sweden,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,51.07885601
+CHE,Switzerland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,67.35091776
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,67.75015346
+GBR,United Kingdom,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,22.31703352
+USA,United States,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,62.81676751
+USA,United States,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2001,2001,61.80964968
+ARG,Argentina,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,55.57004136
+ARG,Argentina,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,53.6837397
+ARG,Argentina,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,48.14351642
+ARG,Argentina,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,47.33059292
+ARG,Argentina,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,49.18240748
+ARG,Argentina,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,49.44168463
+ARG,Argentina,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,49.70354525
+ARG,Argentina,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,49.57695181
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,41.44964487
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,34.04102745
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,41.13260543
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,23.15066467
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,15.59920229
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,11.78752115
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,15.81558749
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,14.14480291
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,17.59921457
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,29.43422356
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,34.55994438
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,35.51643883
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,33.020066
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,26.69828055
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,26.77371697
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,25.30324069
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,25.59679565
+CHN,China (People’s Republic of),A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2000,2000,84.61733259
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2005,2005,41.70808607
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2006,2006,40.22794706
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,29.56367068
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2008,2008,47.30274153
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,39.66001508
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2010,2010,37.64005651
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2011,2011,39.88887392
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2012,2012,43.68126593
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2013,2013,48.93763426
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2014,2014,52.11600727
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,71.8674941
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2016,2016,64.10568427
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2017,2017,65.3111179
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2018,2018,66.13673434
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2019,2019,68.57463447
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2020,2020,67.42792226
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2021,2021,43.39254882
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2022,2022,27.40066225
+ROU,Romania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2007,2007,50.97958282
+SGP,Singapore,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,61.83266222
+TWN,Chinese Taipei,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,1998,1998,91.17598307
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,633.4935451
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,726.6213895
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,764.1054794
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,823.6069453
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,977.6706103
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,1244.369631
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,1277.873178
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,1434.652675
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,1759.145054
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,1669.957385
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,1639.234077
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,1507.510055
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,1525.274362
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,1681.309606
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,1868.800789
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,2094.133376
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,2428.063852
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,2422.433549
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,2659.798965
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,2969.754469
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,3041.99729
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,2938.441553
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,3335.124814
+AUS,Australia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,3399.987298
+AUT,Austria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,1776.70001
+AUT,Austria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,1932.153122
+AUT,Austria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,2159.140655
+AUT,Austria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,2292.545873
+AUT,Austria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,2524.717813
+AUT,Austria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,2675.327283
+AUT,Austria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,2904.934096
+AUT,Austria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,3415.544238
+AUT,Austria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,4212.927467
+AUT,Austria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,4290.728459
+AUT,Austria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,5042.744193
+AUT,Austria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,5589.543565
+AUT,Austria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,6394.796913
+AUT,Austria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,7151.050827
+AUT,Austria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,7974.158547
+BEL,Belgium,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,2401.080353
+BEL,Belgium,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,2626.858877
+BEL,Belgium,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,2887.722085
+BEL,Belgium,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,3251.707922
+BEL,Belgium,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,2928.99001
+BEL,Belgium,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,2851.314499
+BEL,Belgium,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,2916.983154
+BEL,Belgium,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,2898.200493
+BEL,Belgium,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,3164.187152
+BEL,Belgium,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,3418.699117
+CHL,Chile,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,59.89134574
+CHL,Chile,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,74.92282993
+CHL,Chile,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,42.66481745
+CHL,Chile,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,51.90630129
+CHL,Chile,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,93.8168213
+CHL,Chile,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,180.8434687
+CHL,Chile,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,155.484756
+CHL,Chile,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,147.9186164
+CZE,Czechia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,796.7263431
+CZE,Czechia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,574.7197117
+CZE,Czechia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,536.2576602
+CZE,Czechia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,616.272311
+CZE,Czechia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,581.8107133
+CZE,Czechia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,710.95492
+CZE,Czechia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,801.3034952
+CZE,Czechia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,731.4325038
+CZE,Czechia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,739.5326337
+CZE,Czechia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,813.0264136
+CZE,Czechia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,803.9102272
+CZE,Czechia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,881.9219719
+CZE,Czechia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,948.2924996
+DNK,Denmark,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,3296.31613
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,37.53480124
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,38.10449034
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,49.78980516
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,37.39253017
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,35.0276223
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,83.71970851
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,302.7854976
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,182.2794298
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,102.8972637
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,51.03338069
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,69.97099557
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,64.99570768
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,79.43965681
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,81.85512323
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,125.5366189
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,204.343695
+EST,Estonia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,206.78034
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,556.1152077
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,621.640634
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,707.0544573
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,810.0227801
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,800.2343325
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,831.998266
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,892.6245839
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,1068.407233
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,1122.705691
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,1349.443746
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,1534.577828
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,1845.179144
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,2156.313021
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,2556.207585
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,2569.789669
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,2598.683519
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,2769.932745
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,2993.755049
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,3154.521893
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,3416.742536
+FIN,Finland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,3836.80129
+FRA,France,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,19661.18421
+FRA,France,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,20418.24028
+FRA,France,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,20018.84021
+FRA,France,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,20166.41267
+FRA,France,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,21440.78815
+FRA,France,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,22377.52034
+FRA,France,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,23881.49693
+FRA,France,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,24504.38388
+FRA,France,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,24834.34279
+FRA,France,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,26013.31083
+FRA,France,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,26445.38279
+FRA,France,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,27839.84382
+FRA,France,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,30824.04126
+FRA,France,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,29346.53091
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,20651.22367
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,22132.04062
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,23802.16581
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,24854.33586
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,26647.04668
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,26062.47403
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,24916.10517
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,24947.70142
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,25883.40078
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,26286.52193
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,27690.23159
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,28759.64088
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,31886.53105
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,34310.72733
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,35164.93909
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,36575.33318
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,38424.70675
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,39732.27938
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,39345.58568
+DEU,Germany,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,43473.27963
+GRC,Greece,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,258.144935
+GRC,Greece,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,248.9342762
+GRC,Greece,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,351.718744
+GRC,Greece,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,557.0247177
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,200.8195667
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,224.5086076
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,195.9012588
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,226.0089423
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,221.0375103
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,235.1778772
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,315.9196395
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,363.9990928
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,358.2720991
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,383.3292262
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,442.8488529
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,510.5861359
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,623.5333433
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,628.2717539
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,724.5646335
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,833.9661825
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,862.2517105
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,939.533182
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,1070.129838
+HUN,Hungary,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,1171.210653
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,33.68786928
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,34.52452944
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,49.65025166
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,52.06600438
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,59.25055952
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,69.05001649
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,66.07659863
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,67.42598306
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,106.1602469
+ISL,Iceland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,136.9886922
+IRL,Ireland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,962.9157395
+IRL,Ireland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,1043.003569
+IRL,Ireland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,1225.891419
+IRL,Ireland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,1464.130387
+IRL,Ireland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,1701.519346
+ITA,Italy,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,6318.538233
+ITA,Italy,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,6187.633009
+ITA,Italy,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,5719.266702
+ITA,Italy,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,5513.51014
+ITA,Italy,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,5444.283093
+ITA,Italy,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,5663.067021
+ITA,Italy,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,5610.722082
+ITA,Italy,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,5245.307731
+ITA,Italy,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,5520.933127
+ITA,Italy,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,6052.380681
+ITA,Italy,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,6278.784123
+ITA,Italy,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,6259.687525
+ITA,Italy,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,6132.177409
+ITA,Italy,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,6108.964479
+ITA,Italy,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,6506.762114
+ITA,Italy,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,7037.936035
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,30687.89232
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,34959.70328
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,40608.15473
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,46160.4232
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,49239.93731
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,48323.21997
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,46375.43011
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,46778.9337
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,50357.81606
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,54378.89272
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,58326.41806
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,58942.81691
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,58762.17802
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,63455.29839
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,66056.75825
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,70118.88562
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,71873.32729
+JPN,Japan,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,77293.52735
+KOR,Korea,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,8066.90244
+KOR,Korea,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,9148.299616
+KOR,Korea,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,9805.559527
+KOR,Korea,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,8287.336424
+KOR,Korea,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,9182.078982
+KOR,Korea,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,11452.93419
+KOR,Korea,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,13422.80425
+KOR,Korea,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,14380.10406
+KOR,Korea,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,15650.95231
+KOR,Korea,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,18834.20526
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,15.57508796
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,23.75339004
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,37.0991632
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,39.38889986
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,33.97844674
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,47.06867433
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,60.29419031
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,33.3711531
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,34.81698581
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,38.98580716
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,45.23090428
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,52.66759701
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,71.28652777
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,89.82967861
+LVA,Latvia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,120.440422
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,51.24514221
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,61.0811522
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,45.64978495
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,50.82074912
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,59.19265055
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,70.75499648
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,112.8004362
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,84.13464391
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,86.10546678
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,106.345319
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,154.0437395
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,162.0325256
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,160.7350724
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,230.8436118
+LTU,Lithuania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,271.7837186
+LUX,Luxembourg,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,311.6602899
+LUX,Luxembourg,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,303.9364898
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,269.2824688
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,260.2300371
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,299.1850175
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,313.2019321
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,664.0800595
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,712.1368486
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,506.6299857
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,590.2170354
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,1102.903609
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,1137.252949
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,1684.062021
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,2029.252229
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,1807.526309
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,1878.04881
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,1964.482458
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,2112.544265
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,1604.03465
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,1843.922256
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,1028.407831
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,1204.383256
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,1021.053782
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,1103.456812
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,1262.120271
+MEX,Mexico,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,1117.708218
+NLD,Netherlands,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,5893.511228
+NLD,Netherlands,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,5921.131337
+NLD,Netherlands,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,5860.989373
+NLD,Netherlands,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,6303.36918
+NLD,Netherlands,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,6883.589576
+NLD,Netherlands,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,7204.409147
+NLD,Netherlands,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,7707.254776
+NLD,Netherlands,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,8261.257251
+NLD,Netherlands,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,8772.346126
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,71.40435479
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,82.14786908
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,80.78941174
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,80.52188509
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,91.47576385
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,105.4747096
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,110.3270649
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,112.273912
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,119.6049536
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,126.0343699
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,123.5088392
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,127.0774957
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,131.8579308
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,174.6065272
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,224.5545655
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,244.4995174
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,279.6059944
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,300.9759365
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,331.3088431
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,345.6140189
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,410.1661267
+NZL,New Zealand,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,475.5286263
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,339.3722847
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,345.6622118
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,345.5799464
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,342.8256465
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,341.2951664
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,351.3115187
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,370.4569874
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,467.1902463
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,494.796113
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,486.8967012
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,461.3247992
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,502.8139609
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,641.1401529
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,714.9052786
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,696.8578079
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,756.1788352
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,698.2462359
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,716.8623828
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,771.7855452
+NOR,Norway,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,850.156745
+POL,Poland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,323.279886
+POL,Poland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,359.2931141
+POL,Poland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,383.487871
+POL,Poland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,2293.880016
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,60.58413176
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,83.00349535
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,102.8017507
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,116.5910496
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,123.1152801
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,116.7485459
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,106.5551548
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,102.9356844
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,120.2027506
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,136.6303222
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,144.3765309
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,154.4302084
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,203.0230267
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,248.0133763
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,241.7992278
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,236.7815851
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,291.7317455
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,355.8413668
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,466.9895078
+PRT,Portugal,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,1714.740427
+SVK,Slovak Republic,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,98.14486161
+SVK,Slovak Republic,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,81.54898218
+SVK,Slovak Republic,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,77.07551883
+SVK,Slovak Republic,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,100.4716858
+SVK,Slovak Republic,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,117.0894323
+SVK,Slovak Republic,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,103.1108484
+SVK,Slovak Republic,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,93.9132841
+SVK,Slovak Republic,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,76.09396212
+SVN,Slovenia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,89.94313777
+SVN,Slovenia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,124.2205712
+SVN,Slovenia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,142.6263093
+SVN,Slovenia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,150.2337639
+SVN,Slovenia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,153.3254123
+SVN,Slovenia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,167.4807782
+SVN,Slovenia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,187.5103698
+SVN,Slovenia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,208.1873323
+SVN,Slovenia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,258.9325301
+SVN,Slovenia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,288.1428235
+SVN,Slovenia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,285.2064789
+SVN,Slovenia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,334.8531336
+SVN,Slovenia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,319.7714618
+SVN,Slovenia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,406.5670083
+SVN,Slovenia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,416.8951517
+ESP,Spain,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,2567.950328
+ESP,Spain,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,2608.595708
+ESP,Spain,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,3083.694407
+ESP,Spain,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,3101.054138
+ESP,Spain,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,3566.165731
+ESP,Spain,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,3863.738358
+ESP,Spain,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,4547.453473
+ESP,Spain,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,4532.975502
+ESP,Spain,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,6406.921828
+SWE,Sweden,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,7175.506071
+SWE,Sweden,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,6258.052201
+SWE,Sweden,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,6700.385834
+SWE,Sweden,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,6634.972794
+SWE,Sweden,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,6910.640818
+SWE,Sweden,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,6772.850108
+SWE,Sweden,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,7702.56509
+CHE,Switzerland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,3096.626948
+CHE,Switzerland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,3184.736771
+CHE,Switzerland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,3315.878946
+CHE,Switzerland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,3687.271811
+CHE,Switzerland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,4036.992233
+CHE,Switzerland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,4268.2535
+CHE,Switzerland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,4835.390514
+CHE,Switzerland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,5323.347734
+CHE,Switzerland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,5735.335877
+CHE,Switzerland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,6106.4933
+CHE,Switzerland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,6085.048193
+CHE,Switzerland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,6326.294649
+CHE,Switzerland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,6723.744483
+CHE,Switzerland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,6995.522444
+CHE,Switzerland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,7999.291583
+CHE,Switzerland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,8655.39127
+CHE,Switzerland,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,9836.873966
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,205.5247724
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,341.445095
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,383.9446428
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,364.6024199
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,321.1540165
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,353.4982025
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,514.9769764
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,654.5116986
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,530.0626673
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,827.8935539
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,802.4883208
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,903.5892109
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,781.831352
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,600.3384812
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,774.7398865
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,1189.064863
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,1463.379297
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,2113.968299
+TUR,Türkiye,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,2347.114244
+GBR,United Kingdom,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,17460.54558
+USA,United States,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1987,1987,84311.0
+USA,United States,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1988,1988,86502.0
+USA,United States,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1989,1989,88024.0
+USA,United States,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1990,1990,88934.0
+USA,United States,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1991,1991,88506.0
+USA,United States,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1992,1992,90177.0
+USA,United States,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,86569.0
+USA,United States,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,90749.0
+USA,United States,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,100067.0
+USA,United States,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,111864.0
+USA,United States,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,121025.0
+USA,United States,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,120401.0
+USA,United States,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,118710.0
+USA,United States,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,126866.0
+USA,United States,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,124866.0
+ARG,Argentina,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,631.7856308
+ARG,Argentina,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,600.3432081
+ARG,Argentina,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,750.9146431
+ARG,Argentina,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,798.5428777
+ARG,Argentina,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,900.2222987
+ARG,Argentina,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,1075.54208
+ARG,Argentina,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,1221.838171
+ARG,Argentina,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,1438.526381
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,40.49618561
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,44.12277425
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,61.37117616
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,36.12558313
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,48.86919833
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,38.45091939
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,68.55340801
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,66.28029363
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,116.2998635
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,270.6430222
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,278.8652417
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,280.4810044
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,289.40737
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,265.9224858
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,274.0312919
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,258.3546115
+BGR,Bulgaria,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,302.1790309
+CHN,China (People’s Republic of),A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,16784.77192
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,97.15092551
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,82.21097758
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,79.38942871
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,166.3117391
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,116.5576062
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2010,2010,104.6635501
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2011,2011,118.9151437
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2012,2012,135.6608982
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2013,2013,184.3566788
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,184.1308578
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,299.1822212
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2016,2016,265.2423312
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2017,2017,300.5259221
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2018,2018,357.0754073
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2019,2019,472.3852559
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2020,2020,493.2402906
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2021,2021,359.1298746
+HRV,Croatia,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2022,2022,341.341254
+ROU,Romania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1993,1993,533.3540733
+ROU,Romania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,521.0427464
+ROU,Romania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,424.7472404
+ROU,Romania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,385.8348971
+ROU,Romania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,367.0356613
+ROU,Romania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,315.7419561
+ROU,Romania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,249.9078903
+ROU,Romania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,222.8405981
+ROU,Romania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,224.6099678
+ROU,Romania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,246.2864152
+ROU,Romania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,231.9848702
+ROU,Romania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,258.6407101
+ROU,Romania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,254.1204109
+ROU,Romania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,279.3164373
+ROU,Romania,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,310.6610205
+SGP,Singapore,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1994,1994,583.8510417
+SGP,Singapore,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1995,1995,749.8828456
+SGP,Singapore,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1996,1996,963.2169414
+SGP,Singapore,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1997,1997,1084.630996
+SGP,Singapore,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,1338.323422
+SGP,Singapore,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1999,1999,1408.03628
+SGP,Singapore,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2000,2000,1597.106127
+SGP,Singapore,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2001,2001,1698.286205
+SGP,Singapore,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2002,2002,1721.02441
+SGP,Singapore,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2003,2003,1827.374535
+SGP,Singapore,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2004,2004,1921.911008
+SGP,Singapore,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2005,2005,2329.37387
+SGP,Singapore,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2006,2006,2642.712913
+SGP,Singapore,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2007,2007,3457.89032
+SGP,Singapore,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,4486.744326
+SGP,Singapore,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,2693.152088
+TWN,Chinese Taipei,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,1998,1998,4273.036682
+CAN,Canada,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2015,2015,36.84941765
+ISR,Israel,A,Annual,B_MANUF,BERD performed in the manufacturing industry,PT_BERD,Percentage of business enterprise expenditure on R&D,_Z,Not applicable,_Z,Not applicable,2009,2009,27.99506488
+CAN,Canada,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2014,2014,4938.657727
+CAN,Canada,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2015,2015,5301.219508
+ISR,Israel,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2008,2008,2201.12477
+ISR,Israel,A,Annual,B_MANUF,BERD performed in the manufacturing industry,USD_PPP,"US dollars, PPP converted",V,Current prices,_Z,Not applicable,2009,2009,1976.24581

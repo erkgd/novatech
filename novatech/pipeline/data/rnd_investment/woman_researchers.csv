@@ -1,0 +1,753 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2002,2002,25.62351958
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2003,2003,25.25411475
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2004,2004,25.76531623
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2005,2005,26.26479316
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2006,2006,27.09139019
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2007,2007,27.37151341
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2008,2008,28.01306837
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2009,2009,28.49581201
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2010,2010,29.3029872
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2011,2011,29.21380835
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2012,2012,29.58017751
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2013,2013,29.60751276
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2014,2014,30.06707782
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2015,2015,30.24861558
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2016,2016,30.6528939
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,30.7437322
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2018,2018,30.76461492
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2019,2019,30.73170732
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2020,2020,31.09400412
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,31.75665719
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2022,2022,31.74979748
+BEL,Belgium,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,12221.0
+BEL,Belgium,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,12522.0
+BEL,Belgium,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,13635.0
+BEL,Belgium,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,14413.0
+BEL,Belgium,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,15098.0
+BEL,Belgium,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,15927.0
+BEL,Belgium,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,17597.0
+BEL,Belgium,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,18270.0
+BEL,Belgium,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,19748.0
+BEL,Belgium,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,21153.0
+BEL,Belgium,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,22285.77207
+BEL,Belgium,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,25148.0
+BEL,Belgium,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,27465.0
+BEL,Belgium,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,29932.0
+BEL,Belgium,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,33369.0
+CRI,Costa Rica,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,1982.0
+CRI,Costa Rica,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,2099.0
+CRI,Costa Rica,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,1935.0
+CRI,Costa Rica,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,1939.0
+CRI,Costa Rica,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,1861.0
+CRI,Costa Rica,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,1851.0
+CRI,Costa Rica,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,2002.0
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,7528.0
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,8395.0
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,8409.0
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,9024.0
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,8905.0
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,9730.18
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,10826.62
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,11294.6
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,12034.15
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,12613.07
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,12436.73
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,12197.97
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,12936.03
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,13101.67
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,14537.2
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,14814.61
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,15252.17
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,14971.42039
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,16004.81852
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,16461.0
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,17313.0
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,17992.0
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,18845.0
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,19708.0
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,19991.0
+DNK,Denmark,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,7661.0
+DNK,Denmark,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,27872.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,1850.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,1920.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,1969.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,2078.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,2168.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,2337.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,2636.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,3027.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,3013.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,3166.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,3249.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,3342.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,3358.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,3338.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,3399.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,3151.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,2981.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,3099.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,3199.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,3283.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,3678.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,3765.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,4045.0
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,4460.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,14834.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,15349.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,16808.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,16824.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,16958.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,17530.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,18247.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,18452.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,18286.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,17861.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,17818.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,17995.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,17479.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,17948.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,18677.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,19670.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,20472.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,21590.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,22309.0
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,23879.0
+FRA,France,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,82256.0
+FRA,France,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,101295.54
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,77449.0
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,86733.0
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,101639.0
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,121631.0
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,139879.0
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,153517.0
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,164094.0
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,173700.0
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,187231.0
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,202940.0
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,220203.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,9394.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,8489.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,7711.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,7361.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,7338.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,7328.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,7092.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,6649.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,7367.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,8129.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,7554.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,9537.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,9363.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,10039.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,10647.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,15366.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,17433.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,17713.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,19106.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,20161.0
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,19991.0
+ISL,Iceland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,1471.0
+IRL,Ireland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,13867.0
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,12545.0
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,12317.0
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,13009.0
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,16385.0
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,19930.0
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,22057.0
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,22613.0
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,25198.0
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,30174.0
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,33682.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,4542.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,4801.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,4536.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,5101.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,5658.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,5798.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,5926.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,6754.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,6954.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,7081.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,7203.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,9038.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,9255.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,9263.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,9734.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,8775.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,9151.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,9292.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,9407.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,9233.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,9534.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,9506.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,9569.0
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,9411.0
+LUX,Luxembourg,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,595.0
+MEX,Mexico,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,18256.37547
+NLD,Netherlands,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,45318.0
+NOR,Norway,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,7902.0
+NOR,Norway,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,8615.0
+POL,Poland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,71611.0
+POL,Poland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,73088.0
+POL,Poland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,73175.0
+POL,Poland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,71845.0
+POL,Poland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,78183.0
+POL,Poland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,79986.0
+POL,Poland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,80910.0
+SVN,Slovenia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,4549.0
+SVN,Slovenia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,5008.0
+SVN,Slovenia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,5303.0
+SVN,Slovenia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,5492.0
+SVN,Slovenia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,5604.0
+SVN,Slovenia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,5961.0
+SVN,Slovenia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,6320.0
+ESP,Spain,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,81599.0
+SWE,Sweden,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,24958.0
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,7530.0
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,8985.0
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,11555.0
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,13846.0
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,19540.0
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,23852.0
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,25294.0
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,27687.0
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,30989.0
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,31784.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,18255.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,17606.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,19317.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,23173.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,23663.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,25407.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,26738.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,28075.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,30239.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,32686.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,37401.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,38832.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,41528.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,44671.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,48984.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,56081.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,60179.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,66974.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,65750.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,71787.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,77341.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,80723.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,87463.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,95336.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,103040.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,114789.0
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,120698.0
+GBR,United Kingdom,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,201858.0
+ARG,Argentina,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,33967.0
+BGR,Bulgaria,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,11426.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,4641.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,4843.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,5404.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,4619.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,4595.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,4954.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,5424.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,5620.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,5879.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,5417.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,5440.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,5333.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,5246.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,5424.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,6183.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,6637.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,6840.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,7558.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,7852.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,8230.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,8439.0
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,8346.0
+ROU,Romania,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,11738.0
+RUS,Russia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,136431.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,5517.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,5938.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,6506.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,7346.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,7986.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,8665.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,9346.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,9798.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,10712.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,11103.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,11365.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,11949.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,12237.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,13055.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,13235.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,13170.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,13330.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,14238.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,14339.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,15086.0
+SGP,Singapore,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,16461.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,9700.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,11658.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,14152.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,15598.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,15730.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,16154.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,15844.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,16628.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,15794.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,17184.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,18724.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,20231.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,21471.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,23334.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,25591.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,27774.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,28401.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,28623.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,28597.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,29658.0
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,29303.0
+TWN,Chinese Taipei,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,13334.20532
+CRI,Costa Rica,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2014,2014,43.02148904
+CRI,Costa Rica,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2015,2015,41.62205037
+CRI,Costa Rica,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2016,2016,42.25813496
+CRI,Costa Rica,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,43.32960894
+CRI,Costa Rica,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2018,2018,43.99527187
+CRI,Costa Rica,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2020,2020,42.98653042
+CRI,Costa Rica,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,44.06779661
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1999,1999,26.09358752
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2000,2000,27.83026687
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2001,2001,28.78217415
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2002,2002,29.456504
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2003,2003,28.34091849
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2004,2004,28.49090592
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2005,2005,28.83843384
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2006,2006,28.46694705
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2007,2007,28.29005953
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2008,2008,28.51046583
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2009,2009,28.86073171
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2010,2010,28.09426966
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2011,2011,28.18184393
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2012,2012,27.49505782
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2013,2013,28.25225926
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2014,2014,27.18626246
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2015,2015,26.9451355
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2016,2016,26.65002737
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,26.76882101
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2018,2018,26.56456767
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2019,2019,27.18323128
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2020,2020,27.59805501
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,27.10106995
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2022,2022,27.68677475
+CZE,Czechia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2023,2023,28.06108842
+DNK,Denmark,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1999,1999,26.76612396
+DNK,Denmark,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2023,2023,37.97482152
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1998,1998,41.49842979
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1999,1999,42.07758054
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2000,2000,43.08533917
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2001,2001,43.26462628
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2002,2002,42.60168992
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2005,2005,40.75688873
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2006,2006,42.37260891
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2007,2007,44.34515089
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2008,2008,41.69665098
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2009,2009,42.47953844
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2010,2010,43.37204646
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2011,2011,43.70912896
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2012,2012,43.98742468
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2013,2013,44.417831
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2014,2014,44.02279497
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2015,2015,43.8796825
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2016,2016,43.55003652
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,42.19771242
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2018,2018,43.93627249
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2019,2019,42.44892682
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2020,2020,42.47603649
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,41.68050482
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2022,2022,41.28814943
+EST,Estonia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2023,2023,43.03773039
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2004,2004,28.96190867
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2005,2005,30.23078483
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2006,2006,31.55069172
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2007,2007,31.49405577
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2008,2008,30.72362311
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2009,2009,31.41752509
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2010,2010,31.9207407
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2011,2011,32.06311144
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2012,2012,32.24816591
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2013,2013,31.48977433
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2014,2014,32.09582996
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2015,2015,32.29076945
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2016,2016,32.5178598
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,33.1517021
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2018,2018,33.70387079
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2019,2019,33.74448886
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2020,2020,33.40077008
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,32.80407202
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2022,2022,33.58726909
+FIN,Finland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2023,2023,34.59822075
+FRA,France,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2014,2014,26.72369485
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2003,2003,19.50217813
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2005,2005,21.34950388
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2007,2007,23.2169126
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2009,2009,24.96315999
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2011,2011,26.79622996
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2013,2013,27.94861665
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2015,2015,28.00095558
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,27.87562688
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2019,2019,28.05404304
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,29.35781409
+DEU,Germany,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2023,2023,29.64487219
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1989,1989,27.763329
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1990,1990,28.05724484
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1991,1991,28.81216605
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1992,1992,30.53090004
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1993,1993,31.88771076
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1994,1994,32.71282532
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1995,1995,33.99971235
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1996,1996,32.45789602
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1997,1997,33.48788581
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1998,1998,34.52244447
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1999,1999,30.6960868
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2000,2000,34.21222557
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2001,2001,33.02529011
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2002,2002,33.7286655
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2003,2003,35.14789383
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2018,2018,27.95342914
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2019,2019,30.00981219
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2020,2020,28.48802612
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,29.30278212
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2022,2022,28.76198357
+HUN,Hungary,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2023,2023,29.83330597
+ISL,Iceland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2013,2013,43.83194279
+IRL,Ireland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,37.36350948
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1997,1997,9.061818287
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1998,1998,9.491627301
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1999,1999,9.667231437
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2000,2000,10.2423534
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2001,2001,11.13799829
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2002,2002,11.61579457
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2003,2003,11.41085224
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2004,2004,12.00024764
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2005,2005,12.85630289
+KOR,Korea,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2006,2006,13.12636887
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2000,2000,44.97029703
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2001,2001,47.00871438
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2002,2002,47.66207839
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2003,2003,48.34154663
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2004,2004,48.62495703
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2005,2005,48.6491022
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2006,2006,49.32989262
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2007,2007,50.42932875
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2008,2008,51.44252108
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2009,2009,51.00850022
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2010,2010,51.24501992
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2011,2011,52.06821062
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2012,2012,52.35616903
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2013,2013,51.22490737
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2014,2014,50.25037427
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2015,2015,50.74307523
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2016,2016,51.56655021
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,49.51244205
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2018,2018,48.99989582
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2019,2019,49.08298336
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2020,2020,49.06592558
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,48.47773981
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2022,2022,48.84884374
+LTU,Lithuania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2023,2023,49.04116727
+LUX,Luxembourg,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2007,2007,24.08906883
+MEX,Mexico,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,33.45024962
+NLD,Netherlands,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2022,2022,30.17116835
+NOR,Norway,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1997,1997,26.12749636
+NOR,Norway,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1999,1999,27.82532864
+POL,Poland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,38.11021527
+POL,Poland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2018,2018,37.90222628
+POL,Poland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2019,2019,37.60142235
+POL,Poland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2020,2020,36.57723246
+POL,Poland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,36.23592772
+POL,Poland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2022,2022,35.74985027
+POL,Poland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2023,2023,35.97055136
+SVN,Slovenia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,32.31053342
+SVN,Slovenia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2018,2018,32.54484014
+SVN,Slovenia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2019,2019,33.29984301
+SVN,Slovenia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2020,2020,33.63547281
+SVN,Slovenia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,34.41837612
+SVN,Slovenia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2022,2022,35.03379371
+SVN,Slovenia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2023,2023,35.93563428
+ESP,Spain,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2008,2008,37.47956053
+SWE,Sweden,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2007,2007,35.03172197
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1996,1996,20.02659574
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2000,2000,20.31426634
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2004,2004,26.73530773
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2008,2008,30.18267428
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2012,2012,32.41593258
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2015,2015,33.5622221
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,35.19997773
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2019,2019,35.70304843
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,37.41186981
+CHE,Switzerland,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2023,2023,36.75045672
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1997,1997,33.44815582
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1998,1998,32.56691515
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1999,1999,33.29369183
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2000,2000,34.32426828
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2001,2001,35.2180384
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2002,2002,35.6399394
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2003,2003,35.88030059
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2004,2004,36.40902607
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2005,2005,36.06062774
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2006,2006,36.27022348
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2007,2007,36.6816724
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2008,2008,36.48835308
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2009,2009,36.2892796
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2010,2010,35.7952178
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2011,2011,35.63716788
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2012,2012,36.15027106
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2013,2013,36.23123837
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2014,2014,36.89133213
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2015,2015,37.46011851
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2016,2016,37.93737614
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,37.90500836
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2018,2018,37.19713936
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2019,2019,37.44728403
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2020,2020,37.5295734
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,37.18392402
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2022,2022,37.32744969
+TUR,Türkiye,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2023,2023,37.35034086
+GBR,United Kingdom,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,38.74909778
+ARG,Argentina,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2009,2009,52.07665772
+BGR,Bulgaria,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2023,2023,48.64404615
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2002,2002,41.67564655
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2003,2003,42.2452896
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2004,2004,41.12946191
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2005,2005,44.55483747
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2006,2006,44.0640583
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2007,2007,44.59447295
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2008,2008,45.52245069
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2009,2009,46.415593
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2010,2010,46.93062984
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2011,2011,47.29352191
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2012,2012,47.71092791
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2013,2013,47.75250716
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2014,2014,48.90919262
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2015,2015,48.91333754
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2016,2016,47.74148714
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,48.41698278
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2018,2018,49.00415532
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2019,2019,48.28467386
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2020,2020,48.99232545
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,48.75881273
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2022,2022,48.44153608
+HRV,Croatia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2023,2023,49.05660377
+ROU,Romania,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2011,2011,46.05123779
+RUS,Russia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2018,2018,39.22076503
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2001,2001,36.04206146
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2003,2003,37.96528479
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2004,2004,38.24761493
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2005,2005,39.72393419
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2006,2006,39.73125205
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2007,2007,40.30036922
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2008,2008,39.65461144
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2009,2009,40.75789887
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2010,2010,41.6717237
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2011,2011,42.26994318
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2012,2012,43.7190623
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2013,2013,44.04266899
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2014,2014,44.28927989
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2015,2015,44.97947067
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2016,2016,45.08553408
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,44.91267788
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2018,2018,45.68574462
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2019,2019,46.16463985
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2020,2020,46.57036772
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,46.98520326
+ZAF,South Africa,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2022,2022,47.61076901
+TWN,Chinese Taipei,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1998,1998,20.37835938
+TWN,Chinese Taipei,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1999,1999,19.81240229
+TWN,Chinese Taipei,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2000,2000,18.31967579
+TWN,Chinese Taipei,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2001,2001,18.20631214
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,5901.0
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,8192.0
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,10427.0
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,12541.0
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,14172.0
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,16877.0
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,19020.0
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,21145.0
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,23020.0
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,25144.0
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,28319.0
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,30086.0
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,32693.0
+CHL,Chile,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,3062.0
+GRC,Greece,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,16609.0
+ITA,Italy,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,65431.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,85207.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,88674.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,96133.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,98690.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,102948.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,108547.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,114942.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,116106.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,121141.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,123181.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,124686.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,127836.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,130603.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,136206.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,138420.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,144126.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,150545.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,154964.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,158927.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,166304.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,175419.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,183276.0
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,182769.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,1836.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,1719.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,1759.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,1770.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,2021.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,3033.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,3050.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,3159.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,2926.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,2972.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,2963.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,3418.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,4101.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,4071.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,3312.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,3313.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,3929.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,4222.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,3871.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,4133.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,3993.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,3861.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,3919.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,3770.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,3908.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,4198.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,4555.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,4505.0
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,4207.0
+PRT,Portugal,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,35557.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,6086.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,6543.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,7152.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,7268.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,7856.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,8188.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,8383.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,9272.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,10192.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,10530.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,10595.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,10437.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,10657.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,10293.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,11068.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,11259.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,11843.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,11837.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,11808.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,12239.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,12358.0
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,12742.0
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1998,1998,18.79059992
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2002,2002,20.70935612
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2004,2004,23.62952387
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2006,2006,25.28580358
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2007,2007,26.44523232
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2009,2009,28.4407071
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2011,2011,28.98992516
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2013,2013,29.59495017
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2015,2015,29.49353628
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,30.0592961
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2019,2019,30.39204113
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,31.25168796
+AUT,Austria,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2023,2023,32.05258927
+BEL,Belgium,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2015,2015,34.11795032
+CHL,Chile,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,33.25497385
+GRC,Greece,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2011,2011,36.7138973
+ITA,Italy,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2016,2016,35.19385099
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2001,2001,10.74897281
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2002,2002,11.20719291
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2003,2003,11.57468891
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2004,2004,11.88357492
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2005,2005,11.94429523
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2006,2006,12.40976803
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2007,2007,13.01152611
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2008,2008,13.03581914
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2009,2009,13.6214343
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2010,2010,13.77650877
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2011,2011,13.96754059
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2012,2012,14.41108732
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2013,2013,14.63493074
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2014,2014,14.69842048
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2015,2015,15.25364894
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2016,2016,15.70470457
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,16.17511174
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2018,2018,16.56203442
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2019,2019,16.86800824
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2020,2020,17.47393683
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,17.83431137
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2022,2022,18.2567092
+JPN,Japan,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2023,2023,18.47601602
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1995,1995,45.21053928
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1996,1996,46.3592233
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1997,1997,46.68259023
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1998,1998,47.16227018
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,1999,1999,49.12493923
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2000,2000,49.58312898
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2001,2001,52.72255834
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2002,2002,51.77839698
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2003,2003,53.07455106
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2004,2004,52.83555556
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2005,2005,51.54836465
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2006,2006,47.47222222
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2007,2007,52.42234437
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2008,2008,54.66630858
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2009,2009,52.37191651
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2010,2010,50.83627436
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2011,2011,53.26013285
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2012,2012,52.808005
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2013,2013,51.97368421
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2014,2014,52.05945333
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2015,2015,51.01571483
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2016,2016,52.17567568
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,52.22547974
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2018,2018,50.67885468
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2019,2019,50.59554635
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2020,2020,50.01191327
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,49.81953407
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2022,2022,50.65212503
+LVA,Latvia,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2023,2023,48.77681159
+PRT,Portugal,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2013,2013,45.41703921
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2002,2002,39.55801105
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2003,2003,40.61956792
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2004,2004,41.2124006
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2005,2005,41.46981627
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2006,2006,41.75170068
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2007,2007,42.26064516
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2008,2008,42.30846876
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2009,2009,42.46976915
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2010,2010,42.38014055
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2011,2011,42.61260168
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2012,2012,42.26335315
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2013,2013,42.7028354
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2014,2014,42.49202552
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2015,2015,42.19134284
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2016,2016,41.42215569
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2017,2017,41.91578869
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2018,2018,41.18588072
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2019,2019,41.02804062
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2020,2020,41.14859214
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2021,2021,40.74234354
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2022,2022,39.9728296
+SVK,Slovak Republic,A,Annual,T_WRS,Woman researchers,PT_RSH,Percentage of researchers,_Z,Not applicable,_Z,Not applicable,2023,2023,39.48069654

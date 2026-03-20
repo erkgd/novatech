@@ -1,0 +1,810 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+AUS,Australia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,6627.569344
+AUS,Australia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,6537.334989
+AUS,Australia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,6605.78896
+AUS,Australia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,6856.786852
+AUS,Australia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,7107.161142
+AUS,Australia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,7283.594603
+AUS,Australia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,7490.620834
+AUS,Australia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,7820.739285
+AUS,Australia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,8116.434124
+AUS,Australia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,8053.741979
+AUS,Australia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,7902.463197
+AUS,Australia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,7873.434098
+AUS,Australia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,8023.504069
+AUS,Australia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,14853.02793
+AUT,Austria,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,3462.538394
+AUT,Austria,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,3423.72696
+AUT,Austria,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,3414.180507
+AUT,Austria,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,3409.578029
+AUT,Austria,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,3416.524547
+AUT,Austria,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,3419.345773
+AUT,Austria,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,3432.528492
+AUT,Austria,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,3444.921669
+AUT,Austria,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,3489.315068
+AUT,Austria,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,3560.207801
+AUT,Austria,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,3604.172996
+AUT,Austria,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,3620.388423
+AUT,Austria,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,3600.805672
+AUT,Austria,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,3600.070892
+BEL,Belgium,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,4465.7
+BEL,Belgium,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,5092.4
+BEL,Belgium,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,5108.9
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,11489.19488
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,11110.40545
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,11202.17996
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,11484.27879
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,11885.6674
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,12228.63834
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,12599.20343
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,13021.75867
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,13334.26132
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,13410.49204
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,13179.62762
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,13050.58652
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,13156.75541
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,13413.35755
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,13626.07563
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,13766.67369
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,14036.08
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,14352.05
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,14729.22
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,15065.465
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,15204.855
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,15579.245
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,15917.695
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,16179.225
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,16426.295
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,16672.89
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,17006.56
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,17249.955
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,16999.685
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,17372.215
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,17651.855
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,17873.36
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,18116.63
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,18166.715
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,18329.815
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,18481.83
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,18897.075
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,19249.0
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,19678.055
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,17716.895
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,19179.56
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,20095.405
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,20772.775
+CAN,Canada,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,21151.88
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,3792.089773
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,3935.818711
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,4171.030292
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,4393.9547
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,4484.611314
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,4562.257982
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,4784.459615
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,5064.896249
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,5105.887908
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,5166.807501
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,5242.595604
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,5358.962352
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,5474.399818
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,5410.382618
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,5505.066121
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,5568.154038
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,5670.478304
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,5892.47343
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,6042.707341
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,6276.886386
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,6385.612371
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,6562.382444
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,6752.265717
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,6707.969946
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,7362.597435
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,7730.69633
+CHL,Chile,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,7873.909
+CRI,Costa Rica,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,1837.449
+CZE,Czechia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,5216.319343
+CZE,Czechia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,5030.432488
+CZE,Czechia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,4884.229343
+CZE,Czechia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,5015.522639
+CZE,Czechia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,5071.412219
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,2475.755
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,2486.923
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,2488.7
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,2524.681
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,2583.414
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,2646.555
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,2666.533
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,2653.699
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,2645.218
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,2634.085
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,2608.535
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,2587.473
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,2545.276
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,2595.821
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,2612.018
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,2637.969
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,2674.415
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,2712.123
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,2734.769
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,2755.149
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,2782.473
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,2784.2
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,2758.653
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,2744.153
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,2783.163
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,2845.937
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,2912.41
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,2948.868
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,2856.328
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,2789.862
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,2786.628
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,2767.154
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,2768.254
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,2786.2
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,2827.15
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,2873.406
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,2916.64
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,2961.805
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,3004.186
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,2970.846
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,3038.181
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,3161.156
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,3195.965
+DNK,Denmark,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,3217.364
+EST,Estonia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,807.2
+EST,Estonia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,759.1
+EST,Estonia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,698.8
+EST,Estonia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,675.4
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,2398.8
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,2413.7
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,2406.3
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,2414.2
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,2425.8
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,2416.5
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,2440.7
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,2448.7
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,2476.7
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,2468.4
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,2331.7
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,2176.1
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,2051.1
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,2017.5
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,2058.7
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,2093.5
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,2164.6
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,2207.8
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,2253.3
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,2299.8
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,2335.5
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,2364.4
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,2370.0
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,2382.5
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,2418.9
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,2464.4
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,2518.9
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,2575.1
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,2509.8
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,2491.0
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,2528.7
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,2544.2
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,2523.8
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,2510.0
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,2518.0
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,2532.0
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,2547.3
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,2613.6
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,2652.1
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,2590.0
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,2649.7
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,2742.8
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,2768.6
+FIN,Finland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,2739.0
+FRA,France,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,30395.0
+FRA,France,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,30623.0
+DEU,Germany,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,38873.0
+DEU,Germany,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,45629.0
+DEU,Germany,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,45935.0
+DEU,Germany,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,45987.0
+GRC,Greece,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,4983.638
+GRC,Greece,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,5044.043
+GRC,Greece,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,5105.691
+HUN,Hungary,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,4764.215
+IRL,Ireland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,1593.113
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,1579.668917
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,1601.325857
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,1643.234963
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,1701.064846
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,1710.078816
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,1746.01763
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,1853.365814
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,1931.564927
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,2050.034243
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,2190.745821
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,2310.443731
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,2408.661591
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,2452.774236
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,2516.879771
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,2590.18309
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,2684.366346
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,2684.285722
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,2688.318287
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,2716.23879
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,2774.493352
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,2869.994749
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,2960.9174
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,3090.966947
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,3208.376335
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,3264.856484
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,3365.634874
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,3480.578609
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,3631.653212
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,3738.399184
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,3853.521531
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,3937.457752
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,4031.96933
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,4129.006107
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,4205.127361
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,4266.621017
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,4164.609366
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,4221.305423
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,4486.958659
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,4621.256356
+ISR,Israel,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,4650.625794
+ITA,Italy,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,21188.98846
+ITA,Italy,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,21232.34731
+ITA,Italy,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,21300.80867
+ITA,Italy,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,21299.61804
+ITA,Italy,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,21501.23178
+ITA,Italy,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,21649.16784
+ITA,Italy,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,21698.57908
+ITA,Italy,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,21931.44691
+ITA,Italy,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,22081.16892
+ITA,Italy,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,22433.00077
+ITA,Italy,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,22852.79787
+ITA,Italy,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,22686.80388
+ITA,Italy,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,22077.39859
+ITA,Italy,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,21714.15652
+JPN,Japan,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,59408.66641
+JPN,Japan,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,59894.1233
+JPN,Japan,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,60800.71153
+JPN,Japan,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,61007.75939
+JPN,Japan,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,61338.43293
+JPN,Japan,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,61652.01999
+JPN,Japan,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,61896.25606
+JPN,Japan,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,62614.89307
+JPN,Japan,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,63537.56269
+JPN,Japan,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,64597.92919
+JPN,Japan,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,65911.57755
+JPN,Japan,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,66655.34173
+JPN,Japan,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,66907.6185
+JPN,Japan,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,68896.77261
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,14047.43807
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,14404.1365
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,14530.33594
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,14454.23627
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,14996.13389
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,15532.03152
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,16382.52777
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,16898.4255
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,17590.62245
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,18116.62013
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,18709.61751
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,19019.11615
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,19245.51515
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,19861.61243
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,20433.60991
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,20873.40797
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,21237.00637
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,19952.81203
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,20310.41046
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,21172.90665
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,21613.90471
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,22231.90198
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,22221.90203
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,22681.9
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,22831.0
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,23188.1
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,23561.1
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,23774.8
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,23687.6
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,24032.8
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,24526.5
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,24954.8
+KOR,Korea,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,28575.89321
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,930.19
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,935.355
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,976.994
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,973.379
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,955.917
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,923.688
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,938.697
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,952.321
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,958.281
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,960.619
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,969.15
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,1024.945
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,1064.074
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,1055.068
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,903.723
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,843.505
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,856.224
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,868.633
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,888.632
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,876.632
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,889.0
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,886.298
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,885.986
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,903.88
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,922.191
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,915.93
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,904.312
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,906.068
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,907.418
+LVA,Latvia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,898.997
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,1483.176
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,1497.106
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,1506.2
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,1494.427
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,1461.517
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,1400.218
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,1348.316
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,1396.729
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,1428.916
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,1413.22
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,1423.965
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,1420.03
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,1448.962
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,1429.997
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,1320.688
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,1250.516
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,1257.37
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,1281.19
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,1298.742
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,1325.234
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,1343.869
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,1374.294
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,1364.44
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,1383.184
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,1390.436
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,1368.884
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,1386.615
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,1454.983
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,1475.804
+LTU,Lithuania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,1501.382
+LUX,Luxembourg,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,516.026
+MEX,Mexico,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,32453.755
+MEX,Mexico,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,33601.38919
+MEX,Mexico,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,34802.35763
+MEX,Mexico,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,35311.27429
+MEX,Mexico,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,33830.51755
+MEX,Mexico,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,35632.17412
+MEX,Mexico,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,37241.17162
+MEX,Mexico,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,39085.84335
+MEX,Mexico,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,40027.06072
+MEX,Mexico,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,41234.2669
+MEX,Mexico,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,40769.79905
+MEX,Mexico,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,40150.54975
+MEX,Mexico,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,40038.2576
+MEX,Mexico,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,41277.03504
+MEX,Mexico,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,59294.14028
+NLD,Netherlands,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,10166.0
+NLD,Netherlands,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,10266.0
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,1524.467834
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,1537.566966
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,1522.097954
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,1563.563417
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,1618.422895
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,1611.827847
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,1617.056204
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,1565.27057
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,1517.468447
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,1484.197213
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,1500.582671
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,1458.806009
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,1473.565428
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,1549.864122
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,1610.152598
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,1665.437881
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,1667.564238
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,1709.841219
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,1763.875704
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,1759.74807
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,1806.027605
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,1860.18717
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,1911.720058
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,1973.884731
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,2058.688853
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,2104.843309
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,2126.982438
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,2178.265167
+NZL,New Zealand,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,2906.678065
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,1961.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,1962.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,1958.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,1973.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,2028.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,2094.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,2138.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,2126.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,2066.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,2048.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,2029.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,2024.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,2040.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,2069.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,2112.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,2156.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,2221.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,2280.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,2301.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,2315.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,2317.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,2319.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,2285.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,2292.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,2319.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,2396.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,2490.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,2570.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,2559.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,2552.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,2589.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,2642.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,2672.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,2700.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,2710.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,2717.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,2748.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,2792.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,2836.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,2792.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,2824.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,2929.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,2968.0
+NOR,Norway,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,2984.0
+POL,Poland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,13606.1
+POL,Poland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,15370.3
+POL,Poland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,16798.9
+POL,Poland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,17404.9
+PRT,Portugal,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,5191.78
+PRT,Portugal,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,5274.758
+SVK,Slovak Republic,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,2481.681784
+SVK,Slovak Republic,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,2176.549811
+SVK,Slovak Republic,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,2203.495808
+SVK,Slovak Republic,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,2124.174815
+SVK,Slovak Republic,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,2103.093817
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,922.449
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,904.166
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,887.682
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,886.742
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,900.398
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,914.743
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,919.972
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,932.641
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,929.248
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,934.366
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,929.843
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,944.458
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,976.107
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,1000.516
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,984.12
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,963.411
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,947.238
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,938.58
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,928.02
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,931.892
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,944.092
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,961.588
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,989.529
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,1020.881
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,1045.706
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,1038.441
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,1051.921
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,1082.59
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,1098.666
+SVN,Slovenia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,1103.879
+ESP,Spain,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,20773.6
+ESP,Spain,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,21399.2
+ESP,Spain,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,21873.6
+SWE,Sweden,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,4337.178855
+SWE,Sweden,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,4329.03583
+SWE,Sweden,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,4338.909248
+SWE,Sweden,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,4375.043923
+SWE,Sweden,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,4420.135926
+SWE,Sweden,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,4447.41506
+SWE,Sweden,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,4482.939008
+SWE,Sweden,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,4544.520637
+SWE,Sweden,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,4610.784506
+SWE,Sweden,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,4653.331813
+SWE,Sweden,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,4583.607159
+SWE,Sweden,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,4379.624375
+CHE,Switzerland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,3248.181767
+CHE,Switzerland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,3264.538959
+CHE,Switzerland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,3264.767534
+CHE,Switzerland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,3296.477388
+CHE,Switzerland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,3362.785369
+CHE,Switzerland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,3439.073482
+CHE,Switzerland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,3523.966264
+CHE,Switzerland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,3615.697267
+CHE,Switzerland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,3712.85694
+CHE,Switzerland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,3830.306709
+CHE,Switzerland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,4037.462381
+CHE,Switzerland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,3978.437671
+CHE,Switzerland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,3945.842943
+CHE,Switzerland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,3918.42792
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,14066.80877
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,14210.75857
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,14351.28099
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,14567.20569
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,14807.97887
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,15075.31421
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,15412.91077
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,15641.68813
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,16041.8343
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,16312.59702
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,16955.23006
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,17102.60724
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,16280.03695
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,17570.44409
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,18067.41364
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,18588.37482
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,18597.8001
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,19089.62859
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,19320.11964
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,18919.97347
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,18913.55001
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,18855.95303
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,18707.99946
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,26468.13027
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,28524.15672
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,30438.804
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,31351.90536
+TUR,Türkiye,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,32294.32308
+GBR,United Kingdom,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1981,1981,24177.95988
+GBR,United Kingdom,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1982,1982,23739.20034
+GBR,United Kingdom,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1983,1983,23693.01512
+GBR,United Kingdom,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1984,1984,24225.9925
+GBR,United Kingdom,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1985,1985,24480.01118
+GBR,United Kingdom,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1986,1986,24561.29716
+GBR,United Kingdom,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1987,1987,25119.21455
+GBR,United Kingdom,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1988,1988,26017.97883
+GBR,United Kingdom,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1989,1989,26757.86597
+GBR,United Kingdom,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,26881.64234
+GBR,United Kingdom,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,26103.88333
+GBR,United Kingdom,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,25521.94962
+GBR,United Kingdom,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,25329.81913
+GBR,United Kingdom,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,25529.33926
+USA,United States,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,163435.8147
+BGR,Bulgaria,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,3518.677
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,647490.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,654910.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,661520.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,668080.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,674550.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,680650.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,689500.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,698200.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,706370.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,713940.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,720850.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,727970.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,732800.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,737360.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,742640.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,746470.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,749780.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,753210.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,755640.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,758280.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,761050.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,761960.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,762540.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,763010.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,763490.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,763200.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,762450.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,760580.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,757820.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,754470.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,750640.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,746520.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,733510.0
+CHN,China (People’s Republic of),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,740410.0
+HRV,Croatia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,1627.218154
+HRV,Croatia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,1703.037391
+HRV,Croatia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,1806.899145
+ROU,Romania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,9573.9
+ROU,Romania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,8471.1
+ROU,Romania,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,8627.3
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,58464.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,62945.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,65070.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,65123.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,66659.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,66339.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,67319.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,68339.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,69169.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,70770.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,71003.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,69410.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,69934.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,70857.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,71545.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,71391.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,71539.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,72324.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,72393.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,72316.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,72532.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,71933.0
+RUS,Russia,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,70601.0
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1990,1990,1478.6
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,1531.0
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,1571.3
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,1642.1
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,1714.2
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,1823.2
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,1925.8
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,2046.1
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,2022.7
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,2062.6
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,2171.1
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,2171.0
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,2148.1
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,2135.2
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,2206.6
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,2319.9
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,2495.9
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,2730.8
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,2952.2
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,2989.7
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,3105.6
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,3228.2
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,3357.4
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,3493.6
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,3623.6
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,3656.0
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,3673.1
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,3669.4
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,3714.8
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,3784.3
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,3603.3
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,3629.5
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,3889.8
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,3986.4
+SGP,Singapore,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,4046.2
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,7951.643809
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,8083.448556
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,9298.899522
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,9220.015565
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,9388.166763
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,10368.53555
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,12107.45765
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,12076.45904
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,11965.04144
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,11812.42975
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,12043.8375
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,12768.85871
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,13418.80723
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,13467.26083
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,14584.86104
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,14193.82421
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,13787.97615
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,14070.05014
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,14424.88921
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,14865.62784
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,15146.30354
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,15740.73251
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,15780.44197
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,16168.66349
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,16393.52497
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,16349.85476
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,15061.29781
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,14690.76
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,15543.99059
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,16501.61181
+ZAF,South Africa,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,16855.27449
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,8439.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,8632.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,8745.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,8939.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,9045.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,9068.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,9176.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,9289.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,9385.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,9491.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,9383.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,9454.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,9573.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,9786.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,9942.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,10111.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,10294.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,10403.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,10279.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,10493.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,10709.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,10860.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,10967.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,11079.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,11198.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,11267.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,11352.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,11434.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,11500.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,11504.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,11447.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,11418.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,11528.0
+TWN,Chinese Taipei,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,11595.0
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,131.3
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,132.0
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,131.8
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,131.7
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,135.7
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,135.5
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,138.7
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,140.8
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,144.3
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,148.4
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,150.0
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,148.0
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,149.1
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,150.1
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,161.6
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,170.3
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,178.1
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,179.3
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,164.6
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,162.5
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,164.3
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,167.4
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,171.3
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,175.5
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,180.5
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,188.7
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,196.7
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,202.6
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,202.4
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,192.8
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,195.5
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,209.4
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,218.3
+ISL,Iceland,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,223.1
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1991,1991,181790.4899
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1992,1992,180273.0611
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1993,1993,177579.8933
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1994,1994,177083.8611
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,178264.171
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1996,1996,178989.823
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1997,1997,180462.705
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1998,1998,182727.161
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1999,1999,184661.979
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2000,2000,187426.367
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2001,2001,188755.352
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2002,2002,188439.814
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2003,2003,189053.976
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2004,2004,189950.366
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2005,2005,191884.924
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2006,2006,195523.7
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2007,2007,199551.767
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2008,2008,201499.318
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2009,2009,197855.872
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2010,2010,196017.818
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2011,2011,196083.827
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2012,2012,195569.44
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2013,2013,194852.064
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2014,2014,196609.985
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2015,2015,198467.141
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2016,2016,201063.47
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2017,2017,204310.581
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2018,2018,207285.7239
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2019,2019,209887.192
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2020,2020,207075.886
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2021,2021,210378.4274
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2022,2022,214885.7207
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2023,2023,217414.9675
+EU27_2020,European Union (27 countries from 01/02/2020),A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,2024,2024,219173.1287
+OECD,OECD,A,Annual,TOT_EMP,Total employment,PS,Persons,_Z,Not applicable,_Z,Not applicable,1995,1995,492550.374

@@ -1,0 +1,355 @@
+REF_AREA_code,REF_AREA_label,FREQ_code,FREQ_label,MEASURE_code,MEASURE_label,UNIT_MEASURE_code,UNIT_MEASURE_label,PRICE_BASE_code,PRICE_BASE_label,TRANSFORMATION_code,TRANSFORMATION_label,TIME_PERIOD_code,TIME_PERIOD_label,value
+AUS,Australia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.20277305
+AUS,Australia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.22917086
+AUT,Austria,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1981,1981,0.435832183
+AUT,Austria,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1982,1982,0.45917226
+AUT,Austria,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1983,1983,0.47511832
+AUT,Austria,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1984,1984,0.498635599
+AUT,Austria,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1985,1985,0.51341015
+AUT,Austria,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1986,1986,0.528560871
+AUT,Austria,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1987,1987,0.541441626
+AUT,Austria,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1988,1988,0.549708653
+AUT,Austria,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1989,1989,0.566006201
+AUT,Austria,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1990,1990,0.582984578
+AUT,Austria,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,0.604216127
+AUT,Austria,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,0.625237369
+AUT,Austria,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1993,1993,0.642475692
+AUT,Austria,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1994,1994,0.658697837
+AUT,Austria,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.206710971
+BEL,Belgium,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2009,2009,0.831461477
+BEL,Belgium,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2023,2023,1.147230669
+BEL,Belgium,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.169529454
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1981,1981,0.38664612
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1982,1982,0.4239171
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1983,1983,0.44763323
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1984,1984,0.46527258
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1985,1985,0.48206263
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1986,1986,0.50144581
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1987,1987,0.52137521
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1988,1988,0.54192151
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1989,1989,0.56447039
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1990,1990,0.58665682
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,0.60730734
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,0.61847367
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1993,1993,0.6292138
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1994,1994,0.63935695
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1995,1995,0.64751218
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1996,1996,0.65508923
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1997,1997,0.66499809
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1998,1998,0.67411494
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1999,1999,0.68319781
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2000,2000,0.70018639
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2001,2001,0.71480606
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2002,2002,0.73144208
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2003,2003,0.74205926
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2004,2004,0.75533779
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2005,2005,0.76987798
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2006,2006,0.78748267
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2007,2007,0.80601701
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2008,2008,0.82628619
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2009,2009,0.83272548
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2010,2010,0.84314766
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2011,2011,0.86197655
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2012,2012,0.87641012
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2013,2013,0.88982834
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2014,2014,0.91146456
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2015,2015,0.92491578
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2016,2016,0.93512784
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2017,2017,0.94788692
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2018,2018,0.96159034
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2019,2019,0.97954433
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2020,2020,1.0
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2021,2021,1.03794654
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2022,2022,1.10393818
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2023,2023,1.1420513
+CAN,Canada,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.18087602
+CHL,Chile,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1986,1986,0.091165331
+CHL,Chile,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1987,1987,0.11357408
+CHL,Chile,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1988,1988,0.137940208
+CHL,Chile,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1989,1989,0.155036327
+CHL,Chile,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1990,1990,0.187969689
+CHL,Chile,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,0.227854154
+CHL,Chile,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,0.254675458
+CHL,Chile,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1993,1993,0.281772525
+CHL,Chile,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1994,1994,0.317277628
+CHL,Chile,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1995,1995,0.346858677
+CHL,Chile,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.387491773
+COL,Colombia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2023,2023,1.325050122
+CRI,Costa Rica,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2022,2022,1.088036205
+CRI,Costa Rica,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2023,2023,1.087079576
+CRI,Costa Rica,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.08759166
+CRI,Costa Rica,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.097510311
+CZE,Czechia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1990,1990,0.21139464
+CZE,Czechia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,0.287903409
+CZE,Czechia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,0.32348039
+CZE,Czechia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1993,1993,0.391439747
+CZE,Czechia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1994,1994,0.43975111
+CZE,Czechia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.304411956
+DNK,Denmark,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.156052796
+EST,Estonia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1993,1993,0.14401419
+EST,Estonia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1994,1994,0.2011432
+EST,Estonia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.414354558
+FIN,Finland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.152118559
+FRA,France,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2023,2023,1.094805681
+FRA,France,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.117660841
+DEU,Germany,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,0.65405555
+DEU,Germany,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2022,2022,1.092828862
+DEU,Germany,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2023,2023,1.165951395
+DEU,Germany,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.202215718
+GRC,Greece,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2022,2022,1.079790514
+GRC,Greece,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2023,2023,1.143223484
+GRC,Greece,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.179263716
+HUN,Hungary,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.498826292
+ISL,Iceland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1981,1981,0.02273907
+ISL,Iceland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1982,1982,0.034937758
+ISL,Iceland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1983,1983,0.061946415
+ISL,Iceland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1984,1984,0.078598083
+ISL,Iceland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1985,1985,0.10381592
+ISL,Iceland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1986,1986,0.129340335
+ISL,Iceland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1987,1987,0.155139191
+ISL,Iceland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1988,1988,0.191031098
+ISL,Iceland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1989,1989,0.234716878
+ISL,Iceland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1990,1990,0.270327072
+ISL,Iceland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,0.292940856
+ISL,Iceland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,0.303045234
+ISL,Iceland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1993,1993,0.308596561
+ISL,Iceland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1994,1994,0.316630493
+ISL,Iceland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.346237529
+IRL,Ireland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1981,1981,0.291981411
+IRL,Ireland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1982,1982,0.336310494
+IRL,Ireland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1983,1983,0.372325575
+IRL,Ireland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1984,1984,0.396077234
+IRL,Ireland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1985,1985,0.416619097
+IRL,Ireland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1986,1986,0.44390638
+IRL,Ireland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1987,1987,0.453660829
+IRL,Ireland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1988,1988,0.468388078
+IRL,Ireland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1989,1989,0.494251365
+IRL,Ireland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1990,1990,0.49064736
+IRL,Ireland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,0.499485863
+IRL,Ireland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,0.513532502
+IRL,Ireland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1993,1993,0.540111674
+IRL,Ireland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1994,1994,0.549264037
+IRL,Ireland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.210140953
+ISR,Israel,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1981,1981,0.000997288
+ISR,Israel,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1982,1982,0.002266281
+ISR,Israel,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1983,1983,0.005663912
+ISR,Israel,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1984,1984,0.027456967
+ISR,Israel,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1985,1985,0.10009072
+ISR,Israel,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1986,1986,0.150296158
+ISR,Israel,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1987,1987,0.180624227
+ISR,Israel,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1988,1988,0.215241271
+ISR,Israel,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1989,1989,0.255497559
+ISR,Israel,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1990,1990,0.296203599
+ISR,Israel,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,0.355828701
+ISR,Israel,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,0.398734981
+ISR,Israel,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1993,1993,0.442955677
+ISR,Israel,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1994,1994,0.498493148
+ISR,Israel,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.207180564
+ITA,Italy,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1981,1981,0.213277159
+ITA,Italy,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1982,1982,0.250687999
+ITA,Italy,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1983,1983,0.288533712
+ITA,Italy,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1984,1984,0.319585264
+ITA,Italy,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1985,1985,0.348906069
+ITA,Italy,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1986,1986,0.375033613
+ITA,Italy,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1987,1987,0.397570444
+ITA,Italy,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1988,1988,0.424010479
+ITA,Italy,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1989,1989,0.450288053
+ITA,Italy,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1990,1990,0.490427016
+ITA,Italy,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,0.5276079
+ITA,Italy,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,0.550654423
+ITA,Italy,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1993,1993,0.572052589
+ITA,Italy,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1994,1994,0.5923174
+ITA,Italy,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.158925669
+JPN,Japan,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1981,1981,0.945326339
+JPN,Japan,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1982,1982,0.961959574
+JPN,Japan,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1983,1983,0.970816823
+JPN,Japan,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1984,1984,0.984695677
+JPN,Japan,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1985,1985,0.997108954
+JPN,Japan,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1986,1986,1.013182618
+JPN,Japan,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1987,1987,1.01152317
+JPN,Japan,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1988,1988,1.01769133
+JPN,Japan,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1989,1989,1.038747773
+JPN,Japan,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1990,1990,1.065385464
+JPN,Japan,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,1.096330341
+JPN,Japan,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,1.114718756
+JPN,Japan,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1993,1993,1.120609049
+JPN,Japan,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.07267043
+JPN,Japan,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.100264491
+KOR,Korea,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2023,2023,1.070420633
+LVA,Latvia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.279076076
+LTU,Lithuania,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.451632135
+LUX,Luxembourg,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1981,1981,0.309468781
+LUX,Luxembourg,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1982,1982,0.342926629
+LUX,Luxembourg,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1983,1983,0.366309751
+LUX,Luxembourg,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1984,1984,0.382454801
+LUX,Luxembourg,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1985,1985,0.394282158
+LUX,Luxembourg,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1986,1986,0.393951855
+LUX,Luxembourg,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1987,1987,0.394200152
+LUX,Luxembourg,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1988,1988,0.405144872
+LUX,Luxembourg,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1989,1989,0.421435682
+LUX,Luxembourg,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1990,1990,0.432027992
+LUX,Luxembourg,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,0.43990317
+LUX,Luxembourg,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,0.45630749
+LUX,Luxembourg,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1993,1993,0.483561688
+LUX,Luxembourg,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1994,1994,0.500691243
+LUX,Luxembourg,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.307889159
+MEX,Mexico,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2022,2022,1.114168002
+MEX,Mexico,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2023,2023,1.164117443
+NLD,Netherlands,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1981,1981,0.502513711
+NLD,Netherlands,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1982,1982,0.525748213
+NLD,Netherlands,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1983,1983,0.533051236
+NLD,Netherlands,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1984,1984,0.545349306
+NLD,Netherlands,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1985,1985,0.550071396
+NLD,Netherlands,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1986,1986,0.551235898
+NLD,Netherlands,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1987,1987,0.545460961
+NLD,Netherlands,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1988,1988,0.549931766
+NLD,Netherlands,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1989,1989,0.557344501
+NLD,Netherlands,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1990,1990,0.56603821
+NLD,Netherlands,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,0.58368245
+NLD,Netherlands,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,0.598249615
+NLD,Netherlands,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1993,1993,0.60780632
+NLD,Netherlands,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1994,1994,0.620343794
+NLD,Netherlands,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.266593544
+NZL,New Zealand,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.190020866
+NZL,New Zealand,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.221042761
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1981,1981,0.2474522
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1982,1982,0.27442281
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1983,1983,0.29643348
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1984,1984,0.31443168
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1985,1985,0.33486692
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1986,1986,0.35822227
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1987,1987,0.38994251
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1988,1988,0.41416896
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1989,1989,0.43184665
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1990,1990,0.4445447
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,0.4568533
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,0.46428409
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1993,1993,0.47402061
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1994,1994,0.48002603
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1995,1995,0.49432691
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1996,1996,0.50392196
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1997,1997,0.51522694
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1998,1998,0.53034012
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1999,1999,0.54359634
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2000,2000,0.56399274
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2001,2001,0.58240813
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2002,2002,0.59240116
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2003,2003,0.60876073
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2004,2004,0.6232541
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2005,2005,0.63874291
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2006,2006,0.66270267
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2007,2007,0.68887817
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2008,2008,0.721679
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2009,2009,0.74207517
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2010,2010,0.76830516
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2011,2011,0.79121594
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2012,2012,0.81133152
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2013,2013,0.83347029
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2014,2014,0.85559593
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2015,2015,0.87275919
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2016,2016,0.89012786
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2017,2017,0.91028125
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2018,2018,0.9402518
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2019,2019,0.96580479
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2020,2020,1.0
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2021,2021,1.02781738
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2022,2022,1.0851715
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2023,2023,1.14942354
+NOR,Norway,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.26154691
+POL,Poland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1990,1990,0.076768317
+POL,Poland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,0.119187414
+POL,Poland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,0.16522411
+POL,Poland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1993,1993,0.215853397
+POL,Poland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1994,1994,0.296224326
+POL,Poland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.378282782
+PRT,Portugal,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2023,2023,1.150058987
+PRT,Portugal,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.201013911
+SVK,Slovak Republic,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,0.344252585
+SVK,Slovak Republic,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1993,1993,0.397152223
+SVK,Slovak Republic,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1994,1994,0.450563188
+SVK,Slovak Republic,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.289343108
+SVN,Slovenia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,0.06319589
+SVN,Slovenia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,0.194755723
+SVN,Slovenia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1993,1993,0.266969428
+SVN,Slovenia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1994,1994,0.327275783
+SVN,Slovenia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.296699647
+ESP,Spain,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2022,2022,1.073884274
+ESP,Spain,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2023,2023,1.140843966
+ESP,Spain,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.174875251
+SWE,Sweden,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1981,1981,0.289468361
+SWE,Sweden,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1982,1982,0.312870736
+SWE,Sweden,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1983,1983,0.344014083
+SWE,Sweden,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1984,1984,0.370282936
+SWE,Sweden,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1985,1985,0.393997733
+SWE,Sweden,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1986,1986,0.418909119
+SWE,Sweden,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1987,1987,0.438685605
+SWE,Sweden,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1988,1988,0.467512542
+SWE,Sweden,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1989,1989,0.504561353
+SWE,Sweden,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1990,1990,0.552362591
+SWE,Sweden,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,0.597914768
+SWE,Sweden,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,0.603985643
+SWE,Sweden,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.217791634
+CHE,Switzerland,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.084479556
+TUR,Türkiye,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1981,1981,1.20502e-05
+TUR,Türkiye,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1982,1982,1.54514e-05
+TUR,Türkiye,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1983,1983,1.95097e-05
+TUR,Türkiye,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1984,1984,2.892e-05
+TUR,Türkiye,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1985,1985,4.42629e-05
+TUR,Türkiye,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1986,1986,6.01992e-05
+TUR,Türkiye,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1987,1987,8.04349e-05
+TUR,Türkiye,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1988,1988,0.000136216
+TUR,Türkiye,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1989,1989,0.000239022
+TUR,Türkiye,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1990,1990,0.000378276
+TUR,Türkiye,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,0.00060085
+TUR,Türkiye,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,0.000983716
+TUR,Türkiye,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1993,1993,0.001650385
+TUR,Türkiye,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1994,1994,0.003407296
+TUR,Türkiye,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1995,1995,0.006378451
+TUR,Türkiye,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1996,1996,0.01134366
+TUR,Türkiye,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1997,1997,0.020592977
+TUR,Türkiye,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,8.824268754
+GBR,United Kingdom,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1981,1981,0.275607235
+GBR,United Kingdom,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1982,1982,0.296053915
+GBR,United Kingdom,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1983,1983,0.311220194
+GBR,United Kingdom,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1984,1984,0.326874717
+GBR,United Kingdom,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1985,1985,0.344891064
+GBR,United Kingdom,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1986,1986,0.35984332
+GBR,United Kingdom,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1987,1987,0.379420772
+GBR,United Kingdom,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1988,1988,0.402691305
+GBR,United Kingdom,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1989,1989,0.434648333
+GBR,United Kingdom,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1990,1990,0.468925648
+GBR,United Kingdom,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,0.499026391
+GBR,United Kingdom,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,0.515598954
+GBR,United Kingdom,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1993,1993,0.529690501
+GBR,United Kingdom,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1994,1994,0.537072393
+GBR,United Kingdom,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.214198152
+USA,United States,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.188367151
+USA,United States,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.228247662
+ARG,Argentina,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2023,2023,6.153547627
+ARG,Argentina,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,18.94811835
+ARG,Argentina,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,28.74183567
+BGR,Bulgaria,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.42627827
+CHN,China (People’s Republic of),A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.056554198
+CHN,China (People’s Republic of),A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.055157064
+HRV,Croatia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2023,2023,1.232056285
+HRV,Croatia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.300148798
+ROU,Romania,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2023,2023,1.334977462
+ROU,Romania,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.452586276
+RUS,Russia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2020,2020,1.0
+RUS,Russia,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2021,2021,1.164078331
+SGP,Singapore,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2024,2024,1.252168634
+SGP,Singapore,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.269369334
+ZAF,South Africa,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1981,1981,0.029676516
+ZAF,South Africa,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1982,1982,0.033826665
+ZAF,South Africa,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1983,1983,0.039415703
+ZAF,South Africa,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1984,1984,0.043939634
+ZAF,South Africa,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1985,1985,0.051327852
+ZAF,South Africa,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1986,1986,0.060131814
+ZAF,South Africa,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1987,1987,0.068838323
+ZAF,South Africa,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1988,1988,0.079267058
+ZAF,South Africa,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1989,1989,0.092920235
+ZAF,South Africa,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1990,1990,0.107301814
+ZAF,South Africa,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1991,1991,0.12409663
+ZAF,South Africa,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,1992,1992,0.142174466
+ZAF,South Africa,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.265678846
+TWN,Chinese Taipei,A,Annual,PI,Implicit GDP price indices,IX,Index,_Z,Not applicable,_Z,Not applicable,2025,2025,1.104997707
