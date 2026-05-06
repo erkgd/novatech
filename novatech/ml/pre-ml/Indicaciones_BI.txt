@@ -1,0 +1,16 @@
+TEMA REPRESENTACIÓN: Heatmap de correlaciones (MOSTRAR r)
+
+Protocolo estandarizado de correlaciones con Fisher’s z
+Archivos generados:
+pearson_r.csv: matriz r
+pearson_pvalue.csv: matriz p
+pearson_fisher.csv: pares (r, p, n, z_fisher, IC95)
+strong_correlations.csv: correlaciones fuertes
+
+Reglas para el grafiquillo business:
+Mostrar r y IC95
+Ordenar por |z_fisher|
+Filtrar por p < 0.05
+Mostrar n_pairs en tooltip
+No mostrar Fisher al usuario final (solo usarlo internamente)
+n_pairs ≥ 10 para validez estadística

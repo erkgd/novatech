@@ -1,86 +1,507 @@
 {
   "retention_macro__enterprises_number": {
     "name": "Número de empresas",
-    "description": "Total de empresas activas en el sector. Se usa como proxy de supervivencia y dinámica empresarial. No es un cálculo directo de retención, pero permite inferir estabilidad del sector comparando evolución temporal."
+    "description": "Total de empresas activas en el sector. Se usa como proxy de supervivencia y dinámica empresarial. Permite inferir estabilidad comparando su evolución temporal."
   },
-
   "revenues_macro__persons_employed_number": {
-    "name": "Número de empleados",
-    "description": "Total de personas empleadas en el sector. Se utiliza para medir tamaño y capacidad productiva. Puede combinarse con ingresos o valor añadido para calcular productividad (ej: ingresos/empleado)."
+    "name": "Personas empleadas",
+    "description": "Número total de personas empleadas en el sector. Indicador de tamaño del mercado laboral y capacidad de generación de empleo."
   },
-
   "revenues_macro__turnover_or_gross_premiums_written_million_euro": {
-    "name": "Ingresos (facturación)",
-    "description": "Total de ingresos generados por ventas de bienes y servicios. No incluye IVA. Es el principal indicador de tamaño de mercado. Se usa para analizar crecimiento y calcular ratios como ingresos por empleado."
+    "name": "Facturación (millones de euros)",
+    "description": "Volumen total de ingresos generados por el sector. Mide el tamaño económico y la actividad comercial."
   },
-
   "revenues_macro__value_added_at_factor_cost_million_euro": {
-    "name": "Valor añadido",
-    "description": "Valor económico generado por el sector. Se calcula como ingresos menos costes intermedios. Es clave para medir productividad real y contribución al PIB."
+    "name": "Valor añadido a coste de factores",
+    "description": "Valor económico generado por el sector descontando consumos intermedios. Aproxima la contribución al PIB."
+  },
+  "rnd_investment__basic_research_expenditure": {
+    "name": "Gasto en investigación básica",
+    "description": "Inversión destinada a investigación fundamental sin aplicación comercial inmediata. Indicador de capacidad científica a largo plazo."
+  },
+  "rnd_investment__berd_financed_by_government": {
+    "name": "BERD financiado por el gobierno",
+    "description": "Gasto en I+D empresarial financiado por el sector público. Refleja el apoyo estatal a la innovación empresarial."
+  },
+  "rnd_investment__berd_financed_by_the_business_sector__pt_berd": {
+    "name": "BERD financiado por empresas (%)",
+    "description": "Porcentaje del gasto en I+D empresarial financiado por el propio sector empresarial."
+  },
+  "rnd_investment__berd_financed_by_the_business_sector__usd_ppp": {
+    "name": "BERD financiado por empresas (USD PPP)",
+    "description": "Gasto en I+D empresarial financiado por empresas, ajustado por paridad de poder adquisitivo."
+  },
+  "rnd_investment__berd_financed_by_the_higher_education_and_pnp_sectors": {
+    "name": "BERD financiado por educación superior y PNP",
+    "description": "Gasto en I+D empresarial financiado por universidades y organizaciones sin ánimo de lucro."
+  },
+  "rnd_investment__berd_financed_by_the_rest_of_the_world": {
+    "name": "BERD financiado por el resto del mundo",
+    "description": "Gasto en I+D empresarial financiado por entidades extranjeras."
+  },
+  "rnd_investment__berd_performed_in_information_and_communication_services__pt_berd": {
+    "name": "BERD en servicios TIC (%)",
+    "description": "Porcentaje del gasto empresarial en I+D ejecutado en servicios de información y comunicación."
+  },
+  "rnd_investment__berd_performed_in_information_and_communication_services__usd_ppp": {
+    "name": "BERD en servicios TIC (USD PPP)",
+    "description": "Gasto en I+D empresarial en servicios TIC ajustado por PPP."
   },
 
-  "rnd_investment__business_enterprise_expenditure_on_r_d_berd__usd_ppp": {
-    "name": "Gasto empresarial en I+D",
-    "description": "Total de inversión en I+D realizada por empresas. Expresado en USD ajustados por paridad de poder adquisitivo. Es el principal indicador de esfuerzo innovador empresarial."
+  "rnd_investment__berd_performed_in_service_industries__pt_berd": {
+    "name": "BERD en servicios (%)",
+    "description": "Porcentaje del gasto en I+D empresarial ejecutado en el sector servicios."
+  },
+  "rnd_investment__berd_performed_in_service_industries__usd_ppp": {
+    "name": "BERD en servicios (USD PPP)",
+    "description": "Gasto en I+D empresarial en servicios ajustado por PPP."
+  },
+
+  "rnd_investment__berd_performed_in_the_aerospace_industry__pt_berd": {
+    "name": "BERD en aeroespacial (%)",
+    "description": "Porcentaje del gasto en I+D empresarial en la industria aeroespacial."
+  },
+  "rnd_investment__berd_performed_in_the_aerospace_industry__usd_ppp": {
+    "name": "BERD en aeroespacial (USD PPP)",
+    "description": "Gasto en I+D en industria aeroespacial ajustado por PPP."
+  },
+
+  "rnd_investment__berd_performed_in_the_computer_electronic_and_optical_industry__pt_berd": {
+    "name": "BERD en electrónica y óptica (%)",
+    "description": "Porcentaje del gasto en I+D empresarial en industria electrónica, informática y óptica."
+  },
+  "rnd_investment__berd_performed_in_the_computer_electronic_and_optical_industry__usd_ppp": {
+    "name": "BERD en electrónica y óptica (USD PPP)",
+    "description": "Gasto en I+D en electrónica y óptica ajustado por PPP."
+  },
+
+  "rnd_investment__berd_performed_in_the_manufacturing_industry__pt_berd": {
+    "name": "BERD en manufactura (%)",
+    "description": "Porcentaje del gasto en I+D empresarial en la industria manufacturera."
+  },
+  "rnd_investment__berd_performed_in_the_manufacturing_industry__usd_ppp": {
+    "name": "BERD en manufactura (USD PPP)",
+    "description": "Gasto en I+D en manufactura ajustado por PPP."
+  },
+
+  "rnd_investment__berd_performed_in_the_pharmaceutical_industry__pt_berd": {
+    "name": "BERD en farmacéutica (%)",
+    "description": "Porcentaje del gasto en I+D empresarial en la industria farmacéutica."
+  },
+  "rnd_investment__berd_performed_in_the_pharmaceutical_industry__usd_ppp": {
+    "name": "BERD en farmacéutica (USD PPP)",
+    "description": "Gasto en I+D farmacéutico ajustado por PPP."
   },
 
   "rnd_investment__business_enterprise_expenditure_on_r_d_berd__pt_b1gq": {
-    "name": "Gasto en I+D (% del PIB)",
-    "description": "Porcentaje del PIB dedicado a I+D empresarial. Se calcula como (gasto I+D / PIB) × 100. Permite comparar intensidad innovadora entre países."
+    "name": "BERD (% PIB)",
+    "description": "Gasto en I+D empresarial como porcentaje del PIB."
   },
-
-  "rnd_investment__gross_domestic_expenditure_on_r_d_gerd__usd_ppp": {
-    "name": "Gasto total en I+D (GERD)",
-    "description": "Gasto total en I+D de un país (empresas + gobierno + universidades). Es el indicador estándar de inversión en innovación a nivel nacional."
+  "rnd_investment__business_enterprise_expenditure_on_r_d_berd__pt_gerd": {
+    "name": "BERD (% GERD)",
+    "description": "Proporción del gasto empresarial en I+D sobre el total nacional."
   },
-
-  "rnd_investment__gerd_financed_by_the_business_enterprise_sector__usd_ppp": {
-    "name": "I+D financiada por empresas",
-    "description": "Parte del gasto en I+D financiada por el sector privado. Indica dependencia de inversión privada para innovación."
+  "rnd_investment__business_enterprise_expenditure_on_r_d_berd__usd_ppp": {
+    "name": "BERD (USD PPP)",
+    "description": "Gasto total en I+D empresarial ajustado por PPP."
   },
-
-  "rnd_investment__gerd_financed_by_government__usd_ppp": {
-    "name": "I+D financiada por el gobierno",
-    "description": "Parte del gasto en I+D financiada por el sector público. Refleja apoyo institucional a la innovación."
+  "rnd_investment__business_enterprise_expenditure_on_r_d_berd__xdc": {
+    "name": "BERD (moneda local)",
+    "description": "Gasto en I+D empresarial en moneda local."
   },
 
   "rnd_investment__business_enterprise_r_d_personnel__fte": {
-    "name": "Personal de I+D en empresas",
-    "description": "Número de trabajadores dedicados a I+D en equivalente a tiempo completo (FTE). Se usa para medir capacidad innovadora real."
+    "name": "Personal I+D empresarial (FTE)",
+    "description": "Número de empleados equivalentes a tiempo completo dedicados a I+D en empresas."
+  },
+  "rnd_investment__business_enterprise_r_d_personnel__pt_prsnl_rd": {
+    "name": "Personal I+D empresarial (%)",
+    "description": "Proporción del personal de I+D en empresas sobre el total."
   },
 
+  "rnd_investment__business_enterprise_sector_researchers__fte": {
+    "name": "Investigadores en empresas (FTE)",
+    "description": "Número de investigadores en el sector empresarial en equivalentes a tiempo completo."
+  },
+  "rnd_investment__business_enterprise_sector_researchers__ps": {
+    "name": "Investigadores en empresas (personas)",
+    "description": "Número total de investigadores en empresas."
+  },
+  "rnd_investment__business_enterprise_sector_researchers__pt_rsh": {
+    "name": "Investigadores en empresas (%)",
+    "description": "Proporción de investigadores del sector empresarial sobre el total."
+  },
+
+  "rnd_investment__business_enterprise_sector_woman_researchers__ps": {
+    "name": "Investigadoras en empresas (personas)",
+    "description": "Número total de mujeres investigadoras en el sector empresarial."
+  },
+  "rnd_investment__business_enterprise_sector_woman_researchers__pt_rsh": {
+    "name": "Investigadoras en empresas (%)",
+    "description": "Porcentaje de mujeres investigadoras en el sector empresarial."
+  },
+  "rnd_investment__civil_budget_r_d": {
+    "name": "Presupuesto civil de I+D",
+    "description": "Gasto público destinado a investigación y desarrollo en áreas civiles. Indica el esfuerzo estatal no militar en innovación."
+  },
+  "rnd_investment__civil_gbard_for_economic_development_programmes__pt_gbard_c": {
+    "name": "GBARD civil desarrollo económico (%)",
+    "description": "Proporción del presupuesto civil de I+D destinada a programas de desarrollo económico."
+  },
+  "rnd_investment__civil_gbard_for_economic_development_programmes__usd_ppp": {
+    "name": "GBARD civil desarrollo económico (USD PPP)",
+    "description": "Gasto en I+D civil para desarrollo económico ajustado por PPP."
+  },
+  "rnd_investment__civil_gbard_for_education_and_social_programmes__pt_gbard_c": {
+    "name": "GBARD civil educación y social (%)",
+    "description": "Proporción del presupuesto civil de I+D dedicada a educación y programas sociales."
+  },
+  "rnd_investment__civil_gbard_for_education_and_social_programmes__usd_ppp": {
+    "name": "GBARD civil educación y social (USD PPP)",
+    "description": "Gasto en I+D civil para educación y programas sociales ajustado por PPP."
+  },
+  "rnd_investment__civil_gbard_for_general_university_funds_guf__pt_gbard_c": {
+    "name": "GBARD fondos universitarios (%)",
+    "description": "Porcentaje del presupuesto civil de I+D asignado a financiación general universitaria."
+  },
+  "rnd_investment__civil_gbard_for_general_university_funds_guf__usd_ppp": {
+    "name": "GBARD fondos universitarios (USD PPP)",
+    "description": "Gasto en fondos universitarios ajustado por PPP."
+  },
+  "rnd_investment__civil_gbard_for_health_and_environment_programmes__pt_gbard_c": {
+    "name": "GBARD salud y medioambiente (%)",
+    "description": "Proporción del presupuesto civil destinada a salud y medioambiente."
+  },
+  "rnd_investment__civil_gbard_for_health_and_environment_programmes__usd_ppp": {
+    "name": "GBARD salud y medioambiente (USD PPP)",
+    "description": "Gasto en programas de salud y medioambiente ajustado por PPP."
+  },
+  "rnd_investment__civil_gbard_for_non_oriented_research_programmes__pt_gbard_c": {
+    "name": "GBARD investigación no orientada (%)",
+    "description": "Porcentaje del presupuesto civil destinado a investigación sin objetivo específico."
+  },
+  "rnd_investment__civil_gbard_for_non_oriented_research_programmes__usd_ppp": {
+    "name": "GBARD investigación no orientada (USD PPP)",
+    "description": "Gasto en investigación no orientada ajustado por PPP."
+  },
+  "rnd_investment__civil_gbard_for_space_programmes__pt_gbard_c": {
+    "name": "GBARD programas espaciales (%)",
+    "description": "Proporción del presupuesto civil dedicada a programas espaciales."
+  },
+  "rnd_investment__civil_gbard_for_space_programmes__usd_ppp": {
+    "name": "GBARD programas espaciales (USD PPP)",
+    "description": "Gasto en programas espaciales ajustado por PPP."
+  },
+  "rnd_investment__civil_gerd": {
+    "name": "GERD civil",
+    "description": "Gasto total en I+D en el ámbito civil."
+  },
+  "rnd_investment__defence_budget_r_d": {
+    "name": "Presupuesto de I+D en defensa",
+    "description": "Gasto público en investigación y desarrollo en el ámbito militar."
+  },
+  "rnd_investment__exports_of_air_and_spacecraft__pt_p6_w": {
+    "name": "Exportaciones aeroespaciales (%)",
+    "description": "Proporción de exportaciones de aeronaves y espacio sobre el total de exportaciones."
+  },
+  "rnd_investment__exports_of_air_and_spacecraft__usd": {
+    "name": "Exportaciones aeroespaciales (USD)",
+    "description": "Valor de exportaciones de aeronaves y productos espaciales."
+  },
+  "rnd_investment__exports_of_computer_electronic_and_optical_products__pt_p6_w": {
+    "name": "Exportaciones electrónica (%)",
+    "description": "Proporción de exportaciones de productos electrónicos y ópticos."
+  },
+  "rnd_investment__exports_of_computer_electronic_and_optical_products__usd": {
+    "name": "Exportaciones electrónica (USD)",
+    "description": "Valor de exportaciones de productos electrónicos y ópticos."
+  },
+  "rnd_investment__exports_of_pharmaceutical_products__pt_p6_w": {
+    "name": "Exportaciones farmacéuticas (%)",
+    "description": "Proporción de exportaciones farmacéuticas sobre el total."
+  },
+  "rnd_investment__exports_of_pharmaceutical_products__usd": {
+    "name": "Exportaciones farmacéuticas (USD)",
+    "description": "Valor de exportaciones de productos farmacéuticos."
+  },
+  "rnd_investment__gerd_financed_by_government__pt_b1gq": {
+    "name": "GERD financiado por gobierno (% PIB)",
+    "description": "Gasto total en I+D financiado por el gobierno como porcentaje del PIB."
+  },
+  "rnd_investment__gerd_financed_by_government__pt_gerd": {
+    "name": "GERD financiado por gobierno (%)",
+    "description": "Proporción del gasto total en I+D financiado por el gobierno."
+  },
+  "rnd_investment__gerd_financed_by_government__usd_ppp": {
+    "name": "GERD financiado por gobierno (USD PPP)",
+    "description": "Financiación pública de I+D ajustada por PPP."
+  },
+  "rnd_investment__gerd_financed_by_government__xdc": {
+    "name": "GERD financiado por gobierno (moneda local)",
+    "description": "Financiación pública de I+D en moneda local."
+  },
+  "rnd_investment__gerd_financed_by_the_business_enterprise_sector__pt_b1gq": {
+    "name": "GERD financiado por empresas (% PIB)",
+    "description": "Gasto en I+D financiado por empresas como porcentaje del PIB."
+  },
+  "rnd_investment__gerd_financed_by_the_business_enterprise_sector__pt_gerd": {
+    "name": "GERD financiado por empresas (%)",
+    "description": "Proporción del gasto total en I+D financiado por empresas."
+  },
+  "rnd_investment__gerd_financed_by_the_business_enterprise_sector__usd_ppp": {
+    "name": "GERD financiado por empresas (USD PPP)",
+    "description": "Financiación empresarial de I+D ajustada por PPP."
+  },
+  "rnd_investment__gerd_financed_by_the_business_enterprise_sector__xdc": {
+    "name": "GERD financiado por empresas (moneda local)",
+    "description": "Financiación empresarial de I+D en moneda local."
+  },
+  "rnd_investment__gerd_financed_by_the_higher_education_and_pnp_sectors__pt_b1gq": {
+    "name": "GERD financiado por educación superior (% PIB)",
+    "description": "Financiación de I+D por universidades y PNP como porcentaje del PIB."
+  },
+  "rnd_investment__gerd_financed_by_the_higher_education_and_pnp_sectors__pt_gerd": {
+    "name": "GERD financiado por educación superior (%)",
+    "description": "Proporción del gasto en I+D financiado por universidades y PNP."
+  },
+  "rnd_investment__gerd_financed_by_the_higher_education_and_pnp_sectors__usd_ppp": {
+    "name": "GERD financiado por educación superior (USD PPP)",
+    "description": "Financiación en I+D por universidades ajustada por PPP."
+  },
+  "rnd_investment__gerd_financed_by_the_higher_education_and_pnp_sectors__xdc": {
+    "name": "GERD financiado por educación superior (moneda local)",
+    "description": "Financiación en I+D por universidades en moneda local."
+  },
+  "rnd_investment__gerd_financed_by_the_rest_of_the_world__pt_b1gq": {
+    "name": "GERD financiado por exterior (% PIB)",
+    "description": "Financiación externa de I+D como porcentaje del PIB."
+  },
+  "rnd_investment__gerd_financed_by_the_rest_of_the_world__pt_gerd": {
+    "name": "GERD financiado por exterior (%)",
+    "description": "Proporción del gasto en I+D financiado por el exterior."
+  },
+  "rnd_investment__gerd_financed_by_the_rest_of_the_world__usd_ppp": {
+    "name": "GERD financiado por exterior (USD PPP)",
+    "description": "Financiación externa de I+D ajustada por PPP."
+  },
+  "rnd_investment__gerd_financed_by_the_rest_of_the_world__xdc": {
+    "name": "GERD financiado por exterior (moneda local)",
+    "description": "Financiación externa de I+D en moneda local."
+  },
+  "rnd_investment__goverd_financed_by_the_business_sector": {
+    "name": "GOVERD financiado por empresas",
+    "description": "Gasto en I+D del gobierno financiado por el sector empresarial."
+  },
+  "rnd_investment__government_allocations_for_r_d_gbard__usd_ppp": {
+    "name": "GBARD total (USD PPP)",
+    "description": "Asignaciones gubernamentales totales para I+D ajustadas por PPP."
+  },
+  "rnd_investment__government_allocations_for_r_d_gbard__xdc": {
+    "name": "GBARD total (moneda local)",
+    "description": "Asignaciones gubernamentales totales para I+D en moneda local."
+  },
+  "rnd_investment__government_intramural_expenditure_on_r_d_goverd__pt_b1gq": {
+    "name": "GOVERD (% PIB)",
+    "description": "Gasto interno en I+D del gobierno como porcentaje del PIB."
+  },
+  "rnd_investment__government_intramural_expenditure_on_r_d_goverd__pt_gerd": {
+    "name": "GOVERD (% GERD)",
+    "description": "Proporción del gasto en I+D del gobierno sobre el total nacional."
+  },
+  "rnd_investment__government_intramural_expenditure_on_r_d_goverd__usd_ppp": {
+    "name": "GOVERD (USD PPP)",
+    "description": "Gasto interno en I+D del gobierno ajustado por paridad de poder adquisitivo."
+  },
+  "rnd_investment__government_intramural_expenditure_on_r_d_goverd__xdc": {
+    "name": "GOVERD (moneda local)",
+    "description": "Gasto interno en I+D del gobierno en moneda local."
+  },
+  "rnd_investment__government_r_d_personnel__fte": {
+    "name": "Personal I+D gobierno (FTE)",
+    "description": "Número de empleados equivalentes a tiempo completo dedicados a I+D en el sector público."
+  },
+  "rnd_investment__government_r_d_personnel__pt_prsnl_rd": {
+    "name": "Personal I+D gobierno (%)",
+    "description": "Proporción del personal de I+D en el sector gubernamental sobre el total."
+  },
+  "rnd_investment__government_sector_researchers__fte": {
+    "name": "Investigadores gobierno (FTE)",
+    "description": "Número de investigadores en el sector público en equivalentes a tiempo completo."
+  },
+  "rnd_investment__government_sector_researchers__ps": {
+    "name": "Investigadores gobierno (personas)",
+    "description": "Número total de investigadores en el sector público."
+  },
+  "rnd_investment__government_sector_researchers__pt_rsh": {
+    "name": "Investigadores gobierno (%)",
+    "description": "Proporción de investigadores del sector público sobre el total."
+  },
+  "rnd_investment__government_sector_woman_researchers__ps": {
+    "name": "Investigadoras gobierno (personas)",
+    "description": "Número de mujeres investigadoras en el sector público."
+  },
+  "rnd_investment__government_sector_woman_researchers__pt_rsh": {
+    "name": "Investigadoras gobierno (%)",
+    "description": "Porcentaje de mujeres investigadoras en el sector público."
+  },
+  "rnd_investment__gross_domestic_expenditure_on_r_d_gerd__pt_b1gq": {
+    "name": "GERD (% PIB)",
+    "description": "Gasto total en I+D como porcentaje del PIB."
+  },
+  "rnd_investment__gross_domestic_expenditure_on_r_d_gerd__usd_ppp": {
+    "name": "GERD (USD PPP)",
+    "description": "Gasto total en I+D ajustado por paridad de poder adquisitivo."
+  },
+  "rnd_investment__gross_domestic_expenditure_on_r_d_gerd__usd_ppp_ps": {
+    "name": "GERD per cápita (USD PPP)",
+    "description": "Gasto en I+D por persona ajustado por PPP."
+  },
+  "rnd_investment__gross_domestic_expenditure_on_r_d_gerd__xdc": {
+    "name": "GERD (moneda local)",
+    "description": "Gasto total en I+D en moneda local."
+  },
+  "rnd_investment__gross_domestic_product__usd_ppp": {
+    "name": "PIB (USD PPP)",
+    "description": "Producto interior bruto ajustado por paridad de poder adquisitivo."
+  },
+  "rnd_investment__gross_domestic_product__xdc": {
+    "name": "PIB (moneda local)",
+    "description": "Producto interior bruto en moneda local."
+  },
+  "rnd_investment__herd_financed_by_the_business_sector": {
+    "name": "HERD financiado por empresas",
+    "description": "Gasto en I+D en educación superior financiado por el sector empresarial."
+  },
+  "rnd_investment__higher_education_expenditure_on_r_d_herd__pt_b1gq": {
+    "name": "HERD (% PIB)",
+    "description": "Gasto en I+D en educación superior como porcentaje del PIB."
+  },
+  "rnd_investment__higher_education_expenditure_on_r_d_herd__pt_gerd": {
+    "name": "HERD (% GERD)",
+    "description": "Proporción del gasto en educación superior sobre el total de I+D."
+  },
+  "rnd_investment__higher_education_expenditure_on_r_d_herd__usd_ppp": {
+    "name": "HERD (USD PPP)",
+    "description": "Gasto en I+D en educación superior ajustado por PPP."
+  },
+  "rnd_investment__higher_education_expenditure_on_r_d_herd__xdc": {
+    "name": "HERD (moneda local)",
+    "description": "Gasto en I+D en educación superior en moneda local."
+  },
+  "rnd_investment__higher_education_r_d_personnel__fte": {
+    "name": "Personal I+D educación superior (FTE)",
+    "description": "Número de empleados en I+D en educación superior en equivalentes a tiempo completo."
+  },
+  "rnd_investment__higher_education_r_d_personnel__pt_prsnl_rd": {
+    "name": "Personal I+D educación superior (%)",
+    "description": "Proporción del personal de I+D en educación superior."
+  },
+  "rnd_investment__higher_education_sector_researchers__fte": {
+    "name": "Investigadores educación superior (FTE)",
+    "description": "Número de investigadores en universidades en equivalentes a tiempo completo."
+  },
+  "rnd_investment__higher_education_sector_researchers__ps": {
+    "name": "Investigadores educación superior (personas)",
+    "description": "Número total de investigadores en universidades."
+  },
+  "rnd_investment__higher_education_sector_researchers__pt_rsh": {
+    "name": "Investigadores educación superior (%)",
+    "description": "Proporción de investigadores en educación superior."
+  },
+  "rnd_investment__higher_education_sector_woman_researchers__ps": {
+    "name": "Investigadoras educación superior (personas)",
+    "description": "Número de mujeres investigadoras en universidades."
+  },
+  "rnd_investment__higher_education_sector_woman_researchers__pt_rsh": {
+    "name": "Investigadoras educación superior (%)",
+    "description": "Porcentaje de mujeres investigadoras en universidades."
+  },
+  "rnd_investment__implicit_gdp_price_indices": {
+    "name": "Índice implícito de precios del PIB",
+    "description": "Indicador de inflación basado en el PIB. Permite deflactar valores monetarios."
+  },
+  "rnd_investment__imports_of_air_and_spacecraft": {
+    "name": "Importaciones aeroespaciales",
+    "description": "Valor de importaciones de aeronaves y productos espaciales."
+  },
+  "rnd_investment__imports_of_computer_electronic_and_optical_products": {
+    "name": "Importaciones electrónica",
+    "description": "Valor de importaciones de productos electrónicos y ópticos."
+  },
+  "rnd_investment__imports_of_pharmaceutical_products": {
+    "name": "Importaciones farmacéuticas",
+    "description": "Valor de importaciones de productos farmacéuticos."
+  },
+  "rnd_investment__patent_applications_filed_under_the_pct": {
+    "name": "Patentes PCT",
+    "description": "Número de solicitudes de patente presentadas bajo el tratado PCT."
+  },
+  "rnd_investment__patents_in_the_biotechnology_sector_applications_filed_under_the_pct": {
+    "name": "Patentes biotecnología",
+    "description": "Solicitudes de patente en biotecnología bajo el sistema PCT."
+  },
+  "rnd_investment__patents_in_the_ict_sector_applications_filed_under_the_pct": {
+    "name": "Patentes TIC",
+    "description": "Solicitudes de patente en tecnologías de la información y comunicación."
+  },
+  "rnd_investment__population": {
+    "name": "Población",
+    "description": "Número total de habitantes. Base para indicadores per cápita."
+  },
+  "rnd_investment__private_non_profit_expenditure_on_r_d_pnperd": {
+    "name": "PNPERD",
+    "description": "Gasto en I+D de organizaciones privadas sin ánimo de lucro."
+  },
+  "rnd_investment__purchasing_power_parity": {
+    "name": "Paridad de poder adquisitivo",
+    "description": "Factor de conversión que ajusta diferencias de precios entre países."
+  },
+  "rnd_investment__r_d_personnel__10p3emp": {
+    "name": "Personal I+D (por 1000 empleados)",
+    "description": "Número de empleados en I+D por cada 1000 empleados totales."
+  },
+  "rnd_investment__r_d_personnel__fte": {
+    "name": "Personal I+D total (FTE)",
+    "description": "Total de personal dedicado a I+D en equivalentes a tiempo completo."
+  },
+  "rnd_investment__researchers__10p3emp": {
+    "name": "Investigadores (por 1000 empleados)",
+    "description": "Número de investigadores por cada 1000 empleados."
+  },
   "rnd_investment__researchers__fte": {
     "name": "Investigadores (FTE)",
-    "description": "Número de investigadores en equivalente a tiempo completo. Se usa como indicador de talento científico-tecnológico."
+    "description": "Número total de investigadores en equivalentes a tiempo completo."
   },
-
-  "rnd_investment__woman_researchers__ps": {
-    "name": "Mujeres investigadoras",
-    "description": "Número total de investigadoras. Permite analizar diversidad en I+D. Puede expresarse también como porcentaje del total."
+  "rnd_investment__researchers__ps": {
+    "name": "Investigadores (personas)",
+    "description": "Número total de investigadores."
   },
-
-  "rnd_investment__patent_applications_filed_under_the_pct": {
-    "name": "Solicitudes de patentes (PCT)",
-    "description": "Número de solicitudes de patentes internacionales bajo el tratado PCT. Se usa como proxy de output innovador."
-  },
-
-  "rnd_investment__patents_in_the_ict_sector_applications_filed_under_the_pct": {
-    "name": "Patentes en sector TIC",
-    "description": "Número de patentes en tecnologías de la información y comunicación. Indicador directo de innovación en el sector IT."
-  },
-
   "rnd_investment__total_employment": {
     "name": "Empleo total",
-    "description": "Número total de personas empleadas en la economía. Se usa como base para ratios de intensidad de I+D (ej: investigadores por empleado)."
+    "description": "Número total de personas empleadas en la economía."
   },
-
-  "rnd_investment__gross_domestic_product__usd_ppp": {
-    "name": "PIB",
-    "description": "Producto Interior Bruto ajustado por paridad de poder adquisitivo. Se usa como referencia para ratios macroeconómicos."
+  "rnd_investment__trade_balance_of_air_and_spacecraft": {
+    "name": "Balanza comercial aeroespacial",
+    "description": "Diferencia entre exportaciones e importaciones del sector aeroespacial."
   },
-
-  "rnd_investment__purchasing_power_parity": {
-    "name": "Paridad de poder adquisitivo (PPA)",
-    "description": "Factor de ajuste que permite comparar valores monetarios entre países eliminando diferencias de precios."
+  "rnd_investment__trade_balance_of_computer_electronic_and_optical_products": {
+    "name": "Balanza comercial electrónica",
+    "description": "Diferencia entre exportaciones e importaciones de productos electrónicos."
+  },
+  "rnd_investment__trade_balance_of_pharmaceutical_products": {
+    "name": "Balanza comercial farmacéutica",
+    "description": "Diferencia entre exportaciones e importaciones de productos farmacéuticos."
+  },
+  "rnd_investment__triadic_patent_families__patn": {
+    "name": "Familias de patentes triádicas",
+    "description": "Número de patentes registradas conjuntamente en Europa, EE.UU. y Japón."
+  },
+  "rnd_investment__triadic_patent_families__pt_patn_fm_t": {
+    "name": "Familias triádicas (%)",
+    "description": "Proporción de patentes triádicas sobre el total."
+  },
+  "rnd_investment__woman_researchers__pt_rsh": {
+    "name": "Investigadoras (%)",
+    "description": "Porcentaje de mujeres sobre el total de investigadores."
   }
 }

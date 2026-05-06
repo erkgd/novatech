@@ -6,9 +6,9 @@ construye un panel ancho (country × year) con una columna por variable,
 y calcula la matriz de correlación de Pearson por pares.
 
 Salidas (ml/pre-ml/output/):
-    wide_panel.csv          - panel combinado (filas: country-year, columnas: variables)
-    pearson_r.csv           - matriz de coeficientes r
-    pearson_pvalue.csv      - matriz de p-valores asociados
+    long_panel.csv          - panel combinado (filas: country-year-variable, columnas: country, year, variable, value)
+    pearson_r.csv           - formato largo: (var_a, var_b, pearson_r)
+    pearson_pvalue.csv      - formato largo: (var_a, var_b, p_value)
     strong_correlations.csv - pares con |r| >= 0.7 y p < 0.05, ordenados por |r|
 """
 
@@ -84,14 +84,14 @@ def _load_oecd(csv_path: pathlib.Path, var_base: str) -> list[pd.DataFrame]:
     return frames
 
 
-# ── Construcción del panel ancho ─────────────────────────────────────────────
+# ── Construcción del panel largo ─────────────────────────────────────────────
 
-def build_wide_panel(data_dir: pathlib.Path) -> pd.DataFrame:
+def build_long_panel(data_dir: pathlib.Path) -> pd.DataFrame:
     """
-    Recorre data_dir recursivamente, carga todos los CSVs y los une en un
-    único DataFrame ancho indexado por (country, year).
+    Recorre data_dir recursivamente, carga todos los CSVs y los concatena en un
+    único DataFrame largo con columnas [country, year, variable, value].
     """
-    wide: pd.DataFrame | None = None
+    frames: list[pd.DataFrame] = []
 
     for csv_path in sorted(data_dir.rglob("*.csv")):
         benchmark = csv_path.parent.name    # p.ej. retention_macro
@@ -101,20 +101,28 @@ def build_wide_panel(data_dir: pathlib.Path) -> pd.DataFrame:
         header = pd.read_csv(csv_path, nrows=0).columns.tolist()
 
         if "geo_code" in header:
-            frames = [_load_eurostat(csv_path, var_base)]
+            tidy_list = [_load_eurostat(csv_path, var_base)]
         elif "REF_AREA_code" in header:
-            frames = _load_oecd(csv_path, var_base)
+            tidy_list = _load_oecd(csv_path, var_base)
         else:
             print(f"  [SKIP] Esquema desconocido: {csv_path.relative_to(data_dir)}")
             continue
 
-        for tidy in frames:
-            wide = tidy if wide is None else wide.merge(tidy, on=["country", "year"], how="outer")
+        for tidy in tidy_list:
+            var_col = [c for c in tidy.columns if c not in ("country", "year")][0]
+            long = tidy[["country", "year", var_col]].copy()
+            long["variable"] = var_col
+            long = long.rename(columns={var_col: "value"})[["country", "year", "variable", "value"]]
+            frames.append(long)
 
-    if wide is None:
+    if not frames:
         raise RuntimeError(f"No se encontraron CSVs en {data_dir}")
 
-    return wide.sort_values(["country", "year"]).reset_index(drop=True)
+    return (
+        pd.concat(frames, ignore_index=True)
+        .sort_values(["country", "year", "variable"])
+        .reset_index(drop=True)
+    )
 
 
 # ── Correlación de Pearson ───────────────────────────────────────────────────
@@ -193,29 +201,98 @@ def main() -> None:
     os.makedirs(_OUTPUT_DIR, exist_ok=True)
 
     print(f"[1/3] Cargando CSVs desde {_DATA_DIR} ...")
-    wide = build_wide_panel(_DATA_DIR)
-    n_rows, n_vars = wide.shape[0], wide.shape[1] - 2   # sin country y year
-    print(f"      {n_rows} filas country-year × {n_vars} variables")
-    wide.to_csv(_OUTPUT_DIR / "wide_panel.csv", index=False, encoding="utf-8", sep=";", decimal=",")
-    print("      → wide_panel.csv")
+    long = build_long_panel(_DATA_DIR)
+    n_vars = long["variable"].nunique()
+    n_rows = long[["country", "year"]].drop_duplicates().shape[0]
+    print(f"      {n_rows} combinaciones country-year × {n_vars} variables ({len(long)} filas)")
+    long.to_csv(_OUTPUT_DIR / "long_panel.csv", index=False, encoding="utf-8", sep=";", decimal=",")
+    print("      → long_panel.csv")
+
+    # Pivotamos a ancho solo para calcular correlaciones
+    wide = long.pivot_table(index=["country", "year"], columns="variable", values="value").reset_index()
+    wide.columns.name = None
 
     print("[2/3] Calculando correlaciones de Pearson ...")
     r_mat, p_mat = pearson_matrix(wide)
-    r_mat.to_csv(_OUTPUT_DIR / "pearson_r.csv", encoding="utf-8", sep=";", decimal=",")
-    p_mat.to_csv(_OUTPUT_DIR / "pearson_pvalue.csv", encoding="utf-8", sep=";", decimal=",")
+
+    # Formato largo: triángulo superior (sin la diagonal)
+    _triu_mask = np.triu(np.ones(r_mat.shape, dtype=bool), k=1)
+    r_long = (
+        r_mat.where(_triu_mask)
+        .stack()
+        .reset_index()
+        .rename(columns={"level_0": "var_a", "level_1": "var_b", 0: "pearson_r"})
+    )
+    p_long = (
+        p_mat.where(_triu_mask)
+        .stack()
+        .reset_index()
+        .rename(columns={"level_0": "var_a", "level_1": "var_b", 0: "p_value"})
+    )
+    r_long.to_csv(_OUTPUT_DIR / "pearson_r.csv", index=False, encoding="utf-8", sep=";", decimal=",")
+    p_long.to_csv(_OUTPUT_DIR / "pearson_pvalue.csv", index=False, encoding="utf-8", sep=";", decimal=",")
     print("      → pearson_r.csv, pearson_pvalue.csv")
 
-    print(f"[3/3] Resumen de pares fuertes (|r| ≥ {_R_THRESHOLD}, p < {_P_THRESHOLD}) ...")
-    summary = strong_correlations(r_mat, p_mat)
-    if summary.empty:
-        print("      Ningún par supera los umbrales con los datos actuales.")
-    else:
-        summary.to_csv(_OUTPUT_DIR / "strong_correlations.csv", index=False, encoding="utf-8", sep=";", decimal=",")
-        print(f"      {len(summary)} pares → strong_correlations.csv")
-        print()
-        print(summary.head(20).to_string(index=False))
+    print("[3/3] Calculando Fisher z e intervalos de confianza ...")
 
-    print("\nDone.")
+    fisher_rows = []
+    value_cols = r_mat.columns.tolist()
+
+    EPS = 1e-12  # evita r=1 o r=-1 exactos
+
+    for i in range(len(value_cols)):
+        for j in range(i + 1, len(value_cols)):
+            var_a = value_cols[i]
+            var_b = value_cols[j]
+            r = r_mat.iloc[i, j]
+            p = p_mat.iloc[i, j]
+
+            if pd.isna(r):
+                continue
+
+            # número de pares usados
+            a = wide[var_a]
+            b = wide[var_b]
+            mask = a.notna() & b.notna()
+            n = mask.sum()
+
+            if n < 4:
+                # no es posible calcular Fisher con n < 4
+                continue
+
+            # --- Sanitizar r ---
+            r_safe = np.clip(r, -1 + EPS, 1 - EPS)
+
+            # --- Fisher z ---
+            z = 0.5 * np.log((1 + r_safe) / (1 - r_safe))
+            se = 1 / np.sqrt(n - 3)
+            z_lower = z - 1.96 * se
+            z_upper = z + 1.96 * se
+
+            # volver a r
+            def z_to_r(z):
+                return (np.exp(2*z) - 1) / (np.exp(2*z) + 1)
+
+            r_lower = z_to_r(z_lower)
+            r_upper = z_to_r(z_upper)
+
+            fisher_rows.append({
+                "var_a": var_a,
+                "var_b": var_b,
+                "r": r,
+                "p_value": p,
+                "n_pairs": n,
+                "z_fisher": z,
+                "se_z": se,
+                "r_lower_95": r_lower,
+                "r_upper_95": r_upper,
+            })
+
+    fisher_df = pd.DataFrame(fisher_rows)
+    fisher_df.to_csv(_OUTPUT_DIR / "pearson_fisher.csv", index=False, sep=";", decimal=",")
+    print("      → pearson_fisher.csv")
+
+    print("\nDone. Vuelva cuando quiera si gusta señora homer.")
 
 
 if __name__ == "__main__":
